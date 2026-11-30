@@ -7,18 +7,23 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          curl -sS "https://api.deadlock-api.com/v1/assets/items/by-type/upgrade?language=english" -o items.json
+          A=https://api.deadlock-api.com
+          F="match_mode=ranked&min_unix_timestamp=1795359600&max_unix_timestamp=1795964399&min_average_badge=85"
+          curl -sS "$A/v1/analytics/item-stats?$F&bucket=hero&include_item_ids=1813726886&min_matches=1" -o is.json
+          curl -sS "$A/v1/analytics/hero-stats?$F" -o hs.json
+          curl -sS "$A/v1/assets/heroes?language=japanese&only_active=true" -o hj.json
+          curl -sS "$A/v1/assets/heroes?language=english&only_active=true" -o he.json
           python3 - <<'PY'
-          import json,re
-          it=[i for i in json.load(open('items.json')) if i.get('shopable')]
-          def txt(i):
-            parts=[json.dumps(i.get('description'))]
-            for s in i.get('tooltip_sections') or []:
-              for a in s.get('section_attributes',[]): parts.append(a.get('loc_string') or '')
-            return re.sub(r'\s+',' ',re.sub('<[^>]+>','',' '.join(parts)))
-          for i in sorted(it,key=lambda x:(x['item_slot_type'],x['item_tier'])):
-            t=txt(i)
-            if re.search(r'spirit damage|ability damage|abilities deal|deal(ing)? .{0,20}spirit',t,re.I):
-              props={k:(v.get('value'),v.get('label')) for k,v in (i.get('properties') or {}).items() if isinstance(v,dict) and v.get('label') and str(v.get('value')) not in ('0','0.0','','-1','-1.0','None')}
-              print('##',i['item_slot_type'],'T%d'%i['item_tier'],i['cost'],i['name'],'::',t[:420]); print('   ',json.dumps(props)[:700])
+          import json
+          it=json.load(open('is.json')); hs={h['hero_id']:h['matches'] for h in json.load(open('hs.json'))}
+          ja={h['id']:h['name'] for h in json.load(open('hj.json'))}; en={h['id']:h['name'] for h in json.load(open('he.json'))}
+          print('rows',len(it), 'sample', json.dumps(it[0])[:300] if it else None)
+          rows=[]
+          for r in it:
+            if r['item_id']!=1813726886: continue
+            h=r['bucket']; m=hs.get(h,0)
+            if m: rows.append((r['matches']/m*100, en.get(h,h), ja.get(h,h), r['matches'], m, r['wins']/max(1,r['matches'])*100))
+          rows.sort(reverse=True)
+          tot=sum(x[3] for x in rows); print('total buyers',tot)
+          for x in rows: print('%5.1f%% | %s | %s | bought %d / hero games %d | buyer winrate %.1f%%'%x)
           PY
