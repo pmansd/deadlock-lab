@@ -1,0 +1,157 @@
+item_id,item,item_ja,slot,tier,purchases,usage_rate
+968099481,Extra Spirit,エクストラスピリット,spirit,1,147712,42.83
+7409189,Improved Spirit,グレータースピリット,spirit,2,131924,38.25
+1998374645,Mystic Burst,ミスティックバースト,spirit,1,119394,34.62
+754480263,Mystic Expansion,ミスティックエクスパンダー,spirit,1,107031,31.03
+3776945997,Extra Charge,エクストラチャージ,spirit,1,106786,30.96
+2121044373,Tankbuster,タンクバスター,spirit,3,103761,30.08
+3261353684,Superior Cooldown,クールダウンブースト,spirit,3,94646,27.44
+380806748,Compress Cooldown,コンプレッサー,spirit,2,89598,25.98
+2519598785,Boundless Spirit,バウンドレススピリット,spirit,4,79131,22.94
+787198704,Rapid Recharge,ラピッドリチャージ,spirit,3,77814,22.56
+1193964439,Greater Expansion,グレーターエクスパンダー,spirit,3,76619,22.21
+2081037738,Mystic Vulnerability,ヴァルネラビリティ,spirit,2,69522,20.16
+2971868509,Bullet Resist Shredder,レジストシュレッダー,spirit,2,66349,19.24
+2717651715,Superior Duration,スーパーエクステンダー,spirit,3,66353,19.24
+84321454,Quicksilver Reload,クイックシルバーリロード,spirit,2,65760,19.07
+3190916303,Spirit Snatch,スピリットスナッチ,spirit,3,57421,16.65
+465043967,Spirit Strike,スピリットストライク,spirit,1,57412,16.65
+2951612397,Duration Extender,エクステンダー,spirit,2,54697,15.86
+1813726886,Slowing Hex,スロウヘックス,spirit,2,54111,15.69
+3005970438,Escalating Exposure,エクスポージャー,spirit,4,50029,14.5
+343572757,Spirit Burn,スピリットバーン,spirit,4,48489,14.06
+1976391348,Cold Front,コールドフロント,spirit,2,47464,13.76
+1150006784,Arcane Surge,アーケインサージ,spirit,2,37445,10.86
+395944548,Torment Pulse,トーメントパルス,spirit,3,35720,10.36
+3812615317,Arctic Blast,アークティックブラスト,spirit,4,28762,8.34
+915014646,Transcendent Cooldown,トランセンデント,spirit,4,28391,8.23
+1292979587,Surge of Power,パワーサージ,spirit,3,27602,8
+3919289022,Mercurial Magnum,マーキュリーマグナム,spirit,4,26602,7.71
+3577481646,Mystic Reverb,ミスティックリバーブ,spirit,4,23958,6.95
+1925087134,Suppressor,サプレッサー,spirit,2,20250,5.87
+677738769,Refresher,リフレッシャー,spirit,4,17939,5.2
+2617435668,Cursed Relic,呪いの遺物,spirit,4,16233,4.71
+1254091416,Knockdown,ノックダウン,spirit,3,13787,4
+2922054143,Rusted Barrel,コロッシブバレル,spirit,1,11749,3.41
+3144988365,Decay,ディケイ,spirit,3,11541,3.35
+1439347412,Mystic Regeneration,ミスティックリジェネ,spirit,1,11292,3.27
+1102081447,Mystic Slow,ミスティックスロウ,spirit,2,10044,2.91
+2533252781,Ethereal Shift,エーテリアルシフト,spirit,4,9899,2.87
+1152158042,Vortex Web,ボルテックスウェブ,spirit,4,8951,2.6
+2061878743,Disarming Hex,ディスアームヘックス,spirit,3,7720,2.24
+2417568017,Scourge,スカージ,spirit,4,6629,1.92
+2947183272,Radiant Regeneration,レディアントリジェネ,spirit,3,6514,1.89
+630839635,Echo Shard,エコーシャード,spirit,4,5428,1.57
+493591231,Lightning Scroll,ライトニングスクロール,spirit,4,5143,1.49
+2462046703,Golden Goose Egg,ガチョウの黄金の卵,spirit,1,4733,1.37
+1219329868,Spirit Sap,スピリットドレイン,spirit,2,3392,0.98
+619484391,Silence Wave,サイレンスウェーブ,spirit,3,3275,0.95
+2800629741,Magic Carpet,マジックカーペット,spirit,4,2566,0.74
+2142980412,Focus Lens,フォーカスレンズ,spirit,4,2480,0.72
+1235347618,Battle Vest,バトルベスト,vitality,2,113276,32.84
+2603935618,Healbane,ヒールベイン,vitality,2,111593,32.35
+3399065363,Sprint Boots,スプリントブーツ,vitality,1,96967,28.11
+2163598980,Spirit Resilience,スピリットレジリエンス,vitality,3,89323,25.9
+4139877411,Extra Stamina,エクストラスタミナ,vitality,1,88076,25.54
+3731635960,Dispel Magic,ディスペルマジック,vitality,3,81514,23.63
+2447176615,Enduring Speed,ウィングブーツ,vitality,2,78412,22.73
+3970837787,Enchanter's Emblem,妖術師の紋章,vitality,2,72449,21
+876563814,Spirit Lifesteal,スピリットライフスティール,vitality,2,71548,20.74
+1672893796,Grit,不屈の心,vitality,1,67290,19.51
+3633614685,Extra Health,エクストラヘルス,vitality,1,64682,18.75
+1437614329,Melee Lifesteal,メレーライフスティール,vitality,1,55095,15.97
+3585132399,Fortitude,フォルティチュード,vitality,3,53438,15.49
+334300056,Stamina Mastery,スタミナマスタリー,vitality,3,52407,15.19
+3270001687,Warp Stone,ワープストーン,vitality,3,51851,15.03
+1047818222,Debuff Reducer,デバフリデューサー,vitality,2,50673,14.69
+2829638276,Extra Regen,エクストラリジェネ,vitality,1,47873,13.88
+3074274290,Trophy Collector,トロフィーコレクター,vitality,2,45783,13.27
+112198670,Spirit Shielding,スピリットシールド,vitality,2,39045,11.32
+1414025773,Counterspell,カウンタースペル,vitality,3,38814,11.25
+1644605047,Reactive Barrier,リアクティブバリア,vitality,2,37555,10.89
+499683006,Bullet Lifesteal,バレットライフスティール,vitality,2,33675,9.76
+3357231760,Unstoppable,アンストッパブル,vitality,4,31358,9.09
+2566692615,Healing Booster,ヒーリングブースター,vitality,2,28514,8.27
+1252627263,Lifestrike,ライフストライク,vitality,3,27253,7.9
+3491236900,Plated Armor,プレートアーマー,vitality,4,21801,6.32
+1250307611,Juggernaut,ジャガーノート,vitality,4,20987,6.08
+1282141666,Siphon Bullets,サイフォンバレット,vitality,4,20241,5.87
+951866250,Indomitable,インドミタブル,vitality,4,19279,5.59
+1955841979,Spellbreaker,スペルブレイカー,vitality,4,19150,5.55
+857669956,Guardian Ward,ガーディアンワード,vitality,2,16170,4.69
+805079544,Weapon Shielding,ウェポンシールド,vitality,2,15117,4.38
+1055679805,Vampiric Burst,ヴァンパイアバースト,vitality,4,13087,3.79
+1371725689,Phantom Strike,ファントムストライク,vitality,4,12732,3.69
+3140772621,Bullet Resilience,バレットレジリエンス,vitality,3,12102,3.51
+1378931225,Metal Skin,メタルスキン,vitality,3,12094,3.51
+1710079648,Healing Rite,ヒーリングリチュアル,vitality,1,11767,3.41
+4204808176,Rebuttal,プロテスト,vitality,1,11776,3.41
+3361811174,Cheat Death,デスチーター,vitality,4,10565,3.06
+865846625,Leech,ライフドレイン,vitality,4,10461,3.03
+1662311306,Divine Barrier,ディバインバリア,vitality,4,10296,2.99
+3028234315,Witchmail,ウィッチメイル,vitality,4,9824,2.85
+865958998,Veil Walker,ベールウォーカー,vitality,3,9676,2.81
+600033864,Majestic Leap,マジェスティックリープ,vitality,3,9267,2.69
+1797283378,Infuser,インフューザー,vitality,4,8619,2.5
+2820116164,Diviner's Kevlar,ディバイナーズケブラー,vitality,4,7445,2.16
+2037039379,Inhibitor,インヒビター,vitality,4,7440,2.16
+1409190604,Fury Trance,フューリートランス,vitality,3,6036,1.75
+1427630806,Healing Tempo,ヒーリングテンポ,vitality,4,5773,1.67
+1804594021,Rescue Beam,レスキュービーム,vitality,3,5640,1.64
+3361075077,Return Fire,リターンファイア,vitality,2,5179,1.5
+2407781327,Colossus,コロッサス,vitality,4,3696,1.07
+2059712766,Restorative Locket,ヒーリングロケット,vitality,2,3248,0.94
+2956256701,Healing Nova,ヒーリングノヴァ,vitality,3,3174,0.92
+4104549924,Swift Striker,スイフトストライカー,weapon,2,88509,25.66
+3077079169,High-Velocity Rounds,ハイスピードラウンド,weapon,1,84502,24.5
+668299740,Rapid Rounds,ラピッドラウンド,weapon,1,83652,24.25
+3862866912,Restorative Shot,ヒーリングショット,weapon,1,79254,22.98
+1009965641,Monster Rounds,モンスターラウンド,weapon,1,74021,21.46
+1342610602,Close Quarters,クローズクォーター,weapon,1,71761,20.81
+98582110,Stalker,ストーカー,weapon,2,62860,18.22
+2064029594,Opening Rounds,オープニングラウンド,weapon,2,60246,17.47
+2356412290,Titanic Magazine,巨大拡張マガジン,weapon,2,58928,17.08
+1548066885,Extended Magazine,基礎拡張マガジン,weapon,1,56685,16.43
+3696726732,Toxic Bullets,トキシックバレット,weapon,3,46104,13.37
+2481177645,Hunter's Aura,ハンターオーラ,weapon,3,45144,13.09
+3403085434,Fleetfoot,フリートフット,weapon,2,44437,12.88
+2010028405,Headshot Booster,ヘッドショットブースター,weapon,1,38075,11.04
+2739107182,Burst Fire,バーストファイア,weapon,3,37820,10.96
+709540378,Cultist Sacrifice,サクリファイス,weapon,3,37700,10.93
+26002154,Melee Charge,メレーチャージ,weapon,2,35272,10.23
+2152872419,Sharpshooter,シャープシューター,weapon,3,31717,9.2
+811521119,Tesla Bullets,テスラバレット,weapon,3,31624,9.17
+395867183,Mystic Shot,ミスティックショット,weapon,2,30501,8.84
+3331811235,Long Range,ロングレンジ,weapon,2,28766,8.34
+4053935515,Headhunter,ヘッドハンター,weapon,3,28349,8.22
+1763073141,Recharging Rush,リチャージラッシュ,weapon,2,27235,7.9
+2226497419,Spiritual Overflow,スピリットオーバーフロー,weapon,4,25753,7.47
+2480592370,Ricochet,リコシェ,weapon,4,23804,6.9
+1144549437,Spirit Shredder,スピリットシュレッダー,weapon,2,22927,6.65
+710436191,Capacitor,コンデンサー,weapon,4,22619,6.56
+2095565695,Point Blank,ポイントブランク,weapon,3,21830,6.33
+1414319208,Berserker,バーサーカー,weapon,3,21362,6.19
+690458959,Express Shot,エクスプレスショット,weapon,3,20825,6.04
+1770441818,Weakening Headshot,イグゾーストヘッドショット,weapon,2,20066,5.82
+381961617,Active Reload,アクティブリロード,weapon,2,19217,5.57
+1113837674,Silencer,サイレンサー,weapon,4,19076,5.53
+3791587546,Weighted Shots,ヘヴィショット,weapon,3,17093,4.96
+1396247347,Lucky Shot,ラッキーショット,weapon,4,16383,4.75
+2678489038,Hollow Point,ホロウポイント,weapon,3,15118,4.38
+800008313,Crushing Fists,クラッシュフィスト,weapon,4,14737,4.27
+3977876567,Kinetic Dash,キネティックダッシュ,weapon,2,14618,4.24
+393974127,Slowing Bullets,スロウバレット,weapon,2,13435,3.9
+4075861416,Spirit Rend,スピリットキラー,weapon,3,12883,3.74
+3884003354,Crippling Headshot,クリップリングショット,weapon,4,11927,3.46
+1798666702,Shadow Weave,シャドウウィーブ,weapon,3,10658,3.09
+3647584222,Split Shot,スプリットショット,weapon,2,10454,3.03
+2221211450,Spellslinger,スペルスリンガー,weapon,4,10334,3
+2108215830,Heroic Aura,ヒロイックオーラ,weapon,3,9725,2.82
+2463960640,Escalating Resilience,エスカレートレジリエンス,weapon,3,7612,2.21
+2407033488,Intensifying Magazine,連射強化マガジン,weapon,2,6775,1.96
+3294954488,Ballistic Enchantment,バリスティックエンチャント,weapon,3,6433,1.87
+1932939246,Alchemical Fire,アルケミカルファイア,weapon,3,6386,1.85
+673001892,Armor Piercer,アーマーピアサー,weapon,4,6391,1.85
+365620721,Glass Cannon,グラスキャノン,weapon,4,5260,1.53
+989206714,Blood Tribute,ブラッドトリビュート,weapon,3,3578,1.04
+339443430,Frenzy,フレンジー,weapon,4,2670,0.77
