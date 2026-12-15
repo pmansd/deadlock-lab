@@ -8,19 +8,13 @@ jobs:
     steps:
       - run: |
           A=https://api.deadlock-api.com
+          NOW=$(date +%s); FROM=$(( NOW - 7*86400 ))
+          curl -sS "$A/v1/analytics/hero-counter-stats?match_mode=ranked&min_unix_timestamp=$FROM&min_average_badge=85&same_lane_filter=true" -o c.json
+          python3 -c "
+          import json; c=json.load(open('c.json')); print(type(c).__name__, len(c)); print(json.dumps(c[0])[:900])"
           curl -sS $A/openapi.json -o o.json
-          python3 - <<'PY'
-          import json,re
-          o=json.load(open('o.json'))
-          for p,v in o['paths'].items():
-            g=v.get('get') or v.get('post') or {}
-            txt=json.dumps(g)
-            if re.search(r'lane|laning|net_?worth_at|networth|_at_s|time_s',txt,re.I) and ('analytics' in p or 'matches' in p):
-              print('==',p,'|',(g.get('summary') or '')[:120])
-              for x in g.get('parameters',[]):
-                if re.search(r'lane|worth|time|_s$|_at',x['name'],re.I): print('   ',x['name'],'|',(x.get('description') or '')[:160].replace('\n',' '))
-          # response schemas mentioning lane
-          for n,s in o.get('components',{}).get('schemas',{}).items():
-            t=json.dumps(s)
-            if re.search(r'lane',t,re.I): print('schema',n, [k for k in (s.get('properties') or {}) if re.search('lane|worth',k,re.I)])
-          PY
+          python3 -c "
+          import json,re; o=json.load(open('o.json'))
+          g=o['paths']['/v1/analytics/hero-counter-stats']['get']; print(g.get('description','')[:1200])
+          for x in g.get('parameters',[]): print(' P',x['name'])
+          "
