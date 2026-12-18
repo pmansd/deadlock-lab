@@ -28,11 +28,10 @@ for(const {s,ev} of found){
     const g=root["routes/series.$id.match.$gameNumber"].data;
     if(!g.players?.length){console.log(` G${sm.gameNumber}: no data`);continue;}
     // map team index (0/1) to team name via playerTeams + accounts
-    if(!globalThis._dbg){globalThis._dbg=1; console.log('DBG accounts', JSON.stringify(g.accounts).slice(0,700)); console.log('DBG playerTeams', JSON.stringify(g.playerTeams).slice(0,500)); console.log('DBG ids', g.seriesMatchTeam1Id, g.seriesMatchTeam2Id, JSON.stringify(sm).slice(0,300)); console.log('DBG player0', JSON.stringify(g.players[0]).slice(0,200));}
-    const teamOf={};
-    const accTeam=(acc)=>{ const a=Array.isArray(g.accounts)?g.accounts.find(x=>x.accountId===acc||x.account_id===acc||x.steamAccountId===acc):g.accounts?.[acc]; const tid=a&&(a.teamId??a.team_id??a.rosterTeamId); return tid!=null?(g.playerTeams?.[tid]?.name):null; };
-    for(const p of g.players){ const n=accTeam(p.accountId); if(n) teamOf[p.team]=n; }
-    const c9=Object.entries(teamOf).find(([k,v])=>/cloud ?9|c9/i.test(v||""))?.[0];
+    const w=g.match.winningTeam; const t1IsC9=/cloud ?9/i.test(t1||"")&&sm.team1Id===L.team1?.id || (sm.team1Id===6);
+    const c9Won = sm.team1Id===6 ? sm.team1Won===1 : sm.team2Won===1;
+    const c9 = String(c9Won ? w : 1-w);
+    const teamOf={[c9]:'Cloud9',[c9==='0'?'1':'0']:(sm.team1Id===6?t2:t1)};
     const side=t=>(String(t)===c9?"C9":"OPP");
     const picks=t=>g.players.filter(p=>p.team==t).map(p=>HN[p.heroId]||p.heroId).join(", ");
     const bans=(g.bans||[]).sort((a,b)=>a.seq-b.seq).map(b=>`${b.seq}:${side(b.team)}-${HN[b.heroId]||b.heroId}`).join(" ");
