@@ -6,7 +6,22 @@ jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with: { node-version: 22 }
-      - run: node scripts/c9probe.mjs
+      - run: |
+          A=https://api.deadlock-api.com
+          FROM=$(date -d '2026-11-27' +%s)
+          curl -sS "$A/v1/analytics/hero-counter-stats?match_mode=ranked&min_unix_timestamp=$FROM&min_average_badge=85" -o c.json
+          curl -sS "$A/v1/assets/heroes?language=english&only_active=true" -o he.json
+          python3 - <<'PY'
+          import json
+          c=json.load(open('c.json')); N={h['id']:h['name'] for h in json.load(open('he.json'))}
+          H=[h for h,n in N.items() if n=='Nurse Harrow'][0]
+          rows=[r for r in c if r['hero_id']==H]
+          tw=sum(r['wins'] for r in rows); tm=sum(r['matches_played'] for r in rows); base=tw/tm*100
+          print('Harrow baseline vs all enemies: %.1f%% over %d hero-enemy pairs'%(base,tm))
+          out=[]
+          for r in rows:
+            m=r['matches_played']; wr=r['wins']/m*100
+            out.append((wr-base,N.get(r['enemy_hero_id']),wr,m))
+          out.sort()
+          for d,n,wr,m in out: print('%+5.1f  %-14s harrow wr %.1f%%  (%d)'%(d,n,wr,m))
+          PY
