@@ -6,15 +6,7 @@ jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
-      - run: |
-          A=https://api.deadlock-api.com
-          NOW=$(date +%s); FROM=$(( NOW - 7*86400 ))
-          curl -sS "$A/v1/analytics/hero-counter-stats?match_mode=ranked&min_unix_timestamp=$FROM&min_average_badge=85&same_lane_filter=true" -o c.json
-          python3 -c "
-          import json; c=json.load(open('c.json')); print(type(c).__name__, len(c)); print(json.dumps(c[0])[:900])"
-          curl -sS $A/openapi.json -o o.json
-          python3 -c "
-          import json,re; o=json.load(open('o.json'))
-          g=o['paths']['/v1/analytics/hero-counter-stats']['get']; print(g.get('description','')[:1200])
-          for x in g.get('parameters',[]): print(' P',x['name'])
-          "
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/c9probe.mjs
