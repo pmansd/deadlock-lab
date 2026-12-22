@@ -8,27 +8,21 @@ jobs:
     steps:
       - run: |
           A=https://api.deadlock-api.com
-          for F in 1795999200 1793318400; do
-          curl -sS "$A/v1/analytics/hero-counter-stats?match_mode=ranked&min_unix_timestamp=$F&min_average_badge=85" -o c_$F.json; done
+          F="match_mode=ranked&min_unix_timestamp=1795705200&max_unix_timestamp=1796309999&min_average_badge=85"
+          curl -sS "$A/v1/analytics/item-stats?$F&bucket=hero&include_item_ids=1282141666&min_matches=1" -o is.json
+          curl -sS "$A/v1/analytics/hero-stats?$F" -o hs.json
+          curl -sS "$A/v1/assets/heroes?language=japanese&only_active=true" -o hj.json
           curl -sS "$A/v1/assets/heroes?language=english&only_active=true" -o he.json
           python3 - <<'PY'
-          import json,math
-          N={h['id']:h['name'] for h in json.load(open('he.json'))}
-          H=[h for h,n in N.items() if n=='Nurse Harrow'][0]
-          for F,label in ((1795999200,'since 11/27'),(1793318400,'since 10/27 (30+ days, incl. older patch)')):
-            c=json.load(open(f'c_{F}.json'))
-            # enemy X's baseline win rate vs everyone
-            base={}
-            for r in c:
-              b=base.setdefault(r['hero_id'],[0,0]); b[0]+=r['wins']; b[1]+=r['matches_played']
-            print('==',label)
-            out=[]
-            for r in c:
-              if r['enemy_hero_id']!=H: continue
-              X=r['hero_id']; m=r['matches_played']; wr=r['wins']/m
-              bx=base[X][0]/base[X][1]
-              d=(wr-bx)*100; se=math.sqrt(bx*(1-bx)/m)*100
-              out.append((d/se,N.get(X),wr*100,bx*100,d,m))
-            out.sort(reverse=True)
-            for z,n,wr,bx,d,m in out[:12]: print('  %-13s vsHarrow %.1f%% normal %.1f%% diff %+.1f z=%+.1f n=%d'%(n,wr,bx,d,z,m))
+          import json
+          it=json.load(open('is.json')); hs={h['hero_id']:(h['matches'],h['wins']) for h in json.load(open('hs.json'))}
+          ja={h['id']:h['name'] for h in json.load(open('hj.json'))}; en={h['id']:h['name'] for h in json.load(open('he.json'))}
+          rows=[]
+          for r in it:
+            if r['item_id']!=1282141666: continue
+            h=r['bucket']; m,w=hs.get(h,(0,0))
+            if m: rows.append((r['matches']/m*100, en.get(h,h), ja.get(h,h), r['matches'], m, r['wins']/max(1,r['matches'])*100, w/m*100))
+          rows.sort(reverse=True)
+          print('total buyers',sum(x[3] for x in rows))
+          for x in rows: print('ROW %5.1f%% | %s | %s | bought %d / games %d | buyer wr %.1f%% | hero wr %.1f%%'%x)
           PY
