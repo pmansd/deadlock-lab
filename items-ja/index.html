@@ -168,7 +168,7 @@ footer { padding: 28px 0 48px; color: var(--ink-3); font-size: 13px; }
   <div class="wrap">
     <p class="eyebrow">Deadlock · アイテム効果 · 毎朝7時に更新</p>
     <h1>アイテム効果 日本語訳</h1>
-    <p class="sub">ゲーム内の日本語訳でアイテムの効果を確認できます。アイテムを押すと詳細が開きます。</p>
+    <p class="sub">ゲーム内の日本語訳でアイテムの効果を確認できます（アイテム名は英語表記）。アイテムを押すと詳細が開きます。</p>
     <ul class="meta">
       <li>最終確認：<b id="m-checked">—</b></li>
       <li>バージョン：<b id="m-version">—</b></li>
@@ -421,7 +421,9 @@ window.addEventListener("hashchange", () => { if (!location.hash || ["#normal", 
     $("#normal .cats").outerHTML = `<p class="empty">データを読み込めませんでした。時間をおいて再読み込みしてください。</p>`;
     return;
   }
-  for (const it of DATA.items) { BY_ID.set(it.id, it); BY_SLUG.set(slug(it.cls), it); }
+  // Item names are shown in English everywhere (effects stay in Japanese).
+  for (const it of DATA.items) { it.name_ja = it.name; it.name = it.name_en; BY_ID.set(it.id, it); BY_SLUG.set(slug(it.cls), it); }
+  for (const e of HIST.entries || []) for (const h of e.items) h.name = h.name_en || h.name;
   for (const it of DATA.items) for (const c of it.components || []) { if (!PARENTS.has(c)) PARENTS.set(c, []); PARENTS.get(c).push(it.id); }
   $("#m-checked").textContent = fmtJst(DATA.checkedAt);
   $("#m-version").textContent = DATA.version;

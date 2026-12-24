@@ -92,6 +92,18 @@ async function loadGameEnglish() {
   return loc;
 }
 
+// Japanese game localization files copied from a game install into the repo
+// (the API and the GitHub mirror do not carry them for event items).
+async function loadGameJapanese() {
+  const { readdir } = await import("node:fs/promises");
+  const dir = join(OUT, "game-loc");
+  const loc = {};
+  if (!(await exists(dir))) return loc;
+  for (const f of await readdir(dir)) if (/_japanese\.txt$/.test(f)) parseLoc(await readFile(join(dir, f), "utf8"), loc);
+  console.log(`Japanese game files: ${Object.keys(loc).length} strings`);
+  return loc;
+}
+
 // ---------------------------------------------------------------- text
 
 const SVG_TAGS = new Set(["svg", "path", "g", "defs", "clippath", "rect", "circle", "ellipse", "polygon", "polyline", "line", "lineargradient", "radialgradient", "stop", "mask", "use"]);
@@ -150,7 +162,7 @@ const fmtNum = (v) => {
   return String(Math.round(n * 100) / 100);
 };
 
-function buildItems(ja, en, game) {
+function buildItems(ja, en, game, gameJa = {}) {
   const EN = new Map(en.map((i) => [i.id, i]));
   const byClass = new Map(en.map((i) => [i.class_name, i.id]));
   const items = [];
@@ -165,32 +177,38 @@ function buildItems(ja, en, game) {
 
     const gname = game[cls.toLowerCase()];
     const nameEn = !isInternal(e.name) ? e.name : gname || cls;
-    const nameJa = !isInternal(j.name) && j.name !== e.name ? j.name : null;
+    const gj = gameJa[cls.toLowerCase()];
+    const nameJa = !isInternal(j.name) && j.name !== e.name ? j.name : gj && gj !== nameEn ? gj : null;
     let jaOk = !!nameJa;
 
     // Stat labels: Japanese from the API, otherwise English (API, then game files).
     const label = (key) => {
       const pj = j.properties?.[key] || {}, pe = e.properties?.[key] || {};
       const k = key.toLowerCase();
-      const jl = pj.label && pj.label !== pe.label ? pj.label : null;
+      const gjl = gameJa[`${k}_label`];
+      const jl = pj.label && pj.label !== pe.label ? pj.label : gjl && gjl !== (pe.label || game[`${k}_label`]) ? gjl : null;
       return {
         label: jl || pe.label || game[`${k}_label`] || null,
         labelEn: pe.label || game[`${k}_label`] || null,
-        postfix: pj.postfix ?? pe.postfix ?? game[`${k}_postfix`] ?? "",
+        postfix: pj.postfix ?? gameJa[`${k}_postfix`] ?? pe.postfix ?? game[`${k}_postfix`] ?? "",
         prefix: pj.prefix ?? pe.prefix ?? game[`${k}_prefix`] ?? "",
         ja: !!jl,
       };
     };
 
-    const inlineName = (k) => {
+    const inlineName = (k, lang = "en") => {
       const l = k.toLowerCase();
+      if (lang === "ja") {
+        const v = gameJa[`inlineattribute_${l}`] || label(k).ja && label(k).label || gameJa[`${l}_label`] || gameJa[`bonus${l}_label`] || gameJa[`statdesc_${l}`];
+        if (v) return v;
+      }
       return game[`inlineattribute_${l}`] || e.properties?.[k]?.label || game[`${l}_label`] || game[`bonus${l}_label`] ||
         game[`statdesc_${l}`] || k.replace(/([a-z])([A-Z])/g, "$1 $2");
     };
 
     // English event text from the game files uses tokens the API normally resolves.
-    const resolveTokens = (s) => s
-      .replace(/\{g:citadel_inline_attribute:'([^']+)'\}/g, (_, k) => `<span class="highlight">${inlineName(k)}</span>`)
+    const resolveTokens = (s, lang = "en") => s
+      .replace(/\{g:citadel_inline_attribute:'([^']+)'\}/g, (_, k) => `<span class="highlight">${inlineName(k, lang)}</span>`)
       .replace(/\{s:sign\}/g, "")
       .replace(/\{s:([A-Za-z0-9_]+)\}/g, (_, k) => {
         const p = e.properties?.[k];
@@ -223,13 +241,19 @@ function buildItems(ja, en, game) {
     // Descriptions the tooltip sections did not carry (older layout / event items).
     const descJ = j.description || {}, descE = e.description || {};
     const gameDesc = game[`${cls.toLowerCase()}_desc`];
+    const gameDescJa = gameJa[`${cls.toLowerCase()}_desc`];
     let descPool = [];
     const pickDesc = (type) => {
       const keys = type === "active" ? ["active", "desc", "desc2"] : ["passive", "desc", "desc2"];
       for (const k of keys) {
         if (descJ[k] && !descPool.includes(k)) { descPool.push(k); return { ja: descJ[k], en: descE[k] || descJ[k] }; }
       }
-      if (gameDesc && !descPool.includes("game")) { descPool.push("game"); return { ja: null, en: resolveTokens(gameDesc) }; }
+      if ((gameDesc || gameDescJa) && !descPool.includes("game")) {
+        descPool.push("game");
+        const en = gameDesc ? resolveTokens(gameDesc) : null;
+        const jaT = gameDescJa && gameDescJa !== gameDesc ? resolveTokens(gameDescJa, "ja") : null;
+        return { ja: jaT, en: en || jaT };
+      }
       return null;
     };
 
@@ -347,10 +371,10 @@ function jstDate(d = new Date()) {
 }
 
 async function main() {
-  const [ja, en, version, game] = await Promise.all([loadApi("japanese"), loadApi("english"), loadVersion(), loadGameEnglish()]);
+  const [ja, en, version, game, gameJa] = await Promise.all([loadApi("japanese"), loadApi("english"), loadVersion(), loadGameEnglish(), loadGameJapanese()]);
   if (!Array.isArray(ja) || !Array.isArray(en) || ja.length < 100 || en.length < 100) throw new Error("Item data looks incomplete");
 
-  const items = buildItems(ja, en, game);
+  const items = buildItems(ja, en, game, gameJa);
   console.log(`Items: ${items.length} (event ${items.filter((i) => i.event).length}, untranslated ${items.filter((i) => !i.ja).length}), version ${version}`);
 
   await mkdir(OUT, { recursive: true });
