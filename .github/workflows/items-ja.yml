@@ -1,0 +1,44 @@
+name: Daily item translations
+
+on:
+  schedule:
+    # Every day 07:00 JST (= 22:00 UTC). If GitHub skips a day, the next
+    # day's run picks up all the changes since the last successful check.
+    - cron: "0 22 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-commit
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Item data (Deadlock API + game localization)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/items-ja.mjs
+
+      - name: Commit data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/items-ja items/icons
+          if git diff --cached --quiet; then
+            echo "No changes."
+          else
+            git commit -m "Daily item translation update"
+            git pull --rebase
+            git push
+          fi

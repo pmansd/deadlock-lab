@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Deadlock アイテム効果 日本語訳</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23161a20'/%3E%3Ctext x='16' y='22' font-size='16' text-anchor='middle' fill='%23e8b04a' font-family='sans-serif' font-weight='700'%3E%E8%A8%B3%3C/text%3E%3C/svg%3E">
+<style>
+:root {
+  --bg: #f6f4ef; --surface: #ffffff; --ink: #1b1d21; --ink-2: #4a4f58; --ink-3: #7a808a;
+  --rule: #e2ded5; --accent: #b0700f; --accent-soft: #f3e3c4;
+  --weapon: #c46f12; --vitality: #3f8a3a; --spirit: #7b55c4;
+  --weapon-bg: #f6e6d3; --vitality-bg: #dfeedc; --spirit-bg: #e8e0f6;
+  --add: #1f7a3a; --add-bg: #d6f0dc; --del: #b3261e; --del-bg: #f8d9d6;
+  --shadow: 0 20px 60px rgba(0,0,0,.28);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111317; --surface: #181b21; --ink: #eceae5; --ink-2: #b4b8bf; --ink-3: #848a94;
+    --rule: #2a2f37; --accent: #e8b04a; --accent-soft: #3a2e17;
+    --weapon: #e8963a; --vitality: #6cbb5f; --spirit: #a585e6;
+    --weapon-bg: #3a2714; --vitality-bg: #1c3119; --spirit-bg: #2b2140;
+    --add: #7fd99a; --add-bg: #1d3b26; --del: #ff9a90; --del-bg: #4a1f1c;
+    --shadow: 0 20px 60px rgba(0,0,0,.6);
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.7 system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", Meiryo, sans-serif; }
+body.locked { overflow: hidden; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
+header.top { padding: 32px 0 28px; border-bottom: 1px solid var(--rule); }
+.eyebrow { font-size: 12px; letter-spacing: .14em; color: var(--accent); font-weight: 600; margin: 0 0 10px; }
+h1 { font-size: clamp(28px, 5vw, 44px); line-height: 1.2; margin: 0 0 10px; word-break: auto-phrase; }
+.sub { margin: 0; color: var(--ink-2); font-size: 17px; word-break: auto-phrase; max-width: 70ch; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px 28px; margin: 22px 0 0; padding: 0; list-style: none; font-size: 14px; color: var(--ink-2); }
+.meta b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+.jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 0; }
+.jump a { font-size: 13px; padding: 6px 14px; border: 1px solid var(--rule); border-radius: 999px; background: var(--surface); color: var(--ink); text-decoration: none; }
+.jump a:hover { border-color: var(--ink-3); }
+section { padding: 36px 0; border-bottom: 1px solid var(--rule); }
+h2 { font-size: 24px; margin: 0 0 6px; }
+.lede { color: var(--ink-2); margin: 0 0 20px; max-width: 74ch; word-break: auto-phrase; }
+
+/* item grid (wiki style: one column per category, tiers stacked) */
+.cats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; align-items: start; }
+.cat { background: var(--surface); border: 1px solid var(--rule); border-radius: 12px; overflow: hidden; }
+.cat > h3 { margin: 0; padding: 10px 14px; font-size: 16px; color: #fff; background: var(--c); }
+.tier { padding: 10px 12px 12px; border-top: 1px solid var(--rule); }
+.tier:first-of-type { border-top: 0; }
+.tier h4 { margin: 0 0 8px; font-size: 13px; color: var(--ink-2); font-weight: 600; display: flex; gap: 8px; align-items: baseline; }
+.tier h4 small { color: var(--ink-3); font-weight: 400; font-variant-numeric: tabular-nums; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 6px; }
+.tile { position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 8px 4px 6px; border: 1px solid transparent; border-radius: 10px; background: transparent; color: var(--ink); font: inherit; font-size: 12px; line-height: 1.3; text-align: center; cursor: pointer; }
+.tile:hover { background: var(--cb); border-color: var(--c); }
+.tile:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.tile .ic { width: 48px; height: 48px; border-radius: 10px; background: var(--c); display: grid; place-items: center; overflow: hidden; }
+.tile .ic img { width: 38px; height: 38px; object-fit: contain; }
+.tile .ic span { color: #fff; font-weight: 700; font-size: 18px; }
+.tile .nm { word-break: auto-phrase; overflow-wrap: anywhere; }
+.tile .flag { position: absolute; top: 4px; right: 6px; font-size: 10px; line-height: 1; padding: 2px 4px; border-radius: 4px; background: var(--ink-3); color: var(--surface); }
+.tile .act { position: absolute; top: 46px; left: 50%; transform: translateX(-50%); width: 28px; height: 4px; border-radius: 2px; background: var(--ink); opacity: .55; }
+.c-weapon { --c: var(--weapon); --cb: var(--weapon-bg); }
+.c-vitality { --c: var(--vitality); --cb: var(--vitality-bg); }
+.c-spirit { --c: var(--spirit); --cb: var(--spirit-bg); }
+.empty { padding: 28px 16px; text-align: center; color: var(--ink-2); background: var(--surface); border: 1px dashed var(--rule); border-radius: 12px; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; color: var(--ink-3); margin: 12px 2px 0; }
+.legend i { display: inline-block; vertical-align: middle; margin-right: 6px; }
+.legend .l-flag { font-style: normal; font-size: 10px; padding: 2px 4px; border-radius: 4px; background: var(--ink-3); color: var(--surface); }
+.legend .l-act { width: 22px; height: 4px; border-radius: 2px; background: var(--ink); opacity: .55; }
+
+/* history */
+.day { background: var(--surface); border: 1px solid var(--rule); border-radius: 12px; margin: 0 0 10px; }
+.day > summary { list-style: none; cursor: pointer; padding: 12px 16px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; }
+.day > summary::-webkit-details-marker { display: none; }
+.day > summary::before { content: "▸"; color: var(--ink-3); transition: transform .15s; }
+.day[open] > summary::before { transform: rotate(90deg); }
+.day .d { font-weight: 700; font-variant-numeric: tabular-nums; }
+.day .v, .day .n { font-size: 14px; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.day ul { list-style: none; margin: 0; padding: 0 10px 10px; }
+.day li { border-top: 1px solid var(--rule); }
+.hrow { width: 100%; display: flex; align-items: center; gap: 10px; padding: 8px 6px; background: none; border: 0; color: var(--ink); font: inherit; text-align: left; cursor: pointer; border-radius: 8px; }
+.hrow:hover { background: var(--bg); }
+.hrow .ic { width: 32px; height: 32px; border-radius: 7px; background: var(--c); display: grid; place-items: center; flex: none; overflow: hidden; }
+.hrow .ic img { width: 26px; height: 26px; }
+.hrow .ic span { color: #fff; font-weight: 700; font-size: 13px; }
+.hrow .nm { font-weight: 600; }
+.hrow .kinds { margin-left: auto; display: flex; flex-wrap: wrap; gap: 4px; justify-content: flex-end; }
+.kind { font-size: 11px; line-height: 1; padding: 4px 7px; border-radius: 999px; background: var(--accent-soft); color: var(--ink); white-space: nowrap; }
+.kind.k-add { background: var(--add-bg); color: var(--add); }
+.kind.k-del { background: var(--del-bg); color: var(--del); }
+.started { color: var(--ink-3); font-size: 14px; margin: 14px 2px 0; }
+
+/* detail panel (overlay) */
+.overlay { position: fixed; inset: 0; z-index: 50; background: rgba(10,12,16,.55); display: none; align-items: flex-start; justify-content: center; padding: 6vh 12px 12px; overflow-y: auto; }
+.overlay.on { display: flex; }
+.panel { position: relative; width: min(560px, 100%); background: var(--surface); color: var(--ink); border-radius: 14px; box-shadow: var(--shadow); overflow: hidden; margin-bottom: 6vh; }
+.panel:focus { outline: none; }
+.panel .close { position: absolute; top: 10px; right: 10px; width: 34px; height: 34px; border-radius: 50%; border: 0; background: rgba(0,0,0,.25); color: #fff; font-size: 20px; line-height: 1; cursor: pointer; }
+.panel .close:focus-visible { outline: 2px solid #fff; }
+.ph { display: flex; gap: 14px; align-items: center; padding: 16px 52px 16px 16px; background: var(--c); color: #fff; }
+.ph .ic { width: 60px; height: 60px; border-radius: 12px; background: rgba(0,0,0,.18); display: grid; place-items: center; flex: none; }
+.ph .ic img { width: 48px; height: 48px; }
+.ph .ic span { font-size: 22px; font-weight: 700; }
+.ph h3 { margin: 0; font-size: 21px; line-height: 1.3; }
+.ph .en { font-size: 13px; opacity: .8; }
+.ph .sub2 { font-size: 13px; opacity: .92; margin-top: 2px; font-variant-numeric: tabular-nums; }
+.pb { padding: 6px 16px 16px; }
+.notice { margin: 12px 0 0; font-size: 13px; color: var(--ink-2); background: var(--bg); border-radius: 8px; padding: 8px 10px; }
+.sec { margin-top: 14px; }
+.sec-h { display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 700; letter-spacing: .06em; color: var(--ink-3); margin: 0 0 6px; }
+.sec-h .cd { margin-left: auto; font-weight: 600; color: var(--ink-2); letter-spacing: 0; font-variant-numeric: tabular-nums; }
+.sec-h::after { content: ""; flex: 1; height: 1px; background: var(--rule); order: 1; }
+.sec-h .cd { order: 2; }
+.blk + .blk { margin-top: 10px; }
+.txt { margin: 0 0 8px; color: var(--ink); word-break: auto-phrase; }
+.txt .highlight { font-weight: 700; }
+.txt .diminish { color: var(--ink-3); font-size: 14px; }
+.ico svg { width: 1em; height: 1em; vertical-align: -.14em; margin: 0 .1em; }
+.ico svg path, .ico svg rect, .ico svg circle { fill: currentColor; }
+.txt img { height: 1em; vertical-align: -.14em; }
+.imps { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 8px; }
+.imp { flex: 1 1 140px; background: var(--cb); border-radius: 10px; padding: 8px 10px; }
+.imp b { display: block; font-size: 20px; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.imp span { font-size: 13px; color: var(--ink-2); }
+.stats { list-style: none; margin: 0; padding: 0; }
+.stats li { display: flex; gap: 10px; align-items: baseline; padding: 3px 0; border-bottom: 1px dashed var(--rule); font-size: 15px; }
+.stats li:last-child { border-bottom: 0; }
+.stats .v { min-width: 64px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.neg { color: var(--del); }
+.scale { display: inline-block; margin-left: 6px; font-size: 11px; font-weight: 600; padding: 1px 6px; border-radius: 999px; background: var(--spirit-bg); color: var(--spirit); white-space: nowrap; }
+.rel { margin-top: 16px; font-size: 14px; color: var(--ink-2); }
+.rel b { display: block; font-size: 12px; letter-spacing: .06em; color: var(--ink-3); margin-bottom: 4px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { display: inline-flex; align-items: center; gap: 6px; font: inherit; font-size: 13px; padding: 4px 10px 4px 4px; border-radius: 999px; border: 1px solid var(--rule); background: var(--surface); color: var(--ink); cursor: pointer; }
+.chip:hover { border-color: var(--c); }
+.chip img, .chip .dot { width: 22px; height: 22px; border-radius: 50%; background: var(--c); }
+.chip img { padding: 2px; }
+
+/* history diff */
+.chg { margin-top: 14px; }
+.chg .f { display: flex; align-items: center; gap: 8px; margin: 0 0 6px; font-size: 14px; font-weight: 700; }
+.ba { display: grid; grid-template-columns: 52px 1fr; gap: 4px 8px; font-size: 15px; }
+.ba .t { font-size: 12px; color: var(--ink-3); padding-top: 2px; }
+.ba .x { white-space: pre-wrap; word-break: auto-phrase; overflow-wrap: anywhere; }
+del.d { background: var(--del-bg); color: var(--del); text-decoration: line-through; text-decoration-thickness: 1px; border-radius: 3px; }
+ins.d { background: var(--add-bg); color: var(--add); text-decoration: none; font-weight: 600; border-radius: 3px; }
+.none { color: var(--ink-3); }
+.cur-link { margin-top: 18px; }
+.cur-link button { font: inherit; font-size: 14px; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--rule); background: var(--surface); color: var(--ink); cursor: pointer; }
+
+.prose p, .prose li { color: var(--ink-2); max-width: 74ch; }
+.prose ul { padding-left: 20px; }
+a { color: var(--accent); text-underline-offset: 2px; }
+footer { padding: 28px 0 48px; color: var(--ink-3); font-size: 13px; }
+
+@media (max-width: 760px) {
+  .cats { grid-template-columns: 1fr; }
+  .tiles { grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); }
+  .overlay { padding-top: 12px; }
+  .hrow .kinds { max-width: 50%; }
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="eyebrow">Deadlock · アイテム効果 · 毎朝7時に更新</p>
+    <h1>アイテム効果 日本語訳</h1>
+    <p class="sub">ゲーム内の日本語訳でアイテムの効果を確認できます。アイテムを押すと詳細が開きます。</p>
+    <ul class="meta">
+      <li>最終確認：<b id="m-checked">—</b></li>
+      <li>バージョン：<b id="m-version">—</b></li>
+      <li>掲載数：<b id="m-count">—</b></li>
+    </ul>
+    <nav class="jump"><a href="#normal">通常アイテム</a><a href="#event">イベント・ブローカーアイテム</a><a href="#history">更新履歴</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="normal">
+    <h2>通常アイテム</h2>
+    <p class="lede">ショップで買えるアイテムです。並びは wiki と同じく、カテゴリごとにティア順・英語名順です。</p>
+    <div class="cats" data-group="normal"></div>
+    <div class="legend"><span><i class="l-act"></i>アクティブアイテム</span><span><i class="l-flag">英</i>日本語訳がないため英語で表示</span></div>
+  </section>
+
+  <section id="event">
+    <h2>イベント・ブローカーアイテム</h2>
+    <p class="lede">期間限定のイベントやブローカーのアイテムです。日本語訳がゲームデータにないものは、ゲームの英語テキストで表示しています。</p>
+    <div class="cats" data-group="event"></div>
+  </section>
+
+  <section id="history">
+    <h2>更新履歴</h2>
+    <p class="lede">毎朝7時の確認で変化が見つかったアイテムです（直近30日分）。アイテムを押すと、変更前と変更後を並べて表示します。日付は「変化を見つけた日」で、パッチの配信日とは1日ずれることがあります。</p>
+    <div id="hist"></div>
+    <p class="started" id="hist-started"></p>
+  </section>
+
+  <section class="prose" id="about">
+    <h2>データと注意事項</h2>
+    <ul>
+      <li><b>日本語訳：</b>ゲームのデータに含まれる日本語訳をそのまま使っています（<a href="https://deadlock-api.com/" rel="noopener">Deadlock API</a> 経由）。こちらで翻訳した文章はありません。</li>
+      <li><b>英語表示のもの：</b>ゲームデータに日本語訳がないアイテム・文章・項目名は、ゲームの英語テキストで表示しています。イベントアイテムの英語テキストは、ゲームファイルを記録している <a href="https://github.com/SteamTracking/GameTracking-Deadlock" rel="noopener">GameTracking-Deadlock</a> から取得しています。</li>
+      <li><b>掲載範囲：</b>現在ショップで買えるアイテムのみ。削除・無効化されたアイテムは載せていません。</li>
+      <li><b>更新：</b>毎朝7時（日本時間）に確認します。GitHub 側の都合で実行されない日は、翌日の確認でまとめて反映されます。データ元の更新がゲームより遅れることもあります。</li>
+    </ul>
+    <p>このサイトは非公式のファンプロジェクトです。Valve および Deadlock API とは関係がなく、承認も受けていません。Deadlock とアイテムのアイコン・テキストは Valve Corporation の著作物・商標です。</p>
+  </section>
+</main>
+
+<footer><div class="wrap">データ元：<a href="https://deadlock-api.com/" rel="noopener">Deadlock API</a>・<a href="https://github.com/SteamTracking/GameTracking-Deadlock" rel="noopener">GameTracking-Deadlock</a> · ソースコードとデータ：<a href="https://github.com/pmansd/deadlock-lab">GitHub</a></div></footer>
+
+<div class="overlay" id="ov" aria-hidden="true">
+  <div class="panel" role="dialog" aria-modal="true" aria-labelledby="p-title" tabindex="-1" id="panel"></div>
+</div>
+
+<script>
+const $ = (s, el = document) => el.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const SLOTS = [["weapon", "武器"], ["vitality", "バイタリティ"], ["spirit", "スピリット"]];
+const SLOT_JA = Object.fromEntries(SLOTS);
+const TIER_COST = { 1: 800, 2: 1600, 3: 3200, 4: 6400 };
+const tierName = (t) => (t === 5 ? "T5（ストリートブロウル）" : `T${t}`);
+const SEC_JA = { innate: "", passive: "パッシブ", active: "アクティブ" };
+const KIND_CLASS = { "追加": "k-add", "削除": "k-del" };
+const slug = (cls) => cls.replace(/^upgrade_/, "");
+const fmtJst = (iso) => {
+  if (!iso) return "—";
+  const d = new Date(new Date(iso).getTime() + 9 * 3600e3);
+  const p = (n) => String(n).padStart(2, "0");
+  return `${d.getUTCFullYear()}/${p(d.getUTCMonth() + 1)}/${p(d.getUTCDate())} ${p(d.getUTCHours())}:${p(d.getUTCMinutes())}`;
+};
+
+let DATA = null, HIST = null, BY_ID = new Map(), BY_SLUG = new Map(), PARENTS = new Map();
+let lastFocus = null;
+
+function iconHtml(it, cls = "ic") {
+  return `<span class="${cls}">${it.icon ? `<img src="../items/icons/${it.id}.webp" alt="" loading="lazy" decoding="async">` : `<span>${esc((it.name_en || "?")[0])}</span>`}</span>`;
+}
+
+function expandIcons(root) {
+  root.querySelectorAll("i.ico[data-s]").forEach((i) => { i.innerHTML = DATA.svgs[+i.dataset.s] || ""; i.removeAttribute("data-s"); });
+}
+
+// ---------------------------------------------------------------- lists
+function renderGroup(group) {
+  const host = $(`.cats[data-group="${group}"]`);
+  const items = DATA.items.filter((i) => (group === "event") === !!i.event);
+  if (!items.length) {
+    host.outerHTML = `<p class="empty">${group === "event" ? "現在、イベント・ブローカーのアイテムはありません。" : "アイテムがありません。"}</p>`;
+    return;
+  }
+  host.innerHTML = SLOTS.map(([slot, label]) => {
+    const own = items.filter((i) => i.slot === slot);
+    if (!own.length) return "";
+    const tiers = [...new Set(own.map((i) => i.tier))].sort((a, b) => a - b);
+    return `<div class="cat c-${slot}"><h3>${label}</h3>${tiers.map((t) => {
+      const list = own.filter((i) => i.tier === t);
+      const costs = [...new Set(list.map((i) => i.cost))];
+      const cost = costs.length === 1 && costs[0] < 9000 ? `${costs[0].toLocaleString("ja-JP")} ソウル` : (TIER_COST[t] && t < 5 ? `${TIER_COST[t].toLocaleString("ja-JP")} ソウル` : "");
+      return `<div class="tier"><h4>${tierName(t)}<small>${cost}</small></h4><div class="tiles">${list.map((i) =>
+        `<button type="button" class="tile" data-id="${i.id}" title="${esc(i.name_en)}">${iconHtml(i)}${i.active ? '<span class="act" aria-hidden="true"></span>' : ""}${i.ja ? "" : '<span class="flag" aria-label="英語表示">英</span>'}<span class="nm">${esc(i.name)}</span></button>`).join("")}</div></div>`;
+    }).join("")}</div>`;
+  }).join("");
+}
+
+// ---------------------------------------------------------------- panel
+function openOverlay(html, slot, hash) {
+  const panel = $("#panel");
+  panel.className = `panel c-${slot || "weapon"}`;
+  panel.innerHTML = `<button type="button" class="close" aria-label="閉じる">×</button>${html}`;
+  expandIcons(panel);
+  if (!$("#ov").classList.contains("on")) lastFocus = document.activeElement;
+  $("#ov").classList.add("on");
+  $("#ov").setAttribute("aria-hidden", "false");
+  document.body.classList.add("locked");
+  $("#ov").scrollTop = 0;
+  panel.focus({ preventScroll: true });
+  if (hash && location.hash !== "#" + hash) history.replaceState(null, "", "#" + hash);
+}
+function closeOverlay() {
+  $("#ov").classList.remove("on");
+  $("#ov").setAttribute("aria-hidden", "true");
+  document.body.classList.remove("locked");
+  if (location.hash && !["#normal", "#event", "#history", "#about"].includes(location.hash)) history.replaceState(null, "", location.pathname + location.search);
+  if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
+}
+
+function head(it, extra = "") {
+  const cost = it.cost && it.cost < 9000 ? ` · ${it.cost.toLocaleString("ja-JP")} ソウル` : "";
+  return `<div class="ph">${iconHtml(it)}<div><h3 id="p-title">${esc(it.name)}</h3>${it.name !== it.name_en ? `<div class="en">${esc(it.name_en)}</div>` : ""}<div class="sub2">${SLOT_JA[it.slot] || ""} · ${tierName(it.tier)}${cost}${it.event ? " · イベント" : ""}${extra}</div></div></div>`;
+}
+
+function statVal(s) {
+  return `${esc(s.value)}${s.scale ? `<span class="scale">${s.scale.type === "spirit" ? `スピリット ×${esc(s.scale.x)}` : `ブーン毎 +${esc(s.scale.x)}`}</span>` : ""}`;
+}
+
+function itemPanel(it) {
+  let body = "";
+  if (!it.ja) body += `<p class="notice">ゲームデータに日本語訳がない部分は、英語のまま表示しています。</p>`;
+  for (const s of it.sections) {
+    let cd = "";
+    const blocks = s.blocks.map((b) => {
+      const imps = b.stats.filter((x) => x.kind === "imp");
+      const rest = b.stats.filter((x) => x.kind !== "imp" && !(s.type === "active" && x.k === "AbilityCooldown" && (cd = x.value)));
+      return `<div class="blk">${b.text ? `<p class="txt">${b.text}</p>` : ""}` +
+        (imps.length ? `<div class="imps">${imps.map((x) => `<div class="imp"><b class="${x.neg ? "neg" : ""}">${statVal(x)}</b><span>${esc(x.label)}</span></div>`).join("")}</div>` : "") +
+        (rest.length ? `<ul class="stats">${rest.map((x) => `<li><span class="v ${x.neg ? "neg" : ""}">${statVal(x)}</span><span>${esc(x.label)}</span></li>`).join("")}</ul>` : "") + `</div>`;
+    }).join("");
+    const title = SEC_JA[s.type];
+    body += `<div class="sec">${title || cd ? `<div class="sec-h"><span>${title}</span>${cd ? `<span class="cd">クールダウン ${esc(cd)}</span>` : ""}</div>` : ""}${blocks}</div>`;
+  }
+  const chip = (id) => { const c = BY_ID.get(id); return c ? `<button type="button" class="chip c-${c.slot}" data-id="${c.id}">${c.icon ? `<img src="../items/icons/${c.id}.webp" alt="">` : '<span class="dot"></span>'}${esc(c.name)}</button>` : ""; };
+  if (it.components?.length) body += `<div class="rel"><b>素材</b><div class="chips">${it.components.map(chip).join("")}</div></div>`;
+  const up = PARENTS.get(it.id) || [];
+  if (up.length) body += `<div class="rel"><b>上位アイテム</b><div class="chips">${up.map(chip).join("")}</div></div>`;
+  const hist = [];
+  for (const e of HIST?.entries || []) for (const h of e.items) if (h.id === it.id) hist.push(e.date);
+  if (hist.length) body += `<div class="rel"><b>最近の更新</b><div class="chips">${hist.map((d) => `<button type="button" class="chip" data-hist="${d}|${it.id}">${d.replace(/-/g, "/")}</button>`).join("")}</div></div>`;
+  return head(it) + `<div class="pb">${body}</div>`;
+}
+
+function showItem(id) {
+  const it = BY_ID.get(+id);
+  if (it) openOverlay(itemPanel(it), it.slot, slug(it.cls));
+}
+
+// token diff: words for Latin text, single characters for Japanese
+function tokens(s) { return String(s).match(/[A-Za-z0-9.,%+\-']+|\s+|[\s\S]/gu) || []; }
+function diff(a, b) {
+  const A = tokens(a), B = tokens(b), n = A.length, m = B.length;
+  if (n * m > 400000) return { before: `<del class="d">${esc(a)}</del>`, after: `<ins class="d">${esc(b)}</ins>` };
+  const L = Array.from({ length: n + 1 }, () => new Uint16Array(m + 1));
+  for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--) L[i][j] = A[i] === B[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+  let i = 0, j = 0, x = "", y = "";
+  const flush = (arr, tag) => (arr.length ? `<${tag} class="d">${esc(arr.join(""))}</${tag}>` : "");
+  let da = [], db = [];
+  while (i < n || j < m) {
+    if (i < n && j < m && A[i] === B[j]) { x += flush(da, "del"); y += flush(db, "ins"); da = []; db = []; x += esc(A[i]); y += esc(B[j]); i++; j++; }
+    else if (j < m && (i === n || L[i][j + 1] >= L[i + 1][j])) db.push(B[j++]);
+    else da.push(A[i++]);
+  }
+  x += flush(da, "del"); y += flush(db, "ins");
+  return { before: x, after: y };
+}
+
+function histPanel(date, id) {
+  const entry = HIST.entries.find((e) => e.date === date);
+  const h = entry?.items.find((x) => x.id === +id);
+  if (!h) return null;
+  const cur = BY_ID.get(h.id);
+  const it = { ...h, icon: cur ? cur.icon : h.icon ?? true, cost: cur?.cost };
+  let body = "";
+  for (const c of h.changes) {
+    const k = `<span class="kind ${KIND_CLASS[c.kind] || ""}">${esc(c.kind)}</span>`;
+    if (c.kind === "追加") { body += `<div class="chg"><div class="f">${k}この日にショップに追加されました</div></div>`; continue; }
+    if (c.kind === "削除") { body += `<div class="chg"><div class="f">${k}この日にショップから外れました</div></div>`; continue; }
+    const d = diff(c.before || "", c.after || "");
+    body += `<div class="chg"><div class="f">${k}${esc(c.field)}</div><div class="ba"><span class="t">変更前</span><span class="x">${c.before ? d.before : '<span class="none">なし</span>'}</span><span class="t">変更後</span><span class="x">${c.after ? d.after : '<span class="none">なし</span>'}</span></div></div>`;
+  }
+  if (cur) body += `<div class="cur-link"><button type="button" data-id="${cur.id}">現在の効果をすべて見る</button></div>`;
+  return { html: head(it, ` · ${date.replace(/-/g, "/")} の更新（バージョン ${entry.version}）`) + `<div class="pb">${body}</div>`, slot: h.slot };
+}
+
+function showHist(date, id) {
+  const p = histPanel(date, id);
+  const h = HIST.entries.find((e) => e.date === date)?.items.find((x) => x.id === +id);
+  if (p) openOverlay(p.html, p.slot, `h-${date.replace(/-/g, "")}-${slug(h.cls)}`);
+}
+
+// ---------------------------------------------------------------- history list
+function renderHistory() {
+  const host = $("#hist");
+  const entries = HIST?.entries || [];
+  $("#hist-started").textContent = HIST?.started ? `履歴は ${HIST.started.replace(/-/g, "/")} から記録しています。それより前の変更は載っていません。` : "";
+  if (!entries.length) { host.innerHTML = `<p class="empty">直近30日間に見つかった変更はまだありません。</p>`; return; }
+  host.innerHTML = entries.map((e, n) => `<details class="day"${n === 0 ? " open" : ""}><summary><span class="d">${e.date.replace(/-/g, "/")}</span><span class="v">バージョン ${e.version}</span><span class="n">${e.items.length} アイテム</span></summary><ul>${
+    e.items.map((h) => {
+      const cur = BY_ID.get(h.id);
+      const icon = iconHtml({ ...h, icon: cur ? cur.icon : false });
+      return `<li class="c-${h.slot}"><button type="button" class="hrow" data-hist="${e.date}|${h.id}">${icon}<span><span class="nm">${esc(h.name)}</span>${h.event ? ' <span class="kind">イベント</span>' : ""}</span><span class="kinds">${h.kinds.map((k) => `<span class="kind ${KIND_CLASS[k] || ""}">${esc(k)}</span>`).join("")}</span></button></li>`;
+    }).join("")}</ul></details>`).join("");
+}
+
+// ---------------------------------------------------------------- routing & events
+function route() {
+  const h = decodeURIComponent(location.hash.slice(1));
+  if (!h || !DATA) return;
+  const m = h.match(/^h-(\d{4})(\d{2})(\d{2})-(.+)$/);
+  if (m) {
+    const date = `${m[1]}-${m[2]}-${m[3]}`;
+    const it = HIST?.entries.find((e) => e.date === date)?.items.find((x) => slug(x.cls) === m[4]);
+    if (it) return showHist(date, it.id);
+  }
+  const it = BY_SLUG.get(h);
+  if (it) showItem(it.id);
+}
+
+document.addEventListener("click", (ev) => {
+  const t = ev.target.closest("[data-id], [data-hist], .close");
+  if (ev.target.id === "ov") return closeOverlay();
+  if (!t) return;
+  if (t.classList.contains("close")) return closeOverlay();
+  if (t.dataset.hist) { const [d, id] = t.dataset.hist.split("|"); return showHist(d, id); }
+  if (t.dataset.id) showItem(t.dataset.id);
+});
+document.addEventListener("keydown", (ev) => { if (ev.key === "Escape" && $("#ov").classList.contains("on")) closeOverlay(); });
+window.addEventListener("hashchange", () => { if (!location.hash || ["#normal", "#event", "#history", "#about"].includes(location.hash)) { if ($("#ov").classList.contains("on")) closeOverlay(); } else route(); });
+
+(async function init() {
+  try {
+    const [d, h] = await Promise.all([
+      fetch("../data/items-ja/items.json", { cache: "no-cache" }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }),
+      fetch("../data/items-ja/history.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : { entries: [] })).catch(() => ({ entries: [] })),
+    ]);
+    DATA = d; HIST = h;
+  } catch (err) {
+    $("#normal .cats").outerHTML = `<p class="empty">データを読み込めませんでした。時間をおいて再読み込みしてください。</p>`;
+    return;
+  }
+  for (const it of DATA.items) { BY_ID.set(it.id, it); BY_SLUG.set(slug(it.cls), it); }
+  for (const it of DATA.items) for (const c of it.components || []) { if (!PARENTS.has(c)) PARENTS.set(c, []); PARENTS.get(c).push(it.id); }
+  $("#m-checked").textContent = fmtJst(DATA.checkedAt);
+  $("#m-version").textContent = DATA.version;
+  const ev = DATA.items.filter((i) => i.event).length;
+  $("#m-count").textContent = `${DATA.items.length - ev} ＋ イベント ${ev}`;
+  renderGroup("normal");
+  renderGroup("event");
+  renderHistory();
+  route();
+})();
+</script>
+</body>
+</html>

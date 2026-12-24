@@ -43,3 +43,10 @@ Connect this repository in Cloudflare Pages with **no build command** and **buil
 ## Disclaimer
 
 Unofficial fan project, not affiliated with or endorsed by Valve or Deadfrag. Deadlock is a trademark of Valve Corporation. Hero and item names come from Deadfrag's data; no game art is used.
+
+## Item translations (`/items-ja/`)
+
+Every shop item's effect in the game's own Japanese localization, checked every day at 07:00 JST by `.github/workflows/items-ja.yml` (`scripts/items-ja.mjs`).
+
+- **Sources:** Deadlock API item assets (Japanese and English). Text the API does not have yet (e.g. event items) comes from the game's English localization files mirrored by [SteamTracking/GameTracking-Deadlock](https://github.com/SteamTracking/GameTracking-Deadlock).
+- **Files:** `data/items-ja/items.json` (current items) and `data/items-ja/history.json` (changes found by each daily check, last 30 days, starting from the first run).
