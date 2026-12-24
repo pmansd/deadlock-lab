@@ -10,12 +10,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          A=https://api.deadlock-api.com
+          W=https://deadlock.wiki
           mkdir -p dump
-          curl -sS "$A/v1/assets/items/by-type/upgrade?language=japanese" -o dump/ja.json
-          curl -sS "$A/v1/assets/items/by-type/upgrade?language=english" -o dump/en.json
-          curl -sS "$A/v1/assets/client-versions" -o dump/cv.json
-          curl -sS -I "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/scrooges_ledger.webp" | head -3 > dump/icon_head.txt
-          ls -la dump
+          curl -sSL -A "deadlock-lab/1.0" "$W/api.php?action=parse&page=Scrooge%27s_Ledger&prop=wikitext&format=json" -o dump/w_scrooge.json
+          curl -sSL -A "deadlock-lab/1.0" "$W/Data:ItemData.json?action=raw" -o dump/w_itemdata.json
+          curl -sSL -A "deadlock-lab/1.0" "$W/api.php?action=query&list=search&srsearch=upgrade_scrooges_ledger&srnamespace=*&format=json" -o dump/w_search.json
+          curl -sSL -A "deadlock-lab/1.0" "$W/api.php?action=parse&page=Items&prop=wikitext&format=json" -o dump/w_items.json
+          ls -la dump; head -c 300 dump/w_itemdata.json
           git config user.name pmansd; git config user.email pmansd@users.noreply.github.com
           git add dump && git commit -qm "dump" && git push -q
