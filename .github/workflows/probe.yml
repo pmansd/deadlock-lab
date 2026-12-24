@@ -10,12 +10,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          W=https://deadlock.wiki
           mkdir -p dump
-          curl -sSL -A "deadlock-lab/1.0" "$W/api.php?action=parse&page=Scrooge%27s_Ledger&prop=wikitext&format=json" -o dump/w_scrooge.json
-          curl -sSL -A "deadlock-lab/1.0" "$W/Data:ItemData.json?action=raw" -o dump/w_itemdata.json
-          curl -sSL -A "deadlock-lab/1.0" "$W/api.php?action=query&list=search&srsearch=upgrade_scrooges_ledger&srnamespace=*&format=json" -o dump/w_search.json
-          curl -sSL -A "deadlock-lab/1.0" "$W/api.php?action=parse&page=Items&prop=wikitext&format=json" -o dump/w_items.json
-          ls -la dump; head -c 300 dump/w_itemdata.json
+          R=SteamTracking/GameTracking-Deadlock
+          curl -sS "https://api.github.com/repos/$R" | grep -E '"(full_name|pushed_at|default_branch)"' > dump/info.txt
+          curl -sS "https://api.github.com/repos/$R/git/trees/HEAD?recursive=1" -o tree.json
+          python3 -c "
+          import json;t=json.load(open('tree.json'));p=[x['path'] for x in t.get('tree',[]) if 'localization' in x['path'] and ('english' in x['path'] or 'japanese' in x['path'])];open('dump/loc_paths.txt','w').write('\n'.join(p)); print(len(p), t.get('truncated'))"
+          for f in $(grep -E 'citadel_(mods|gc_mod)[a-z_]*_(english|japanese)\.txt$' dump/loc_paths.txt); do curl -sS "https://raw.githubusercontent.com/$R/HEAD/$f" -o "dump/$(basename $f)"; done
+          curl -sS "https://api.github.com/repos/$R/commits?per_page=5" | grep -E '"(date|message)"' | head -10 > dump/commits.txt
+          ls -la dump
           git config user.name pmansd; git config user.email pmansd@users.noreply.github.com
           git add dump && git commit -qm "dump" && git push -q
