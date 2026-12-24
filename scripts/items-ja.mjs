@@ -129,12 +129,11 @@ function sanitize(html) {
 }
 
 // Inline SVG icons repeat hundreds of times; store each once.
-const svgs = [];
-const svgIndex = new Map();
+const svgs = {};
 function dedupeSvg(html) {
   return html.replace(/<svg[\s\S]*?<\/svg>/gi, (svg) => {
-    let n = svgIndex.get(svg);
-    if (n == null) { n = svgs.length; svgs.push(svg); svgIndex.set(svg, n); }
+    const n = createHash("sha1").update(svg).digest("hex").slice(0, 8);
+    svgs[n] = svg;
     return `<i class="ico" data-s="${n}"></i>`;
   });
 }
@@ -162,10 +161,24 @@ const fmtNum = (v) => {
   return String(Math.round(n * 100) / 100);
 };
 
-function buildItems(ja, en, game, gameJa = {}) {
+// Claude's translations for text the game has no Japanese for.
+//   data/items-ja/claude-ja.json   { texts: { <key>: { en, ja } }, labels: { <English label>: <Japanese> } }
+// Anything still missing is listed in data/items-ja/untranslated.json for the
+// daily translation task.
+const missing = { texts: {}, labels: {} };
+const textKey = (html) => sig(html);
+
+function buildItems(ja, en, game, gameJa = {}, mt = { texts: {}, labels: {} }) {
   const EN = new Map(en.map((i) => [i.id, i]));
   const byClass = new Map(en.map((i) => [i.class_name, i.id]));
   const items = [];
+  // Official English -> Japanese stat labels seen anywhere in the game data.
+  const JAI = new Map(ja.map((i) => [i.id, i]));
+  const gloss = {};
+  for (const ei of en) for (const [k, p] of Object.entries(ei.properties || {})) {
+    const q = JAI.get(ei.id)?.properties?.[k];
+    if (p?.label && q?.label && q.label !== p.label && /[ぁ-んァ-ヶ一-龠]/.test(q.label)) gloss[p.label] ??= q.label;
+  }
 
   for (const j of ja) {
     const e = EN.get(j.id);
@@ -179,7 +192,17 @@ function buildItems(ja, en, game, gameJa = {}) {
     const nameEn = !isInternal(e.name) ? e.name : gname || cls;
     const gj = gameJa[cls.toLowerCase()];
     const nameJa = !isInternal(j.name) && j.name !== e.name ? j.name : gj && gj !== nameEn ? gj : null;
-    let jaOk = !!nameJa;
+    let hasEn = false, hasMt = false;
+    const pickText = (textJa, src) => {
+      if (textJa) return { text: cleanText(textJa) };
+      if (!src) return { text: null };
+      const html = cleanText(src), key = textKey(html);
+      const t = mt.texts[key];
+      if (t?.ja) { hasMt = true; return { text: t.ja, mt: true }; }
+      hasEn = true;
+      (missing.texts[key] ||= { en: html, items: [] }).items.push(nameEn);
+      return { text: html };
+    };
 
     // Stat labels: Japanese from the API, otherwise English (API, then game files).
     const label = (key) => {
@@ -187,12 +210,16 @@ function buildItems(ja, en, game, gameJa = {}) {
       const k = key.toLowerCase();
       const gjl = gameJa[`${k}_label`];
       const jl = pj.label && pj.label !== pe.label ? pj.label : gjl && gjl !== (pe.label || game[`${k}_label`]) ? gjl : null;
+      const en = pe.label || game[`${k}_label`] || null;
+      const gl = !jl && en ? gloss[en] : null;
+      const ml = !jl && !gl && en ? mt.labels[en] : null;
       return {
-        label: jl || pe.label || game[`${k}_label`] || null,
-        labelEn: pe.label || game[`${k}_label`] || null,
+        label: jl || gl || ml || en,
+        mt: !!ml,
+        labelEn: en,
         postfix: pj.postfix ?? gameJa[`${k}_postfix`] ?? pe.postfix ?? game[`${k}_postfix`] ?? "",
         prefix: pj.prefix ?? pe.prefix ?? game[`${k}_prefix`] ?? "",
-        ja: !!jl,
+        ja: !!(jl || gl),
       };
     };
 
@@ -212,7 +239,7 @@ function buildItems(ja, en, game, gameJa = {}) {
       .replace(/\{s:sign\}/g, "")
       .replace(/\{s:([A-Za-z0-9_]+)\}/g, (_, k) => {
         const p = e.properties?.[k];
-        return p && p.value != null ? fmtNum(p.value) + (label(k).postfix || "") : "";
+        return p && p.value != null ? fmtNum(String(p.value).replace(/[^\d.\-]+$/, "")) : "";
       });
 
     const stat = (key, kind) => {
@@ -222,12 +249,15 @@ function buildItems(ja, en, game, gameJa = {}) {
       if (n === 0 && key.startsWith("Ability")) return null;
       const L = label(key);
       if (!L.label) return null; // the game does not show unlabelled values either
+      if (L.mt) hasMt = true;
+      else if (!L.ja && !/[ぁ-んァ-ヶ一-龠]/.test(L.label)) { hasEn = true; (missing.labels[L.label] ||= { items: [] }).items.push(nameEn); }
       let raw = String(pj.value).trim();
       const pf = (L.postfix || "").trim();
       if (pf && raw.endsWith(pf)) raw = raw.slice(0, -pf.length).trim();
       let v = fmtNum(raw);
       if (/\{s:sign\}/.test(L.prefix || "") && n > 0) v = "+" + v;
       let post = L.postfix || "";
+      if (post.trim() === "s" && /[ぁ-んァ-ヶ一-龠]/.test(L.label || "")) post = "秒";
       const sf = (j.properties?.[key] || e.properties?.[key])?.scale_function || {};
       let scale = null;
       if (sf.stat_scale) {
@@ -235,7 +265,7 @@ function buildItems(ja, en, game, gameJa = {}) {
         if (sf.specific_stat_scale_type === "ETechPower") scale = { type: "spirit", x: s };
         else if (sf.specific_stat_scale_type === "ELevelUpBoons") scale = { type: "boon", x: s };
       }
-      return { k: key, label: L.label, value: v + post, kind, neg: n < 0 || !!pj.negative_attribute, ...(scale ? { scale } : {}) };
+      return { k: key, label: L.label, value: v + post, kind, neg: n < 0 || !!pj.negative_attribute, ...(scale ? { scale } : {}), ...(L.mt ? { mt: true } : {}) };
     };
 
     // Descriptions the tooltip sections did not carry (older layout / event items).
@@ -270,15 +300,14 @@ function buildItems(ja, en, game, gameJa = {}) {
           if (d) { tj = d.ja; te = d.en; }
         }
         const textJa = tj && te && tj !== te ? tj : null;
-        const text = textJa || te || tj;
-        if (text && !textJa) jaOk = false;
+        const T = pickText(textJa, te || tj);
         const stats = [
           ...(a.important_properties || []).map((k) => stat(k, "imp")),
           ...(a.elevated_properties || []).map((k) => stat(k, "elev")),
           ...(a.properties || []).map((k) => stat(k, "std")),
         ].filter(Boolean);
-        if (!text && !stats.length) return;
-        blocks.push({ text: cleanText(text), en: sig(plain(sanitize(te || ""))), stats });
+        if (!T.text && !stats.length) return;
+        blocks.push({ text: T.text, ...(T.mt ? { mt: true } : {}), en: sig(plain(sanitize(te || ""))), stats });
       });
       if (blocks.length) sections.push({ type, blocks });
     });
@@ -287,18 +316,18 @@ function buildItems(ja, en, game, gameJa = {}) {
       const d = pickDesc(j.activation && j.activation !== "passive" ? "active" : "passive");
       if (d) {
         const textJa = d.ja && d.ja !== d.en ? d.ja : null;
-        if (!textJa) jaOk = false;
-        sections.push({ type: j.activation && j.activation !== "passive" ? "active" : "passive", blocks: [{ text: cleanText(textJa || d.en), en: sig(plain(sanitize(d.en || ""))), stats: [] }] });
+        const T = pickText(textJa, d.en);
+        sections.push({ type: j.activation && j.activation !== "passive" ? "active" : "passive", blocks: [{ text: T.text, ...(T.mt ? { mt: true } : {}), en: sig(plain(sanitize(d.en || ""))), stats: [] }] });
       }
     }
-    for (const s of sections) for (const b of s.blocks) if (b.stats.some((x) => !x.label || /[A-Za-z]/.test(x.label) && !/[ぁ-んァ-ヶ一-龠]/.test(x.label))) jaOk = false;
 
     items.push({
       id: j.id,
       cls,
       name: nameJa || nameEn,
       name_en: nameEn,
-      ja: jaOk,
+      ja: !hasEn && !hasMt,   // fully the game's own Japanese
+      tr: hasEn ? "en" : hasMt ? "mt" : null, // en: some English left, mt: Claude translated
       event,
       slot: j.item_slot_type,
       tier: j.item_tier,
@@ -374,7 +403,9 @@ async function main() {
   const [ja, en, version, game, gameJa] = await Promise.all([loadApi("japanese"), loadApi("english"), loadVersion(), loadGameEnglish(), loadGameJapanese()]);
   if (!Array.isArray(ja) || !Array.isArray(en) || ja.length < 100 || en.length < 100) throw new Error("Item data looks incomplete");
 
-  const items = buildItems(ja, en, game, gameJa);
+  const mtPath = join(OUT, "claude-ja.json");
+  const mt = (await exists(mtPath)) ? JSON.parse(await readFile(mtPath, "utf8")) : { texts: {}, labels: {} };
+  const items = buildItems(ja, en, game, gameJa, { texts: mt.texts || {}, labels: mt.labels || {} });
   console.log(`Items: ${items.length} (event ${items.filter((i) => i.event).length}, untranslated ${items.filter((i) => !i.ja).length}), version ${version}`);
 
   await mkdir(OUT, { recursive: true });
@@ -418,11 +449,18 @@ async function main() {
   hist.entries = hist.entries.filter((e) => e.date >= cutoff).sort((a, b) => b.date.localeCompare(a.date));
 
   // Keep the item file's timestamp when nothing in it changed.
-  const body = { version, items, svgs };
+  const body = { version, items, svgs: Object.fromEntries(Object.entries(svgs).sort()) };
   const same = prevDoc && JSON.stringify({ version: prevDoc.version, items: prevDoc.items, svgs: prevDoc.svgs }) === JSON.stringify(body);
   const doc = { generatedAt: same ? prevDoc.generatedAt : new Date().toISOString(), checkedAt: new Date().toISOString(), ...body };
   await writeFile(itemsPath, JSON.stringify(doc) + "\n");
   await writeFile(histPath, JSON.stringify(hist, null, 1) + "\n");
+  const todo = {
+    note: "Text with no Japanese in the game data and no translation in claude-ja.json yet. Translate into claude-ja.json (texts by key, labels by English label).",
+    texts: Object.entries(missing.texts).map(([key, v]) => ({ key, en: v.en, items: [...new Set(v.items)] })),
+    labels: Object.entries(missing.labels).map(([en, v]) => ({ en, items: [...new Set(v.items)] })),
+  };
+  await writeFile(join(OUT, "untranslated.json"), JSON.stringify(todo, null, 1) + "\n");
+  console.log(`Untranslated: ${todo.texts.length} texts, ${todo.labels.length} labels`);
   console.log(`Wrote ${itemsPath} and ${histPath}`);
 }
 

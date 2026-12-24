@@ -60,6 +60,9 @@ h2 { font-size: 24px; margin: 0 0 6px; }
 .tile .ic span { color: #fff; font-weight: 700; font-size: 18px; }
 .tile .nm { word-break: auto-phrase; overflow-wrap: anywhere; }
 .tile .flag { position: absolute; top: 4px; right: 6px; font-size: 10px; line-height: 1; padding: 2px 4px; border-radius: 4px; background: var(--ink-3); color: var(--surface); }
+.tile .flag.mt, .legend .l-flag.mt, .mtag { background: var(--accent); color: #fff; }
+.mtag { display: inline-block; font-size: 10px; line-height: 1; padding: 2px 4px; border-radius: 4px; margin-left: 6px; vertical-align: .15em; font-weight: 600; }
+.mt-label { text-decoration: underline dotted var(--accent); text-underline-offset: 3px; }
 .tile .act { position: absolute; top: 46px; left: 50%; transform: translateX(-50%); width: 28px; height: 4px; border-radius: 2px; background: var(--ink); opacity: .55; }
 .c-weapon { --c: var(--weapon); --cb: var(--weapon-bg); }
 .c-vitality { --c: var(--vitality); --cb: var(--vitality-bg); }
@@ -183,12 +186,12 @@ footer { padding: 28px 0 48px; color: var(--ink-3); font-size: 13px; }
     <h2>通常アイテム</h2>
     <p class="lede">ショップで買えるアイテムです。並びは wiki と同じく、カテゴリごとにティア順・英語名順です。</p>
     <div class="cats" data-group="normal"></div>
-    <div class="legend"><span><i class="l-act"></i>アクティブアイテム</span><span><i class="l-flag">英</i>日本語訳がないため英語で表示</span></div>
+    <div class="legend"><span><i class="l-act"></i>アクティブアイテム</span><span><i class="l-flag mt">訳</i>ゲーム内に日本語訳がないため Claude が翻訳</span><span><i class="l-flag">英</i>まだ訳がないため英語で表示</span></div>
   </section>
 
   <section id="event">
     <h2>イベント・ブローカーアイテム</h2>
-    <p class="lede">期間限定のイベントやブローカーのアイテムです。日本語訳がゲームデータにないものは、ゲームの英語テキストで表示しています。</p>
+    <p class="lede">期間限定のイベントやブローカーのアイテムです。ゲーム内に日本語訳がない部分は Claude が翻訳し、「訳」の印を付けています。</p>
     <div class="cats" data-group="event"></div>
   </section>
 
@@ -202,8 +205,9 @@ footer { padding: 28px 0 48px; color: var(--ink-3); font-size: 13px; }
   <section class="prose" id="about">
     <h2>データと注意事項</h2>
     <ul>
-      <li><b>日本語訳：</b>ゲームのデータに含まれる日本語訳をそのまま使っています（<a href="https://deadlock-api.com/" rel="noopener">Deadlock API</a> 経由）。こちらで翻訳した文章はありません。</li>
-      <li><b>英語表示のもの：</b>ゲームデータに日本語訳がないアイテム・文章・項目名は、ゲームの英語テキストで表示しています。イベントアイテムの英語テキストは、ゲームファイルを記録している <a href="https://github.com/SteamTracking/GameTracking-Deadlock" rel="noopener">GameTracking-Deadlock</a> から取得しています。</li>
+      <li><b>日本語訳：</b>印のない部分は、ゲームのデータに含まれる日本語訳をそのまま使っています（<a href="https://deadlock-api.com/" rel="noopener">Deadlock API</a> 経由）。</li>
+      <li><b>「訳」の印：</b>ゲームデータに日本語訳がない文章・項目名は、ゲームの英語テキストをもとに Claude が翻訳しています（非公式訳）。用語は公式訳に合わせていますが、ゲーム内の表記とは異なる場合があります。公式訳がデータに入った時点で、自動で公式訳に切り替わります。イベントアイテムの英語テキストは、ゲームファイルを記録している <a href="https://github.com/SteamTracking/GameTracking-Deadlock" rel="noopener">GameTracking-Deadlock</a> から取得しています。</li>
+      <li><b>「英」の印：</b>新しく追加された文章などで、まだ翻訳が済んでいない部分です。通常は当日中に翻訳されます。</li>
       <li><b>掲載範囲：</b>現在ショップで買えるアイテムのみ。削除・無効化されたアイテムは載せていません。</li>
       <li><b>更新：</b>毎朝7時（日本時間）に確認します。GitHub 側の都合で実行されない日は、翌日の確認でまとめて反映されます。データ元の更新がゲームより遅れることもあります。</li>
     </ul>
@@ -262,7 +266,7 @@ function renderGroup(group) {
       const costs = [...new Set(list.map((i) => i.cost))];
       const cost = costs.length === 1 && costs[0] < 9000 ? `${costs[0].toLocaleString("ja-JP")} ソウル` : (TIER_COST[t] && t < 5 ? `${TIER_COST[t].toLocaleString("ja-JP")} ソウル` : "");
       return `<div class="tier"><h4>${tierName(t)}<small>${cost}</small></h4><div class="tiles">${list.map((i) =>
-        `<button type="button" class="tile" data-id="${i.id}" title="${esc(i.name_en)}">${iconHtml(i)}${i.active ? '<span class="act" aria-hidden="true"></span>' : ""}${i.ja ? "" : '<span class="flag" aria-label="英語表示">英</span>'}<span class="nm">${esc(i.name)}</span></button>`).join("")}</div></div>`;
+        `<button type="button" class="tile" data-id="${i.id}" title="${esc(i.name_en)}">${iconHtml(i)}${i.active ? '<span class="act" aria-hidden="true"></span>' : ""}${i.tr === "en" ? '<span class="flag" aria-label="英語表示">英</span>' : i.tr === "mt" ? '<span class="flag mt" aria-label="Claudeによる翻訳">訳</span>' : ""}<span class="nm">${esc(i.name)}</span></button>`).join("")}</div></div>`;
     }).join("")}</div>`;
   }).join("");
 }
@@ -300,15 +304,17 @@ function statVal(s) {
 
 function itemPanel(it) {
   let body = "";
-  if (!it.ja) body += `<p class="notice">ゲームデータに日本語訳がない部分は、英語のまま表示しています。</p>`;
+  if (it.tr === "mt") body += `<p class="notice"><span class="mtag" style="margin:0 6px 0 0">訳</span>の付いた文章と<span class="mt-label">点線の項目名</span>は、ゲーム内に日本語訳がないため Claude が翻訳したもの（非公式訳）です。</p>`;
+  if (it.tr === "en") body += `<p class="notice">ゲーム内に日本語訳がなく、まだ翻訳できていない部分は英語のまま表示しています。</p>`;
   for (const s of it.sections) {
     let cd = "";
     const blocks = s.blocks.map((b) => {
       const imps = b.stats.filter((x) => x.kind === "imp");
       const rest = b.stats.filter((x) => x.kind !== "imp" && !(s.type === "active" && x.k === "AbilityCooldown" && (cd = x.value)));
-      return `<div class="blk">${b.text ? `<p class="txt">${b.text}</p>` : ""}` +
-        (imps.length ? `<div class="imps">${imps.map((x) => `<div class="imp"><b class="${x.neg ? "neg" : ""}">${statVal(x)}</b><span>${esc(x.label)}</span></div>`).join("")}</div>` : "") +
-        (rest.length ? `<ul class="stats">${rest.map((x) => `<li><span class="v ${x.neg ? "neg" : ""}">${statVal(x)}</span><span>${esc(x.label)}</span></li>`).join("")}</ul>` : "") + `</div>`;
+      const lab = (x) => `<span${x.mt ? ' class="mt-label" title="Claudeによる翻訳"' : ""}>${esc(x.label)}</span>`;
+      return `<div class="blk">${b.text ? `<p class="txt">${b.text}${b.mt ? '<span class="mtag" title="Claudeによる翻訳">訳</span>' : ""}</p>` : ""}` +
+        (imps.length ? `<div class="imps">${imps.map((x) => `<div class="imp"><b class="${x.neg ? "neg" : ""}">${statVal(x)}</b>${lab(x)}</div>`).join("")}</div>` : "") +
+        (rest.length ? `<ul class="stats">${rest.map((x) => `<li><span class="v ${x.neg ? "neg" : ""}">${statVal(x)}</span>${lab(x)}</li>`).join("")}</ul>` : "") + `</div>`;
     }).join("");
     const title = SEC_JA[s.type];
     body += `<div class="sec">${title || cd ? `<div class="sec-h"><span>${title}</span>${cd ? `<span class="cd">クールダウン ${esc(cd)}</span>` : ""}</div>` : ""}${blocks}</div>`;

@@ -1,0 +1,392 @@
+{
+ "note": "Claude による和訳（ゲーム内に日本語訳がない文章・項目名のみ）。公式訳が入ればそちらが優先されます。",
+ "texts": {
+  "016a949817": {
+   "en": "Call on your team to dash away! For a short time, you and nearby allied heroes <span class=\"highlight\">dash faster</span> and <span class=\"highlight\">spend no Stamina</span> on all jumps and dashes.",
+   "ja": "チームに号令をかけて駆け抜けろ！短時間、自分と付近にいる味方ヒーローの<span class=\"highlight\">ダッシュが速くなり</span>、すべてのジャンプとダッシュで<span class=\"highlight\">スタミナを消費しなくなる</span>"
+  },
+  "02367ad0a4": {
+   "en": "<span class=\"highlight\">Killing an enemy hero</span>, or damaging one moments before they die, seats you <span class=\"highlight\">At the Table</span> for a short time.<br><br>Do it again while you are At the Table and you get a <span class=\"highlight\">second helping</span>: your <span class=\"highlight\">ultimate's cooldown</span> is cut, you gain <span class=\"highlight\">permanent <span class=\"highlight\">Spirit</span></span> and you are <span class=\"highlight\">healed for a portion of your max health</span>. You then leave the table and Second Helpings goes on cooldown.",
+   "ja": "<span class=\"highlight\">敵ヒーローをキル</span>するか、死亡直前の敵ヒーローにダメージを与えると、短時間<span class=\"highlight\">食卓につく</span>。<br><br>食卓についている間にもう一度達成すると<span class=\"highlight\">おかわり</span>が手に入る。<span class=\"highlight\">アルティメットのクールダウン</span>が短縮され、<span class=\"highlight\">永続的な<span class=\"highlight\">スピリット</span></span>を獲得し、<span class=\"highlight\">最大HPの一定割合を回復</span>する。その後、食卓を離れ、このアイテムはクールダウンに入る"
+  },
+  "0428586c6e": {
+   "en": "<span class=\"highlight\">Swap places</span> with an allied hero. You each receive a gift of <span class=\"highlight\">barrier</span> and a brief burst of <span class=\"highlight\">move speed</span>.",
+   "ja": "味方ヒーローと<span class=\"highlight\">位置を入れ替える</span>。2人とも<span class=\"highlight\">バリア</span>の贈り物と、一瞬の<span class=\"highlight\">移動速度</span>上昇を受け取る"
+  },
+  "110798def0": {
+   "en": "Healing that would take you above <span class=\"highlight\">full <span class=\"highlight\">health</span></span> becomes a <span class=\"highlight\">barrier</span> instead, up to a portion of your <span class=\"highlight\">max health</span>. The barrier's duration restarts each time you overheal.<br><br><span class=\"diminish\">Passive health regen does not count.</span>",
+   "ja": "<span class=\"highlight\"><span class=\"highlight\">HP</span>が最大</span>を超えるはずの回復は、代わりに<span class=\"highlight\">バリア</span>になる（<span class=\"highlight\">最大HP</span>の一定割合まで）。過剰回復するたびにバリアの継続時間がリセットされる。<br><br><span class=\"diminish\">自然なHPリジェネは対象外。</span>"
+  },
+  "113490e7de": {
+   "en": "Write a wish to Santa for any <span class=\"highlight\">Legendary item</span>. Some time after your letter is sent, it is <span class=\"highlight\">replaced by the item you wished for</span>.",
+   "ja": "サンタに手紙を書いて、好きな<span class=\"highlight\">レジェンダリーアイテム</span>をお願いする。手紙を送ってからしばらくすると、このアイテムが<span class=\"highlight\">お願いしたアイテムに置き換わる</span>"
+  },
+  "17ccd214d1": {
+   "en": "Ring in a truce. For a short time, every hero in the match, friend and foe, <span class=\"highlight\">cannot deal or take damage</span> and is <span class=\"highlight\">Unstoppable</span>.<br><br>Until the truce ends, everyone's gun fires harmless <span class=\"highlight\">snowballs</span> instead of bullets.",
+   "ja": "休戦の鐘を鳴らす。短時間、試合中のすべてのヒーローが敵味方を問わず<span class=\"highlight\">ダメージを与えることも受けることもできなくなり</span>、<span class=\"highlight\">アンストッパブル</span>状態になる。<br><br>休戦が終わるまで、全員の銃は弾薬の代わりに無害な<span class=\"highlight\">雪玉</span>を撃つ"
+  },
+  "1d5d9f3d81": {
+   "en": "Damaging an enemy hero with an ability <span class=\"highlight\">steals a Stamina use</span> from them and <span class=\"highlight\">replenishes</span> for you.<br><br><span class=\"diminish\">Best paired with hot cocoa.</span>",
+   "ja": "アビリティで敵ヒーローにダメージを与えると、<span class=\"highlight\">スタミナを1回分奪い</span>、自分のスタミナを<span class=\"highlight\">回復</span>する。<br><br><span class=\"diminish\">ホットココアとの相性は抜群。</span>"
+  },
+  "1d5fc5661c": {
+   "en": "Flaunt the worst sweater in the Cursed Apple. Enemy heroes in range <span class=\"highlight\">cannot look away</span> from you and are <span class=\"highlight\">forced to shoot</span>. While it lasts you can only <span class=\"highlight\">walk slowly</span> and gain <span class=\"highlight\">bullet resist</span> and <span class=\"highlight\">spirit resist</span>.",
+   "ja": "カースド・アップル一ダサいセーターを見せびらかす。範囲内の敵ヒーローはあなたから<span class=\"highlight\">目をそらせなくなり</span>、<span class=\"highlight\">撃つことを強制</span>される。効果中、自分は<span class=\"highlight\">ゆっくり歩く</span>ことしかできないが、<span class=\"highlight\">弾薬耐性</span>と<span class=\"highlight\">スピリット耐性</span>を獲得する"
+  },
+  "20a9cda162": {
+   "en": "When you and an <span class=\"highlight\">ally</span> both deal <span class=\"highlight\">bullet damage</span> to the same enemy hero within a short time, the cracker <span class=\"highlight\">pops</span> dealing <span class=\"highlight\">spirit damage</span> and granting you and your ally <span class=\"highlight\">fire rate</span> and <span class=\"highlight\">Infinite Ammo</span>.",
+   "ja": "自分と<span class=\"highlight\">味方</span>が短時間のうちに同じ敵ヒーローに<span class=\"highlight\">弾薬ダメージ</span>を与えると、クラッカーが<span class=\"highlight\">弾け</span>、<span class=\"highlight\">スピリットダメージ</span>を与える。さらに自分とその味方は<span class=\"highlight\">発射速度</span>と<span class=\"highlight\">弾数無限</span>を獲得する"
+  },
+  "25b8e2bc40": {
+   "en": "The toy's spring winds itself tighter the longer you go without casting an ability. Once it is <span class=\"highlight\">Wound Up</span>, the <span class=\"highlight\">next ability you cast</span> has bonus <span class=\"highlight\">Spirit</span>, <span class=\"highlight\">Ability Range</span> and <span class=\"highlight\">Ability Duration</span>.",
+   "ja": "アビリティを使わない時間が長いほど、おもちゃのぜんまいがきつく巻かれていく。<span class=\"highlight\">巻き上がる</span>と、<span class=\"highlight\">次に発動するアビリティ</span>が追加の<span class=\"highlight\">スピリット</span>、<span class=\"highlight\">アビリティ範囲</span>、<span class=\"highlight\">アビリティ継続時間</span>を得る"
+  },
+  "2976c0755d": {
+   "en": "Eat the cookie for a <span class=\"highlight\">Sugar Rush</span>, gaining <span class=\"highlight\">regeneration</span>, <span class=\"highlight\">Spirit</span> and <span class=\"highlight\">Stamina Recovery</span>. When the rush wears off you <span class=\"highlight\">Sugar Crash</span> and lose some of your <span class=\"highlight\">Spirit</span> for a short time.",
+   "ja": "クッキーを食べて<span class=\"highlight\">シュガーラッシュ</span>になり、<span class=\"highlight\">リジェネ</span>、<span class=\"highlight\">スピリット</span>、<span class=\"highlight\">スタミナ回復</span>を獲得する。ラッシュが切れると<span class=\"highlight\">シュガークラッシュ</span>になり、短時間<span class=\"highlight\">スピリット</span>の一部を失う"
+  },
+  "2c7d5bb5c2": {
+   "en": "Throw a lump of coal that marks the first enemy hero it hits as naughty.<br>The naughty hero loses <span class=\"highlight\">bullet resist</span>, takes <span class=\"highlight\">weapon damage</span> plus a portion of your gun's burst DPS, and <span class=\"highlight\">one random ability and item</span> <span class=\"highlight\">gains <span class=\"highlight\">cooldown</span></span>.",
+   "ja": "石炭を投げ、最初に当たった敵ヒーローを悪い子として印を付ける。<br>悪い子のヒーローは<span class=\"highlight\">弾薬耐性</span>が低下し、<span class=\"highlight\">武器ダメージ</span>と自分の銃のバーストDPSの一部に相当するダメージを受ける。さらに<span class=\"highlight\">ランダムなアビリティとアイテム1つずつ</span>の<span class=\"highlight\"><span class=\"highlight\">クールダウン</span>が増加</span>する"
+  },
+  "2ca33c1a00": {
+   "en": "Fill yourself and every nearby hero, friend or foe, with <span class=\"highlight\">Holiday Cheer</span>: they gain <span class=\"highlight\">fire rate</span> and <span class=\"highlight\">move speed</span>, and each of their abilities has part of its <span class=\"highlight\">cooldown</span> refunded.",
+   "ja": "自分と付近にいるすべてのヒーローを、敵味方を問わず<span class=\"highlight\">ホリデー気分</span>で満たす。対象は<span class=\"highlight\">発射速度</span>と<span class=\"highlight\">移動速度</span>を獲得し、それぞれのアビリティの<span class=\"highlight\">クールダウン</span>が一部回復する"
+  },
+  "2e49882ddd": {
+   "en": "Replaces your <span class=\"highlight\">zoom</span> and <span class=\"highlight\">alt-fire</span>. Your alt-fire shoots your gun at a <span class=\"highlight\">slower rate</span> for <span class=\"highlight\">more damage</span> and releases <span class=\"highlight\">two doves</span> that <span class=\"highlight\">seek out enemies</span> near your crosshair, prioritizing enemies other than the one you shot.<br><br>They peck the first enemy they reach, dealing a portion of your <span class=\"highlight\">weapon damage</span> and <span class=\"highlight\">Slowing</span> them.<br><br><span class=\"diminish\">Each use costs additional ammo.</span>",
+   "ja": "<span class=\"highlight\">ズーム</span>と<span class=\"highlight\">オルトファイア</span>を置き換える。オルトファイアは<span class=\"highlight\">低い連射速度</span>で<span class=\"highlight\">高いダメージ</span>の射撃を行い、さらに照準付近の<span class=\"highlight\">敵を追尾する</span><span class=\"highlight\">2羽のハト</span>を放つ。ハトは撃った相手以外の敵を優先して狙う。<br><br>ハトは最初に到達した敵をつつき、<span class=\"highlight\">武器ダメージ</span>の一部を与えて<span class=\"highlight\">スロウ</span>状態にする。<br><br><span class=\"diminish\">使用するたびに追加の弾数を消費する。</span>"
+  },
+  "2f5050e7e9": {
+   "en": "If an enemy is far away, you deal amplified <span class=\"highlight\">spirit damage</span> to them.<br><br>Your amped damage also <span class=\"highlight\">Frosts</span> them, briefly slowing their movement and <span class=\"highlight\">fire rate</span>.",
+   "ja": "遠くにいる敵に対しては、増幅された<span class=\"highlight\">スピリットダメージ</span>を与える。<br><br>増幅されたダメージは対象を<span class=\"highlight\">凍えさせ</span>、移動と<span class=\"highlight\">発射速度</span>を短時間低下させる"
+  },
+  "2ffe335275": {
+   "en": "Your active item has been temporarily stolen by the enemy's <span class=\"highlight\">White Elephant</span>. Your item will be returned to you at the end of the White Elephant duration.<br><br><b>Active:</b> Gain a sliver of <span class=\"highlight\">Spirit</span>.",
+   "ja": "あなたのアクティブアイテムは、敵の<span class=\"highlight\">ホワイトエレファント</span>に一時的に奪われている。ホワイトエレファントの効果が終わると、アイテムは返却される。<br><br><b>アクティブ：</b>わずかな<span class=\"highlight\">スピリット</span>を獲得する"
+  },
+  "324b95329a": {
+   "en": "<span class=\"highlight\">Some of the souls</span> you earn from troopers and haunts instead go into the kettle. The kettle matches your donation.<br>When your charity hits the max amount it is donated to your <span class=\"highlight\">lowest net worth teammate</span>, and you gain <span class=\"highlight\">permanent <span class=\"highlight\">max health</span></span>.<br><br><span class=\"diminish\">You can select from the three lowest net worth teammates.</span>",
+   "ja": "トルーパーやホーントから得る<span class=\"highlight\">ソウルの一部</span>が、代わりにケトルに入る。ケトルは寄付と同額を上乗せする。<br>寄付が上限に達すると、<span class=\"highlight\">ネットワースが最も低い味方</span>に寄付され、自分は<span class=\"highlight\">永続的な<span class=\"highlight\">最大HP</span></span>を獲得する。<br><br><span class=\"diminish\">ネットワースが低い味方3人の中から寄付先を選べる。</span>"
+  },
+  "32a3893781": {
+   "en": "Taking heavy <span class=\"highlight\">bullet damage</span> from enemy heroes in a short time frame zaps the shooter, dealing <span class=\"highlight\">spirit damage</span> and <span class=\"highlight\">disarming</span> them.",
+   "ja": "短時間に敵ヒーローから大量の<span class=\"highlight\">弾薬ダメージ</span>を受けると、撃った相手に電撃を放ち、<span class=\"highlight\">スピリットダメージ</span>を与えて<span class=\"highlight\">ディスアーム</span>状態にする"
+  },
+  "35b5b3022c": {
+   "en": "Toss out a trapped gift that arms after a short delay. When an enemy hero <span class=\"highlight\">comes close</span> it winds up and springs, dealing <span class=\"highlight\">spirit damage</span>, <span class=\"highlight\">knocking them into the air</span> and <span class=\"highlight\">Revealing</span> them. While revealed they have reduced <span class=\"highlight\">spirit resist</span>.",
+   "ja": "短いディレイの後に作動する、罠付きの贈り物を投げる。敵ヒーローが<span class=\"highlight\">近づく</span>と、ねじが巻かれて飛び出し、<span class=\"highlight\">スピリットダメージ</span>を与え、<span class=\"highlight\">空中に打ち上げ</span>、<span class=\"highlight\">可視化</span>する。可視化されている間、対象の<span class=\"highlight\">スピリット耐性</span>は低下する"
+  },
+  "3a8bb1f46b": {
+   "en": "Imbue a non-ultimate ability. When you cast it, a <span class=\"highlight\">ghost of you</span> appears beside you. Shortly after, the ghost casts it again at a <span class=\"highlight\">different target</span>, or at a spot beside where you are aiming at that moment.<br><br><span class=\"diminish\">The ghost's cast has 40% bigger range and radius and does not use the ability's cooldown or charges.</span>",
+   "ja": "アルティメット以外のアビリティにエンチャントする。そのアビリティを発動すると、自分の横に<span class=\"highlight\">自分の幽霊</span>が現れる。少し後、幽霊が<span class=\"highlight\">別の対象</span>に、またはその時点で自分が狙っている場所の横にそのアビリティをもう一度発動する。<br><br><span class=\"diminish\">幽霊の発動は距離と範囲が40%大きく、アビリティのクールダウンやチャージを消費しない。</span>"
+  },
+  "4176a6ba1a": {
+   "en": "Your next bullet is an <span class=\"highlight\">Icicle</span> that <span class=\"highlight\">pierces every enemy</span> in its path, dealing bonus <span class=\"highlight\">spirit damage</span> and <span class=\"highlight\">Slowing</span> each one it skewers.",
+   "ja": "次の弾薬が<span class=\"highlight\">つらら</span>になり、射線上の<span class=\"highlight\">すべての敵を貫通</span>する。貫いた敵それぞれに追加<span class=\"highlight\">スピリットダメージ</span>を与え、<span class=\"highlight\">スロウ</span>状態にする"
+  },
+  "45c1c9eb6b": {
+   "en": "Your bullets very slowly build up a <span class=\"highlight\">Debt</span> on enemy heroes. When it fills, their name goes on your <span class=\"highlight\">Ledger</span> and their <span class=\"highlight\">bullet resist</span> is reduced and you take a share of every <span class=\"highlight\">Soul</span> they earn.<br><br><span class=\"diminish\">A name stays on your Ledger even if you or the enemy dies.</span>",
+   "ja": "弾薬が敵ヒーローにごくゆっくりと<span class=\"highlight\">借金</span>を蓄積する。満たされると、その名前が<span class=\"highlight\">帳簿</span>に載り、<span class=\"highlight\">弾薬耐性</span>が低下する。さらに、対象が獲得する<span class=\"highlight\">ソウル</span>の一部を自分が受け取る。<br><br><span class=\"diminish\">自分や対象が死亡しても、名前は帳簿に残り続ける。</span>"
+  },
+  "464cf3d94d": {
+   "en": "Toasty fingers never fumble. You are <span class=\"highlight\">immune to <span class=\"highlight\">fire rate</span> slows</span>.<br><br>Your <span class=\"highlight\">fire rate</span> increases as you continuously shoot.",
+   "ja": "かじかまない指は、ミスをしない。<span class=\"highlight\"><span class=\"highlight\">発射速度</span>低下効果を無効化</span>する。<br><br>撃ち続けている間、<span class=\"highlight\">発射速度</span>が上昇していく"
+  },
+  "47c9a2150b": {
+   "en": "Toss a Yule Log onto the ground in front of you. You and allied heroes near it are <span class=\"highlight\">Warmed</span>, gaining <span class=\"highlight\">fire rate</span>, <span class=\"highlight\">Bullet Lifesteal</span> and <span class=\"highlight\">Slow Resistance</span> while it burns.",
+   "ja": "目の前の地面にユール・ログを投げる。燃えている間、その近くにいる自分と味方ヒーローは<span class=\"highlight\">暖まり</span>、<span class=\"highlight\">発射速度</span>、<span class=\"highlight\">弾薬ライフスティール</span>、<span class=\"highlight\">スロウ耐性</span>を獲得する"
+  },
+  "48cce550a0": {
+   "en": "Blow a steady stream of freezing wind in a cone in front of you. Everyone, friend or foe, is <span class=\"highlight\">Slower</span> while moving into the wind and <span class=\"highlight\">Faster</span> while moving along with it.<br><br>Enemy <span class=\"highlight\">bullets</span> caught in the wind have a chance to be blown away.",
+   "ja": "目の前の円錐範囲に、凍える風を吹き続ける。敵味方を問わず、風に向かって進む時は<span class=\"highlight\">遅く</span>、風に乗って進む時は<span class=\"highlight\">速く</span>なる。<br><br>風に巻き込まれた敵の<span class=\"highlight\">弾薬</span>は、一定確率で吹き飛ばされる"
+  },
+  "4f4cd4ac33": {
+   "en": "Using an <span class=\"highlight\">active item</span> puts the elves to work, granting you bonus <span class=\"highlight\">Spirit</span> for a short time. The bonus grows with the <span class=\"highlight\">tier</span> of the item used.",
+   "ja": "<span class=\"highlight\">アクティブアイテム</span>を使うと妖精たちが働き出し、短時間ボーナス<span class=\"highlight\">スピリット</span>を獲得する。ボーナスは使用したアイテムの<span class=\"highlight\">ティア</span>が高いほど大きくなる"
+  },
+  "506c92541b": {
+   "en": "These cozy boots also help <span class=\"highlight\">resist enemy knockbacks, knock-ups, and pulls.</span>",
+   "ja": "この暖かいブーツは、<span class=\"highlight\">敵によるノックバック、打ち上げ、引き寄せにも耐性</span>を与える"
+  },
+  "510c41c067": {
+   "en": "Imbue an ability. Each time it damages an <span class=\"highlight\">enemy hero</span> it opens a door on the calendar, granting that ability <span class=\"highlight\">permanent <span class=\"highlight\">Spirit</span></span>. Once all <span class=\"highlight\">24 doors</span> are open the ability gains <span class=\"highlight\">permanent Cooldown Reduction</span>.<br><br><span class=\"diminish\">Opens one door per cooldown and up to 2 per ability cast.</span>",
+   "ja": "アビリティにエンチャントする。そのアビリティが<span class=\"highlight\">敵ヒーロー</span>にダメージを与えるたびにカレンダーの扉が1つ開き、そのアビリティに<span class=\"highlight\">永続的な<span class=\"highlight\">スピリット</span></span>を付与する。<span class=\"highlight\">24個の扉</span>がすべて開くと、そのアビリティは<span class=\"highlight\">永続的なクールダウン短縮</span>を獲得する。<br><br><span class=\"diminish\">扉はクールダウン1回につき1つ、アビリティの発動1回につき最大2つまで開く。</span>"
+  },
+  "537949becb": {
+   "en": "Every <span class=\"highlight\">structure</span> is <span class=\"highlight\">frozen solid</span>: it cannot act and its <span class=\"highlight\">resistances</span> are modified.<br><br><span class=\"diminish\">Patrons are not affected.</span>",
+   "ja": "すべての<span class=\"highlight\">建造物</span>が<span class=\"highlight\">カチコチに凍る</span>。建造物は行動できなくなり、<span class=\"highlight\">耐性</span>が変化する。<br><br><span class=\"diminish\">パトロンは影響を受けない。</span>"
+  },
+  "57a40f0a4a": {
+   "en": "A team of reindeer pulling a sleigh sets off from <span class=\"highlight\">behind you</span> and runs along the ground in the direction you are aiming. You and any <span class=\"highlight\">allied heroes</span> touched by the reindeer or the sleigh are <span class=\"highlight\">picked up and carried along</span> until the sleigh stops, and gain a <span class=\"highlight\">barrier</span>. Riders can <span class=\"highlight\">dash</span> to hop off early.",
+   "ja": "そりを引くトナカイの群れが<span class=\"highlight\">自分の後方</span>から出発し、狙った方向へ地面を走る。トナカイやそりに触れた自分と<span class=\"highlight\">味方ヒーロー</span>は、そりが止まるまで<span class=\"highlight\">乗せられて運ばれ</span>、<span class=\"highlight\">バリア</span>を獲得する。乗っている間に<span class=\"highlight\">ダッシュ</span>すると途中で降りられる"
+  },
+  "5be8a7c7bb": {
+   "en": "Build <span class=\"highlight\">three snowmen</span> and hide inside one at random. Snowmen can only be broken by <span class=\"highlight\">Melee</span>. Any action pops you out.<br>Gain <span class=\"highlight\">Spirit</span> and <span class=\"highlight\">spirit resist</span> for each second spent inside, and keep them for a short time after you come out.",
+   "ja": "<span class=\"highlight\">雪だるまを3体</span>作り、そのうちランダムな1体の中に隠れる。雪だるまは<span class=\"highlight\">近接攻撃</span>でしか壊せない。何か行動すると外に飛び出す。<br>中にいる1秒ごとに<span class=\"highlight\">スピリット</span>と<span class=\"highlight\">スピリット耐性</span>を獲得し、外に出た後も短時間維持する"
+  },
+  "6191cf9897": {
+   "en": "You carry a <span class=\"highlight\">Golden Goose Egg</span> for every hero on your team. Each egg fills with souls over time.<br><br>Hatch them all at once to give every teammate the <span class=\"highlight\">souls</span> in their egg and a <span class=\"highlight\">permanent buff</span> for every 80 souls it held.<br><br><span class=\"highlight\">While you carry the eggs, your footsteps make a very loud goose sound every few seconds.</span>",
+   "ja": "チームのヒーローの人数分、<span class=\"highlight\">金のガチョウの卵</span>を持ち運ぶ。卵は時間経過でソウルが貯まっていく。<br><br>すべての卵を一度に孵化させると、各味方に卵の中の<span class=\"highlight\">ソウル</span>と、貯まっていた80ソウルごとに<span class=\"highlight\">永続バフ</span>を1つ与える。<br><br><span class=\"highlight\">卵を持っている間、数秒ごとに足音がとても大きなガチョウの鳴き声になる。</span>"
+  },
+  "640ad7edd6": {
+   "en": "Landing <span class=\"highlight\">several headshots</span> on an enemy hero <span class=\"highlight\">in quick succession</span> rings a sleigh bell over them. When the ringing stops they are <span class=\"highlight\">Belled</span>: revealed through walls to your team, and the bell deals <span class=\"highlight\">spirit damage</span> for <span class=\"highlight\">every meter they move</span>.",
+   "ja": "敵ヒーローに<span class=\"highlight\">立て続けに</span><span class=\"highlight\">複数回ヘッドショット</span>を命中させると、その頭上でそりの鈴が鳴り始める。鈴が鳴り止むと対象は<span class=\"highlight\">鈴付き</span>状態になり、壁越しに味方チームから視認されるようになる。また、鈴は対象が<span class=\"highlight\">1m移動するごと</span>に<span class=\"highlight\">スピリットダメージ</span>を与える"
+  },
+  "65f076538e": {
+   "en": "Bind yourself to an allied hero. While the two of you stay close, <span class=\"highlight\">each of you is healed whenever the other gains health</span>.<br><br><span class=\"diminish\">While bound, each of you moves faster toward the other.</span>",
+   "ja": "味方ヒーロー1人と自分を結びつける。2人が近くにいる間、<span class=\"highlight\">片方がHPを回復するたびに、もう片方も回復</span>する。<br><br><span class=\"diminish\">結びついている間、互いに相手の方向へ移動する時は速く動ける。</span>"
+  },
+  "6c8b5daceb": {
+   "en": "After a short delay, an icicle falls on the target area, dealing <span class=\"highlight\">spirit damage</span> and <span class=\"highlight\">Slowing</span> enemies. Enemies in the center are also <span class=\"highlight\">Immobilized</span>. It leaves behind a <span class=\"highlight\">sheet of ice</span> that enemy heroes slip on.",
+   "ja": "短いディレイの後、指定した範囲につららが落ち、敵に<span class=\"highlight\">スピリットダメージ</span>を与えて<span class=\"highlight\">スロウ</span>状態にする。中心にいる敵は<span class=\"highlight\">移動不能</span>にもなる。落ちた後には、敵ヒーローが滑る<span class=\"highlight\">氷の床</span>が残る"
+  },
+  "726f11fa1d": {
+   "en": "Chug eggnog to gain <span class=\"highlight\">bullet resist</span>, <span class=\"highlight\">spirit resist</span>, <span class=\"highlight\">regeneration</span> and <span class=\"highlight\">move speed</span>, but your <span class=\"highlight\">weapon accuracy</span> suffers and you will <span class=\"highlight\">stumble</span> at a random moment before it wears off.",
+   "ja": "エッグノッグを一気飲みして、<span class=\"highlight\">弾薬耐性</span>、<span class=\"highlight\">スピリット耐性</span>、<span class=\"highlight\">リジェネ</span>、<span class=\"highlight\">移動速度</span>を獲得する。ただし<span class=\"highlight\">武器の精度</span>が低下し、効果が切れる前のランダムなタイミングで<span class=\"highlight\">よろめく</span>"
+  },
+  "72bdacd61c": {
+   "en": "Swap gifts with an <span class=\"highlight\">enemy hero</span>. You take their <span class=\"highlight\">most expensive active item</span>, ready to use, and hold it in place of this one. They are left holding a <span class=\"highlight\">White Elephant</span> of their own, good for a sliver of <span class=\"highlight\">Spirit</span>. Both items are handed back when the swap ends, or as soon as you die.<br><br><span class=\"diminish\">Christmas items cannot be taken.</span>",
+   "ja": "<span class=\"highlight\">敵ヒーロー</span>と贈り物を交換する。対象の<span class=\"highlight\">最も高価なアクティブアイテム</span>をすぐ使える状態で奪い、このアイテムの代わりに持つ。対象には、わずかな<span class=\"highlight\">スピリット</span>を得られる<span class=\"highlight\">ホワイトエレファント</span>が残される。交換が終わるか、自分が死亡するとすぐに、両方のアイテムが返される。<br><br><span class=\"diminish\">クリスマスアイテムは奪えない。</span>"
+  },
+  "81308131f2": {
+   "en": "Run, run, as fast as you can! Whenever an enemy hero damages you, you gain <span class=\"highlight\">move speed</span> and <span class=\"highlight\">Stamina Recovery</span> for a short time.",
+   "ja": "走れ、全力で走れ！敵ヒーローからダメージを受けるたびに、短時間<span class=\"highlight\">移動速度</span>と<span class=\"highlight\">スタミナ回復</span>が上昇する"
+  },
+  "823c64283c": {
+   "en": "Rattle the chains. Nearby enemies are <span class=\"highlight\">Feared</span>, running away from you, and have reduced <span class=\"highlight\">bullet resist</span> and <span class=\"highlight\">spirit resist</span> for a while after. While their resistances are reduced, you <span class=\"highlight\">steal</span> a portion of the <span class=\"highlight\">healing</span> they receive.",
+   "ja": "鎖を鳴らす。付近の敵は<span class=\"highlight\">恐慌</span>状態になって自分から逃げ出し、その後しばらく<span class=\"highlight\">弾薬耐性</span>と<span class=\"highlight\">スピリット耐性</span>が低下する。耐性が低下している間、対象が受ける<span class=\"highlight\">回復</span>の一部を<span class=\"highlight\">奪う</span>"
+  },
+  "8404e1a9e2": {
+   "en": "Shake the snow globe. <span class=\"highlight\">Every hero on the map</span>, friend and foe and you included, is <span class=\"highlight\">tossed into the air</span> and comes down somewhere nearby.<br><br>Enemies take <span class=\"highlight\">spirit damage</span> when they land and have their <span class=\"highlight\">move speed</span> and dashes <span class=\"highlight\">Slowed</span>.",
+   "ja": "スノードームを振る。敵味方と自分を含め、<span class=\"highlight\">マップ上のすべてのヒーロー</span>が<span class=\"highlight\">空中に放り上げられ</span>、近くのどこかに落ちてくる。<br><br>敵は着地時に<span class=\"highlight\">スピリットダメージ</span>を受け、<span class=\"highlight\">移動速度</span>とダッシュが<span class=\"highlight\">スロウ</span>状態になる"
+  },
+  "894c168372": {
+   "en": "Your <span class=\"highlight\">headshots</span> on an enemy hero start a <span class=\"highlight\">countdown</span> above their head. Shots you or your allies land anywhere on that hero count it down. Each count deals a portion of their max health as <span class=\"highlight\">spirit damage</span> and applies a brief <span class=\"highlight\">slow</span>.<br><br>When it reaches zero, <span class=\"highlight\">fireworks</span> go off, applying a <span class=\"highlight\">stun</span> to the target and dealing a portion of their max health as <span class=\"highlight\">spirit damage</span> to all enemies nearby.<br><br><span class=\"diminish\">The countdown is lost if the target isn't shot for awhile.</span>",
+   "ja": "敵ヒーローに<span class=\"highlight\">ヘッドショット</span>を命中させると、その頭上で<span class=\"highlight\">カウントダウン</span>が始まる。自分か味方がそのヒーローのどこかに弾薬を命中させるたびにカウントが進む。カウントのたびに最大HPの一定割合の<span class=\"highlight\">スピリットダメージ</span>を与え、短い<span class=\"highlight\">スロウ</span>を付与する。<br><br>カウントがゼロになると<span class=\"highlight\">花火</span>が上がり、対象を<span class=\"highlight\">スタン</span>させ、付近にいるすべての敵に最大HPの一定割合の<span class=\"highlight\">スピリットダメージ</span>を与える。<br><br><span class=\"diminish\">しばらく対象に弾薬を命中させないと、カウントダウンは消える。</span>"
+  },
+  "941fefb794": {
+   "en": "<span class=\"highlight\">Light Melee an allied hero</span> to give them a gift: a share of your <span class=\"highlight\">fire rate</span>, <span class=\"highlight\">weapon damage</span> and <span class=\"highlight\">Max Ammo</span> moves from you to them for a while. When the gift runs out, they give you a <span class=\"highlight\">permanent bonus</span> for every enemy hero they killed while they had it.<br><br><span class=\"diminish\">An enemy hero who dies within 3s of the gifted ally damaging them counts as a kill.<br>You can have one gift out at a time.</span>",
+   "ja": "<span class=\"highlight\">味方ヒーローに近接弱攻撃</span>して贈り物を渡す。自分の<span class=\"highlight\">発射速度</span>、<span class=\"highlight\">武器ダメージ</span>、<span class=\"highlight\">最大弾数</span>の一部が、しばらくの間相手に移る。贈り物の効果が切れると、相手が効果中にキルした敵ヒーロー1人ごとに、自分は<span class=\"highlight\">永続ボーナス</span>を受け取る。<br><br><span class=\"diminish\">贈り物を受けた味方がダメージを与えてから3秒以内に死亡した敵ヒーローも、キルとして数える。<br>同時に渡せる贈り物は1つまで。</span>"
+  },
+  "9568bbc2a8": {
+   "en": "Enemy heroes who kill you, or kill an ally near you, go on your <span class=\"highlight\">Naughty List</span>.<br>You deal <span class=\"highlight\">bonus weapon damage</span> to naughty heroes, gain <span class=\"highlight\">Bullet Lifesteal</span> against them and can see them through walls while they are nearby. When a hero on the list dies, you collect <span class=\"highlight\">bonus Souls</span>.<br><br><span class=\"diminish\">The list timer is paused while you are dead.</span>",
+   "ja": "自分をキルした敵ヒーロー、または自分の近くで味方をキルした敵ヒーローは、<span class=\"highlight\">悪い子リスト</span>に載る。<br>悪い子のヒーローには<span class=\"highlight\">追加武器ダメージ</span>を与え、<span class=\"highlight\">弾薬ライフスティール</span>を獲得する。また、近くにいる間は壁越しに視認できる。リストに載ったヒーローが死亡すると、<span class=\"highlight\">追加ソウル</span>を獲得する。<br><br><span class=\"diminish\">自分が死亡している間、リストのタイマーは停止する。</span>"
+  },
+  "97645fa70a": {
+   "en": "When you die, you leave a snow angel where you fell. Allied heroes near it gain <span class=\"highlight\">regeneration</span>.",
+   "ja": "死亡すると、倒れた場所にスノーエンジェルを残す。その近くにいる味方ヒーローは<span class=\"highlight\">リジェネ</span>を獲得する"
+  },
+  "98718fedff": {
+   "en": "Landing a <span class=\"highlight\">Heavy Melee</span> on an enemy hero knocks a present out of them and launches them away from you. Breaking open the present drops a pickup that gives the souls stolen from the enemy and a permanent <span class=\"highlight\">melee damage</span> buff.<br><br><span class=\"diminish\">If your Heavy Melee is parried, the present is knocked out of you instead.</span>",
+   "ja": "敵ヒーローに<span class=\"highlight\">近接強攻撃</span>を命中させると、対象からプレゼントを叩き出し、対象を自分から吹き飛ばす。プレゼントを開けると、敵から奪ったソウルと永続的な<span class=\"highlight\">近接ダメージ</span>バフを得られるアイテムが落ちる。<br><br><span class=\"diminish\">近接強攻撃をパリィされた場合は、逆に自分がプレゼントを叩き出される。</span>"
+  },
+  "9bd67c74b2": {
+   "en": "Throw a hooked candy cane in the direction you are aiming. If it latches onto <span class=\"highlight\">terrain</span> or an <span class=\"highlight\">enemy hero</span>, you are <span class=\"highlight\">pulled to it</span>, dealing <span class=\"highlight\">Heavy Melee Damage</span> to every enemy you pass through. An enemy hero it latches onto is <span class=\"highlight\">Immobilized</span> until the pull ends.<br><br>Press <span class=\"highlight\">Jump</span> during the pull to let go of the cane and <span class=\"highlight\">keep your speed</span>.",
+   "ja": "狙った方向にフック付きのキャンディケインを投げる。<span class=\"highlight\">地形</span>か<span class=\"highlight\">敵ヒーロー</span>に引っかかると、自分が<span class=\"highlight\">そこへ引き寄せられ</span>、通過したすべての敵に<span class=\"highlight\">近接強攻撃ダメージ</span>を与える。引っかかった敵ヒーローは、引き寄せが終わるまで<span class=\"highlight\">移動不能</span>になる。<br><br>引き寄せ中に<span class=\"highlight\">ジャンプ</span>を押すと、ケインを離して<span class=\"highlight\">勢いを保ったまま</span>移動できる"
+  },
+  "a00c01eae8": {
+   "en": "Return to <span class=\"highlight\">where you were a few seconds ago</span> and restore the <span class=\"highlight\">health and stamina you had then</span>. Debuffs you gained since that moment are removed.",
+   "ja": "<span class=\"highlight\">数秒前にいた場所</span>に戻り、<span class=\"highlight\">その時点のHPとスタミナ</span>を回復する。その時点以降に受けたデバフは解除される"
+  },
+  "a3b7f746bb": {
+   "en": "Show an enemy hero a vision of their own death. <span class=\"highlight\">Three of the four quarters</span> of the map are marked. If they are standing in a marked quarter <span class=\"highlight\">when the time runs out</span>, <span class=\"highlight\">they die</span>. Until then they have reduced <span class=\"highlight\">bullet resist</span> and <span class=\"highlight\">cannot heal</span> while in a marked quarter. <br><br>The marked quarters pulse on the minimap every 2s: red for them, green for you.",
+   "ja": "敵ヒーローに、自身の死の幻を見せる。マップを4分割した<span class=\"highlight\">区画のうち3つ</span>に印が付く。<span class=\"highlight\">時間切れの時点</span>で対象が印の付いた区画にいると、<span class=\"highlight\">死亡する</span>。それまでの間、印の付いた区画にいる対象は<span class=\"highlight\">弾薬耐性</span>が低下し、<span class=\"highlight\">回復できない</span>。<br><br>印の付いた区画は2秒ごとにミニマップ上で点滅する（対象には赤、自分には緑で表示）"
+  },
+  "a5b09e3717": {
+   "en": "The enemy hero with the <span class=\"highlight\">highest net worth</span> becomes your Secret Santa. Choose a <span class=\"highlight\">Tier 3 item</span> for them to buy. They are <span class=\"highlight\">never told who it is for</span>. Until they buy it, you deal <span class=\"highlight\">bonus weapon damage</span> to them and they <span class=\"highlight\">cannot buy any other item</span>.<br><br>When their gift arrives it replaces this item and they are given a <span class=\"highlight\">random Tier 3 item</span> in return at no cost to you. Until then you cannot buy that item or its upgrades yourself.<br><br><span class=\"diminish\">An enemy can only be the Secret Santa of one player at a time.</span>",
+   "ja": "<span class=\"highlight\">ネットワースが最も高い</span>敵ヒーローが、あなたのシークレットサンタになる。対象に買わせる<span class=\"highlight\">ティア3アイテム</span>を1つ選ぶ。対象には<span class=\"highlight\">誰からの指定かは知らされない</span>。対象がそのアイテムを買うまで、自分は対象に<span class=\"highlight\">追加武器ダメージ</span>を与え、対象は<span class=\"highlight\">ほかのアイテムを一切購入できない</span>。<br><br>贈り物が届くとこのアイテムと置き換わり、お返しとして<span class=\"highlight\">ランダムなティア3アイテム</span>を無料で受け取る。それまでは、自分はそのアイテムとその上位アイテムを購入できない。<br><br><span class=\"diminish\">1人の敵は、同時に1人のプレイヤーのシークレットサンタにしかなれない。</span>"
+  },
+  "a9daae8fd8": {
+   "en": "Call down a <span class=\"highlight\">pillar of starlight</span> on an enemy hero. It <span class=\"highlight\">follows them</span>, dealing <span class=\"highlight\">spirit damage</span> to enemies inside it and <span class=\"highlight\">Revealing</span> them.<br><br>If they die, the star <span class=\"highlight\">moves on</span> to the nearest enemy hero.",
+   "ja": "敵ヒーローに<span class=\"highlight\">星の光の柱</span>を降らせる。光の柱は<span class=\"highlight\">対象を追いかけ</span>、内側にいる敵に<span class=\"highlight\">スピリットダメージ</span>を与えて<span class=\"highlight\">可視化</span>する。<br><br>対象が死亡すると、星は最も近い敵ヒーローへ<span class=\"highlight\">移動する</span>"
+  },
+  "abaf25c97f": {
+   "en": "<span class=\"highlight\">Fall asleep</span>, taking reduced damage while you rest. When you wake up, <span class=\"highlight\">heal</span> a portion of your max health and <span class=\"highlight\">replenish your Stamina fully</span>. If an enemy hero is <span class=\"highlight\">nearby</span> when you wake, all of your other <span class=\"highlight\">cooldowns are reduced</span>.<br><br>Press the item again while asleep to <span class=\"highlight\">snooze</span>: you sleep longer and heal more when you wake up. You can snooze once per nap.",
+   "ja": "<span class=\"highlight\">眠りにつき</span>、休んでいる間は受けるダメージが軽減される。目覚めると最大HPの一定割合を<span class=\"highlight\">回復</span>し、<span class=\"highlight\">スタミナが全回復</span>する。目覚めた時に敵ヒーローが<span class=\"highlight\">付近</span>にいると、ほかのすべての<span class=\"highlight\">クールダウンが短縮</span>される。<br><br>眠っている間にもう一度アイテムを使うと<span class=\"highlight\">二度寝</span>する。より長く眠り、目覚めた時の回復量が増える。二度寝は1回の睡眠につき1回まで"
+  },
+  "ad4154f4da": {
+   "en": "Fire a <span class=\"highlight\">cork blast</span> in a cone. Enemies hit by the blast take <span class=\"highlight\">weapon damage</span> and are <span class=\"highlight\">knocked back</span>.<br><span class=\"diminish\">Fire it at your feet to launch yourself into the air. Fire it while airborne to kick yourself back.</span>",
+   "ja": "円錐範囲に<span class=\"highlight\">コルクの爆風</span>を放つ。爆風を受けた敵は<span class=\"highlight\">武器ダメージ</span>を受け、<span class=\"highlight\">ノックバック</span>する。<br><span class=\"diminish\">足元に撃つと自分が空中に打ち上がる。空中で撃つと後方に飛ぶ。</span>"
+  },
+  "b426defd7f": {
+   "en": "Every few seconds, the most injured ally hero nearby receives a <span class=\"highlight\">heal</span> for a portion of <span class=\"highlight\">your max health</span>.",
+   "ja": "数秒ごとに、付近で最もHPが減っている味方ヒーローが、<span class=\"highlight\">自身の最大HP</span>の一定割合分<span class=\"highlight\">回復</span>する"
+  },
+  "b73a2546a9": {
+   "en": "Your bullets build up <span class=\"highlight\">Frost</span> on enemy heroes. When it fills they are <span class=\"highlight\">Frozen</span>, then <span class=\"highlight\">Slowed</span> as they thaw.<br>Enemies under a <span class=\"highlight\">cold effect</span> build up Frost faster.",
+   "ja": "弾薬が敵ヒーローに<span class=\"highlight\">霜</span>を蓄積するようになる。満たされると対象は<span class=\"highlight\">凍結</span>し、解けていく間は<span class=\"highlight\">スロウ</span>状態になる。<br><span class=\"highlight\">寒冷効果</span>を受けている敵には、霜がより速く蓄積する"
+  },
+  "ba25f2c914": {
+   "en": "Throw a tangle of Christmas lights in the direction you are aiming. The first enemy hero hit takes <span class=\"highlight\">Spirit Damage</span>, is <span class=\"highlight\">tangled</span> and <span class=\"highlight\">cannot move far</span> from where they were hit. <br><br>If another enemy hero is nearby, both take the damage, and the two are <span class=\"highlight\">tangled together</span> and cannot move far from each other.<br><br>Tangled heroes have <span class=\"highlight\">increased gravity</span> and their <span class=\"highlight\">movement-based items and abilities</span> are <span class=\"highlight\">Silenced</span>.",
+   "ja": "狙った方向にクリスマスライトの束を投げる。最初に当たった敵ヒーローは<span class=\"highlight\">スピリットダメージ</span>を受けて<span class=\"highlight\">絡まり</span>、命中した場所から<span class=\"highlight\">遠くへ移動できなくなる</span>。<br><br>付近に別の敵ヒーローがいる場合は、その2人がダメージを受け、<span class=\"highlight\">互いに絡まり</span>、相手から遠く離れられなくなる。<br><br>絡まったヒーローは<span class=\"highlight\">重力が増加</span>し、<span class=\"highlight\">移動に関連するアイテムやアビリティ</span>が<span class=\"highlight\">サイレンス</span>状態になる"
+  },
+  "bef75bc1c1": {
+   "en": "Imbue an ability. It scales with your <span class=\"highlight\">weapon damage</span> instead of <span class=\"highlight\">Spirit</span>.<br><br><span class=\"highlight\">Each 1% Weapon Damage counts as 1 Spirit Power.</span><br><br>Each enemy hit by the ability is also hit by a shot from your weapon, once per cast. That shot always triggers your bullet procs <span class=\"highlight\">fully filling buildups</span>.",
+   "ja": "アビリティにエンチャントする。そのアビリティは<span class=\"highlight\">スピリット</span>の代わりに<span class=\"highlight\">武器ダメージ</span>で強化されるようになる。<br><br><span class=\"highlight\">武器ダメージ1%ごとにスピリットパワー1として扱われる。</span><br><br>アビリティが命中した敵それぞれに、発動ごとに1回、武器による射撃も命中する。この射撃は常に弾薬ヒット時効果を発生させ、<span class=\"highlight\">蓄積を最大まで満たす</span>"
+  },
+  "c69fa9aa54": {
+   "en": "Enemy bullets are <span class=\"highlight\">reflected back at the shooter</span> while you are using a <span class=\"highlight\">Heavy Melee</span> or <span class=\"highlight\">parrying</span>.<br>Your parry <span class=\"highlight\">can be extended by holding the button</span>, up to a limit.",
+   "ja": "<span class=\"highlight\">近接強攻撃</span>中か<span class=\"highlight\">パリィ</span>中は、敵の弾薬を<span class=\"highlight\">撃った相手に跳ね返す</span>。<br>パリィは<span class=\"highlight\">ボタンを押し続けることで延長</span>できる（上限あり）"
+  },
+  "ca950b7e84": {
+   "en": "Roll a snowball along the ground in the direction you are aiming. It <span class=\"highlight\">grows as it rolls</span> and grows faster if it hits targets. Each enemy it rolls over is <span class=\"highlight\">Slowed</span>, takes <span class=\"highlight\">spirit damage</span>,  and is <span class=\"highlight\">knocked away</span>.",
+   "ja": "狙った方向へ地面に沿って雪玉を転がす。雪玉は<span class=\"highlight\">転がるほど大きくなり</span>、対象に当たるとさらに速く大きくなる。雪玉に轢かれた敵はそれぞれ<span class=\"highlight\">スロウ</span>状態になり、<span class=\"highlight\">スピリットダメージ</span>を受け、<span class=\"highlight\">吹き飛ばされる</span>"
+  },
+  "cb2796f878": {
+   "en": "These eggs have already been hatched. Nothing is left inside.",
+   "ja": "卵はすでに孵化している。中には何も残っていない"
+  },
+  "cb2bc38259": {
+   "en": "Your <span class=\"highlight\">headshots</span> on enemy heroes deal bonus <span class=\"highlight\">spirit damage</span> and pack their eyes with snow, <span class=\"highlight\">whiting out their screen</span> and <span class=\"highlight\">slowing</span> their movement and dashes.<br><span class=\"diminish\">Melee attacks wipe away some of the snow.<br>A hero cannot be Snowblinded again for a short time.</span>",
+   "ja": "敵ヒーローへの<span class=\"highlight\">ヘッドショット</span>が追加<span class=\"highlight\">スピリットダメージ</span>を与え、対象の目を雪でふさぐ。対象は<span class=\"highlight\">画面が真っ白になり</span>、移動とダッシュが<span class=\"highlight\">スロウ</span>状態になる。<br><span class=\"diminish\">近接攻撃で雪の一部を払い落とせる。<br>同じヒーローは一定時間、再びスノーブラインド状態にならない。</span>"
+  },
+  "d13a5f9b0b": {
+   "en": "<span class=\"highlight\">Meleeing an allied hero</span> warms them up, granting them a <span class=\"highlight\">barrier</span> and bonus <span class=\"highlight\">fire rate</span>. A <span class=\"highlight\">Heavy Melee</span> grants <span class=\"highlight\">more of both</span> and shoves them forward. Warming an ally also thaws them, removing <span class=\"highlight\">immobilize</span> and <span class=\"highlight\">slow</span> effects.",
+   "ja": "<span class=\"highlight\">味方ヒーローに近接攻撃</span>すると相手を暖め、<span class=\"highlight\">バリア</span>と追加<span class=\"highlight\">発射速度</span>を付与する。<span class=\"highlight\">近接強攻撃</span>なら<span class=\"highlight\">両方の効果がより大きく</span>なり、相手を前方に押し出す。暖めた味方は解凍され、<span class=\"highlight\">移動不能</span>と<span class=\"highlight\">スロウ</span>の効果が解除される"
+  },
+  "d4b24e5a56": {
+   "en": "Kills <span class=\"highlight\">stuff extra rounds</span> into your <span class=\"highlight\">next reload</span>. <span class=\"highlight\">Hero kills and assists</span> stuff even more ammo.<br><br>Stuffed rounds are fired first, deal bonus <span class=\"highlight\">weapon damage</span> and are lost when you reload.",
+   "ja": "キルすると、<span class=\"highlight\">次のリロード</span>に<span class=\"highlight\">追加の弾薬が詰め込まれる</span>。<span class=\"highlight\">ヒーローへのキルとアシスト</span>では、さらに多くの弾薬が詰め込まれる。<br><br>詰め込まれた弾薬は最初に発射され、追加<span class=\"highlight\">武器ダメージ</span>を与える。リロードすると失われる"
+  },
+  "d73c274594": {
+   "en": "When you would die, you instead witness a miracle that briefly <span class=\"highlight\">prevents death</span>,  restores <span class=\"highlight\">a portion of your max health</span>, and <span class=\"highlight\">resets</span> one random ability that is on cooldown.",
+   "ja": "死亡するはずだった時、代わりに奇跡が起こり、短時間<span class=\"highlight\">死亡を防ぐ</span>。さらに<span class=\"highlight\">最大HPの一定割合</span>を回復し、クールダウン中のランダムなアビリティ1つを<span class=\"highlight\">リセット</span>する"
+  },
+  "dbe0bdb321": {
+   "en": "Become <span class=\"highlight\">Chimney-proof</span>: you are <span class=\"highlight\">immune to <span class=\"highlight\">spirit damage</span></span> and <span class=\"highlight\">resist enemy knockbacks, knock-ups, and pulls</span>, but the heavy suit <span class=\"highlight\">increases your gravity</span>.",
+   "ja": "<span class=\"highlight\">煙突対応</span>になる。<span class=\"highlight\"><span class=\"highlight\">スピリットダメージ</span>を無効化</span>し、<span class=\"highlight\">敵によるノックバック、打ち上げ、引き寄せに耐性</span>を得る。ただし、重いスーツのせいで<span class=\"highlight\">重力が増加</span>する"
+  },
+  "e773ad3b09": {
+   "en": "The clock chimes at a <span class=\"highlight\">set interval on the match clock</span>. On every chime, each <span class=\"highlight\">ability and item cooldown</span> you have is reset and you <span class=\"highlight\">heal</span> for a portion of your max health.<br><br><span class=\"diminish\">You hear the clock ticking shortly before each chime.</span>",
+   "ja": "<span class=\"highlight\">試合時間の決まった間隔</span>で時計が鐘を鳴らす。鐘が鳴るたびに、自分の<span class=\"highlight\">アビリティとアイテムのクールダウン</span>がすべてリセットされ、最大HPの一定割合を<span class=\"highlight\">回復</span>する。<br><br><span class=\"diminish\">鐘が鳴る少し前に、時計が時を刻む音が聞こえる。</span>"
+  },
+  "ee3d6a36e1": {
+   "en": "There's no place like home for the holidays. Channel to <span class=\"highlight\">teleport back to your base</span>. <br>You <span class=\"highlight\">cannot move</span> while channeling. Damage from enemy heroes <span class=\"highlight\">restarts the channel</span>.<br><br><span class=\"diminish\">Canceling the channel refunds the cooldown.</span>",
+   "ja": "休日はやっぱり我が家が一番。詠唱して<span class=\"highlight\">自陣の拠点へテレポート</span>する。<br>詠唱中は<span class=\"highlight\">移動できない</span>。敵ヒーローからダメージを受けると<span class=\"highlight\">詠唱がやり直し</span>になる。<br><br><span class=\"diminish\">詠唱をキャンセルするとクールダウンが戻る。</span>"
+  },
+  "f2adcead0f": {
+   "en": "When this item comes off cooldown, a random <span class=\"highlight\">Hiding Spot</span> is highlighted on your minimap. Go to that location and <span class=\"highlight\">crouch</span> to hide a <span class=\"highlight\">present</span> holding <span class=\"highlight\">2 of every permanent buff</span>.<br>If no enemy breaks it open during its lifetime, the present is automatically claimed for you.<br>Presents cannot be hidden inside the tunnels.<br><br><span class=\"highlight\">Hover this item in your inventory to see the Hiding Spot again.</span>",
+   "ja": "このアイテムのクールダウンが終わると、ミニマップ上にランダムな<span class=\"highlight\">隠し場所</span>が表示される。その場所へ行って<span class=\"highlight\">しゃがむ</span>と、<span class=\"highlight\">すべての永続バフ2つずつ</span>が入った<span class=\"highlight\">プレゼント</span>を隠す。<br>持続時間内に敵に開けられなければ、プレゼントは自動的に自分のものになる。<br>トンネル内にはプレゼントを隠せない。<br><br><span class=\"highlight\">インベントリでこのアイテムにカーソルを合わせると、隠し場所をもう一度確認できる。</span>"
+  },
+  "f919dab2e2": {
+   "en": "Your <span class=\"highlight\">Heavy Melee</span> also throws a shovel of snow in a cone in front of you. Enemies hit by the snow take a portion of your <span class=\"highlight\">Heavy Melee damage</span> and are <span class=\"highlight\">Slowed</span> for a short time. Enemies struck by the Heavy Melee itself take no damage from the snow, but are still <span class=\"highlight\">Slowed</span>.<br><br><span class=\"diminish\">The snow counts as a Heavy Melee hit. It can be parried, but a parried snow hit does not stun you.</span>",
+   "ja": "<span class=\"highlight\">近接強攻撃</span>が、目の前の円錐範囲に雪もすくい投げるようになる。雪が命中した敵は<span class=\"highlight\">近接強攻撃のダメージ</span>の一部を受け、短時間<span class=\"highlight\">スロウ</span>状態になる。近接強攻撃そのものが命中した敵は雪のダメージを受けないが、<span class=\"highlight\">スロウ</span>状態にはなる。<br><br><span class=\"diminish\">雪は近接強攻撃のヒットとして扱われる。パリィされることがあるが、雪をパリィされても自分はスタンしない。</span>"
+  },
+  "fff6c6bd7b": {
+   "en": "Crates and statues you break are <span class=\"highlight\">more likely</span> to have something inside. When one does, it <span class=\"highlight\">heals</span> you and you gain <span class=\"highlight\">move speed</span> for a short time.",
+   "ja": "壊した木箱や像から、何かが出てくる<span class=\"highlight\">確率が上がる</span>。何かが出てくると、自身の<span class=\"highlight\">HPを回復</span>し、短時間<span class=\"highlight\">移動速度</span>が上昇する"
+  }
+ },
+ "labels": {
+  "Ability Cooldowns": "アビリティクールダウン",
+  "Air Control Duration": "空中制御継続時間",
+  "Air Time": "滞空時間",
+  "Ally Heal (Your Max Health)": "味方の回復量（自身の最大HP）",
+  "Alt-Fire Rate": "オルトファイア発射速度",
+  "Alt-Fire Shot Damage": "オルトファイアのダメージ",
+  "Ammo Cost": "弾数消費",
+  "Anti-Heal Resist": "回復阻害耐性",
+  "At the Table Duration": "食卓の継続時間",
+  "Bell Ring Time": "鈴が鳴る時間",
+  "Blast Range": "爆風の範囲",
+  "Blast Weapon Damage": "爆風の武器ダメージ",
+  "Bonus Souls": "追加ソウル",
+  "Buildup on Cold Enemies": "寒冷状態の敵への蓄積",
+  "Bullet Lifesteal vs Naughty List": "悪い子リストへの弾薬ライフスティール",
+  "Center Radius": "中心の範囲",
+  "Chance to Blow Bullets Away": "弾薬を吹き飛ばす確率",
+  "Chime Interval": "鐘の間隔",
+  "Cooldown Added": "追加クールダウン",
+  "Cooldown Per Ally": "味方ごとのクールダウン",
+  "Cooldown Reduction When Complete": "完成時のクールダウン短縮",
+  "Cooldowns Reduced": "クールダウン短縮",
+  "Countdown Duration": "カウントダウン継続時間",
+  "Damage Immunity After Rescue": "救出後のダメージ無効",
+  "Damage Per Meter Moved": "1m移動ごとのダメージ",
+  "Dash Speed": "ダッシュ速度",
+  "Delivery Time": "配達時間",
+  "Displacement Resistance": "移動妨害耐性",
+  "Distance to Full Strength": "最大威力までの距離",
+  "Dove Seek Angle": "ハトの追尾角度",
+  "Dove Weapon Damage": "ハトの武器ダメージ",
+  "Drop Chance": "ドロップ確率",
+  "Duration": "継続時間",
+  "Enemy Income Stolen": "奪う敵の収入",
+  "Enemy Range": "敵の検知範囲",
+  "Fire Rate Gifted": "譲る発射速度",
+  "Fire Rate per Gifted Kill": "贈り物キルごとの発射速度",
+  "Fireworks Max Health Damage": "花火の最大HPダメージ",
+  "Follow Speed": "追尾速度",
+  "Ghost Delay": "幽霊のディレイ",
+  "Gift Duration": "贈り物の継続時間",
+  "Gun DPS Dealt": "与える銃DPS",
+  "Headshot Window": "ヘッドショット猶予",
+  "Headshots to Ring": "鈴が鳴るまでのヘッドショット数",
+  "Healing Stolen": "奪う回復量",
+  "Health After Rescue": "救出後のHP",
+  "Heavy Melee Bonus": "近接強攻撃ボーナス",
+  "Heavy Melee Damage": "近接強攻撃ダメージ",
+  "Heavy Melees to Break": "破壊に必要な近接強攻撃回数",
+  "Hiding Spot Radius": "隠し場所の範囲",
+  "Hit Window": "ヒット猶予",
+  "Hits to Fireworks": "花火までのヒット数",
+  "Ice Duration": "氷の継続時間",
+  "Ice Traction": "氷上グリップ",
+  "Imbued Ability Spirit Power per Door": "扉ごとのエンチャントアビリティのスピリットパワー",
+  "Kettle Match": "ケトルの上乗せ",
+  "Kill Credit Window": "キル判定猶予",
+  "Ledger Duration": "帳簿の継続時間",
+  "Link Radius": "リンク範囲",
+  "Max Ammo Gifted": "譲る最大弾数",
+  "Max Ammo per Gifted Kill": "贈り物キルごとの最大弾数",
+  "Max Barrier (Max Health)": "最大バリア（最大HP）",
+  "Max Fire Rate": "最大発射速度",
+  "Max Health Damage per Hit": "ヒットごとの最大HPダメージ",
+  "Max Health Healed": "最大HP回復量",
+  "Max Health Restored": "最大HP回復量",
+  "Max Health per Donation": "寄付ごとの最大HP",
+  "Max Parry Hold": "最大パリィ延長",
+  "Max Stuffed Ammo": "最大詰め込み弾数",
+  "Max Width": "最大幅",
+  "Naughty List Duration": "悪い子リスト継続時間",
+  "Permanent Melee Damage": "永続近接ダメージ",
+  "Present Lifetime": "プレゼントの持続時間",
+  "Reflected Bullet Damage": "反射する弾薬ダメージ",
+  "Rewind": "巻き戻し",
+  "Rounds per Hero Kill or Assist": "ヒーローのキル/アシストごとの弾数",
+  "Rounds per Trooper or Haunt": "トルーパー/ホーントごとの弾数",
+  "Shared Healing": "共有する回復量",
+  "Snooze Duration": "二度寝継続時間",
+  "Snooze Max Health Healed": "二度寝の最大HP回復量",
+  "Snow Range": "雪の範囲",
+  "Souls In Present": "プレゼント内のソウル",
+  "Souls Set Aside": "取り置くソウル",
+  "Souls per Donation": "寄付ごとのソウル",
+  "Souls per Minute in Each Egg": "卵ごとの毎分ソウル",
+  "Spirit Power per Second Helping": "おかわりごとのスピリットパワー",
+  "Spirit Power per Second Inside": "中にいる1秒ごとのスピリットパワー",
+  "Spirit Resist per Second Inside": "中にいる1秒ごとのスピリット耐性",
+  "Stamina Stolen": "奪うスタミナ",
+  "Stuffed Round Weapon Damage": "詰め込み弾の武器ダメージ",
+  "Stumble Duration": "よろめき継続時間",
+  "Swap Duration": "交換の継続時間",
+  "Tether Radius": "拘束範囲",
+  "Tier 1 Spirit Power": "ティア1のスピリットパワー",
+  "Tier 4 Spirit Power": "ティア4のスピリットパワー",
+  "Time Until Death": "死亡までの時間",
+  "Time for Max Fire Rate": "最大発射速度までの時間",
+  "Time to Hide": "隠すまでの時間",
+  "Ultimate Cooldown Cut": "アルティメットのクールダウン短縮",
+  "Velocity Into the Wind": "向かい風での速度",
+  "Velocity With the Wind": "追い風での速度",
+  "Weapon Accuracy": "武器の精度",
+  "Weapon Damage Gifted": "譲る武器ダメージ",
+  "Weapon Damage per Gifted Kill": "贈り物キルごとの武器ダメージ",
+  "Weapon Damage vs Naughty List": "悪い子リストへの武器ダメージ",
+  "Weapon Damage vs Secret Santa": "シークレットサンタへの武器ダメージ",
+  "Weapon Hit Damage": "武器ヒットダメージ",
+  "Whiteout Duration": "ホワイトアウト継続時間",
+  "Wind-Up Time": "巻き上げ時間"
+ }
+}
