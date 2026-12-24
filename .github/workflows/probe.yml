@@ -8,21 +8,23 @@ jobs:
     steps:
       - run: |
           A=https://api.deadlock-api.com
-          F="match_mode=ranked&min_unix_timestamp=1795705200&max_unix_timestamp=1796309999&min_average_badge=85"
-          curl -sS "$A/v1/analytics/item-stats?$F&bucket=hero&include_item_ids=1282141666&min_matches=1" -o is.json
-          curl -sS "$A/v1/analytics/hero-stats?$F" -o hs.json
-          curl -sS "$A/v1/assets/heroes?language=japanese&only_active=true" -o hj.json
-          curl -sS "$A/v1/assets/heroes?language=english&only_active=true" -o he.json
+          curl -sS "$A/v1/assets/items/by-type/upgrade?language=japanese" -o ja.json
+          curl -sS "$A/v1/assets/items/by-type/upgrade?language=english" -o en.json
           python3 - <<'PY'
-          import json
-          it=json.load(open('is.json')); hs={h['hero_id']:(h['matches'],h['wins']) for h in json.load(open('hs.json'))}
-          ja={h['id']:h['name'] for h in json.load(open('hj.json'))}; en={h['id']:h['name'] for h in json.load(open('he.json'))}
-          rows=[]
-          for r in it:
-            if r['item_id']!=1282141666: continue
-            h=r['bucket']; m,w=hs.get(h,(0,0))
-            if m: rows.append((r['matches']/m*100, en.get(h,h), ja.get(h,h), r['matches'], m, r['wins']/max(1,r['matches'])*100, w/m*100))
-          rows.sort(reverse=True)
-          print('total buyers',sum(x[3] for x in rows))
-          for x in rows: print('ROW %5.1f%% | %s | %s | bought %d / games %d | buyer wr %.1f%% | hero wr %.1f%%'%x)
+          import json,re
+          ja={i['id']:i for i in json.load(open('ja.json'))}; en={i['id']:i for i in json.load(open('en.json'))}
+          print('counts', len(en), sum(1 for i in en.values() if i.get('shopable')))
+          for name in ["Scrooge's Ledger","Siphon Bullets"]:
+            e=[i for i in en.values() if i['name']==name]
+            if not e: print('NOT FOUND', name); continue
+            e=e[0]; j=ja[e['id']]
+            print('=====',name,'| ja name:',j['name'],'| shopable',e.get('shopable'),'| tier',e.get('item_tier'),'| keys',sorted(e.keys()))
+            print('ja description:', json.dumps(j.get('description'),ensure_ascii=False)[:900])
+            for s in (j.get('tooltip_sections') or [])[:4]:
+              print('ja section:', json.dumps(s,ensure_ascii=False)[:900])
+            props={k:(v.get('value'),v.get('label'),v.get('postfix'),v.get('css_class')) for k,v in (j.get('properties') or {}).items() if isinstance(v,dict) and v.get('label')}
+            print('ja props:', json.dumps(props,ensure_ascii=False)[:1200])
+          # non-shop / event items with names
+          ev=[(i['name'],i.get('item_tier')) for i in en.values() if not i.get('shopable') and not re.match(r'^[a-z0-9_]+$',i['name'])]
+          print('non-shopable named items:', len(ev), ev[:40])
           PY
