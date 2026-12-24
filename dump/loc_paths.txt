@@ -1,0 +1,15 @@
+game/citadel/pak01_dir/resource/localization/items_english.txt
+game/citadel/resource/localization/citadel_attributes/citadel_attributes_english.txt
+game/citadel/resource/localization/citadel_christmas_items/citadel_christmas_items_english.txt
+game/citadel/resource/localization/citadel_gc/citadel_gc_english.txt
+game/citadel/resource/localization/citadel_gc_hero_names/citadel_gc_hero_names_english.txt
+game/citadel/resource/localization/citadel_gc_mod_names/citadel_gc_mod_names_english.txt
+game/citadel/resource/localization/citadel_generated_vo/citadel_generated_vo_english.txt
+game/citadel/resource/localization/citadel_heroes/citadel_heroes_english.txt
+game/citadel/resource/localization/citadel_main/citadel_main_english.txt
+game/citadel/resource/localization/citadel_mods/citadel_mods_english.txt
+game/citadel/resource/localization/citadel_patch_notes/citadel_patch_notes_english.txt
+game/citadel/resource/localization/citadel_seasonal/citadel_seasonal_english.txt
+game/citadel/resource/localization/citadel_vdata/accolades/accolades_english.txt
+game/core/panorama/localization/core_tools_english.txt
+game/core/panorama/localization/panorama_english.txt
