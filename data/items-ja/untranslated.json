@@ -1,0 +1,5 @@
+{
+ "note": "Text with no Japanese in the game data and no translation in claude-ja.json yet. Translate into claude-ja.json (texts by key, labels by English label).",
+ "texts": [],
+ "labels": []
+}

@@ -1,4 +1,2203 @@
 {
  "started": "2026-12-24",
- "entries": []
+ "entries": [
+  {
+   "date": "2026-12-24",
+   "version": 6950,
+   "items": [
+    {
+     "id": 1868703531,
+     "cls": "upgrade_charity_kettle",
+     "name": "Charity Kettle",
+     "name_en": "Charity Kettle",
+     "slot": "vitality",
+     "tier": 1,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（パッシブ）",
+       "before": "Some of the souls you earn from troopers and haunts instead go into the kettle. The kettle matches your donation.\nWhen your charity hits the max amount it is donated to your lowest net worth teammate, and you gain permanent max health.\n\nYou can select from the three lowest net worth teammates.",
+       "after": "トルーパーやホーントから得るソウルの一部が、代わりにケトルに入る。ケトルは寄付と同額を上乗せする。\n寄付が上限に達すると、ネットワースが最も低い味方に寄付され、自分は永続的な最大HPを獲得する。\n\nネットワースが低い味方3人の中から寄付先を選べる。",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Souls Set Aside",
+       "after": "取り置くソウル"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Max Health per Donation",
+       "after": "寄付ごとの最大HP"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Souls per Donation",
+       "after": "寄付ごとのソウル"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Kettle Match",
+       "after": "ケトルの上乗せ"
+      }
+     ]
+    },
+    {
+     "id": 382309054,
+     "cls": "upgrade_christmas_cracker",
+     "name": "Christmas Cracker",
+     "name_en": "Christmas Cracker",
+     "slot": "weapon",
+     "tier": 1,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更",
+      "数値変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（パッシブ）",
+       "before": "When you and an ally both deal bullet damage to the same enemy hero within a short time, the cracker pops dealing spirit damage and granting you and your ally fire rate and Infinite Ammo.",
+       "after": "自分と味方が短時間のうちに同じ敵ヒーローに弾薬ダメージを与えると、クラッカーが弾け、スピリットダメージを与える。さらに自分とその味方は発射速度と弾数無限を獲得する",
+       "text": true
+      },
+      {
+       "kind": "数値変更",
+       "field": "ヒット猶予",
+       "before": "2s",
+       "after": "2秒"
+      }
+     ]
+    },
+    {
+     "id": 2238059955,
+     "cls": "upgrade_gingerbread_man",
+     "name": "Gingerbread Man",
+     "name_en": "Gingerbread Man",
+     "slot": "vitality",
+     "tier": 1,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（パッシブ）",
+       "before": "Run, run, as fast as you can! Whenever an enemy hero damages you, you gain move speed and Stamina Recovery for a short time.",
+       "after": "走れ、全力で走れ！敵ヒーローからダメージを受けるたびに、短時間移動速度とスタミナ回復が上昇する",
+       "text": true
+      }
+     ]
+    },
+    {
+     "id": 3600916897,
+     "cls": "upgrade_hand_warmers",
+     "name": "Hand Warmers",
+     "name_en": "Hand Warmers",
+     "slot": "weapon",
+     "tier": 1,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更",
+      "数値変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（パッシブ）",
+       "before": "Toasty fingers never fumble. You are immune to fire rate slows.\n\nYour fire rate increases as you continuously shoot.",
+       "after": "かじかまない指は、ミスをしない。発射速度低下効果を無効化する。\n\n撃ち続けている間、発射速度が上昇していく",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Max Fire Rate",
+       "after": "最大発射速度"
+      },
+      {
+       "kind": "数値変更",
+       "field": "最大発射速度までの時間",
+       "before": "2s",
+       "after": "2秒"
+      }
+     ]
+    },
+    {
+     "id": 547493558,
+     "cls": "upgrade_icicle_rounds",
+     "name": "Icicle Rounds",
+     "name_en": "Icicle Rounds",
+     "slot": "weapon",
+     "tier": 1,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（パッシブ）",
+       "before": "Your next bullet is an Icicle that pierces every enemy in its path, dealing bonus spirit damage and Slowing each one it skewers.",
+       "after": "次の弾薬がつららになり、射線上のすべての敵を貫通する。貫いた敵それぞれに追加スピリットダメージを与え、スロウ状態にする",
+       "text": true
+      }
+     ]
+    },
+    {
+     "id": 3071536463,
+     "cls": "upgrade_jack_in_the_box",
+     "name": "Jack-in-the-Box",
+     "name_en": "Jack-in-the-Box",
+     "slot": "spirit",
+     "tier": 1,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更",
+      "数値変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（アクティブ）",
+       "before": "Toss out a trapped gift that arms after a short delay. When an enemy hero comes close it winds up and springs, dealing spirit damage, knocking them into the air and Revealing them. While revealed they have reduced spirit resist.",
+       "after": "短いディレイの後に作動する、罠付きの贈り物を投げる。敵ヒーローが近づくと、ねじが巻かれて飛び出し、スピリットダメージを与え、空中に打ち上げ、可視化する。可視化されている間、対象のスピリット耐性は低下する",
+       "text": true
+      },
+      {
+       "kind": "数値変更",
+       "field": "巻き上げ時間",
+       "before": "0.75s",
+       "after": "0.75秒"
+      }
+     ]
+    },
+    {
+     "id": 1761002877,
+     "cls": "upgrade_lump_of_coal",
+     "name": "Lump of Coal",
+     "name_en": "Lump of Coal",
+     "slot": "weapon",
+     "tier": 1,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更",
+      "数値変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（アクティブ）",
+       "before": "Throw a lump of coal that marks the first enemy hero it hits as naughty.\nThe naughty hero loses bullet resist, takes weapon damage plus a portion of your gun's burst DPS, and one random ability and item gains cooldown.",
+       "after": "石炭を投げ、最初に当たった敵ヒーローを悪い子として印を付ける。\n悪い子のヒーローは弾薬耐性が低下し、武器ダメージと自分の銃のバーストDPSの一部に相当するダメージを受ける。さらにランダムなアビリティとアイテム1つずつのクールダウンが増加する",
+       "text": true
+      },
+      {
+       "kind": "数値変更",
+       "field": "与える銃DPS",
+       "before": "0.6s",
+       "after": "0.6秒"
+      },
+      {
+       "kind": "数値変更",
+       "field": "追加クールダウン",
+       "before": "10s",
+       "after": "10秒"
+      }
+     ]
+    },
+    {
+     "id": 2102154635,
+     "cls": "upgrade_no_peeking",
+     "name": "No Peeking",
+     "name_en": "No Peeking",
+     "slot": "vitality",
+     "tier": 1,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更",
+      "数値変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（パッシブ）",
+       "before": "When this item comes off cooldown, a random Hiding Spot is highlighted on your minimap. Go to that location and crouch to hide a present holding 2 of every permanent buff.\nIf no enemy breaks it open during its lifetime, the present is automatically claimed for you.\nPresents cannot be hidden inside the tunnels.\n\nHover this item in your inventory to see the Hiding Spot again.",
+       "after": "このアイテムのクールダウンが終わると、ミニマップ上にランダムな隠し場所が表示される。その場所へ行ってしゃがむと、すべての永続バフ2つずつが入ったプレゼントを隠す。\n持続時間内に敵に開けられなければ、プレゼントは自動的に自分のものになる。\nトンネル内にはプレゼントを隠せない。\n\nインベントリでこのアイテムにカーソルを合わせると、隠し場所をもう一度確認できる。",
+       "text": true
+      },
+      {
+       "kind": "数値変更",
+       "field": "プレゼントの持続時間",
+       "before": "120s",
+       "after": "120秒"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Hiding Spot Radius",
+       "after": "隠し場所の範囲"
+      },
+      {
+       "kind": "数値変更",
+       "field": "隠すまでの時間",
+       "before": "2s",
+       "after": "2秒"
+      }
+     ]
+    },
+    {
+     "id": 3165371247,
+     "cls": "upgrade_peppermint",
+     "name": "Peppermint",
+     "name_en": "Peppermint",
+     "slot": "spirit",
+     "tier": 1,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（パッシブ）",
+       "before": "Damaging an enemy hero with an ability steals a Stamina use from them and replenishes for you.\n\nBest paired with hot cocoa.",
+       "after": "アビリティで敵ヒーローにダメージを与えると、スタミナを1回分奪い、自分のスタミナを回復する。\n\nホットココアとの相性は抜群。",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Stamina Stolen",
+       "after": "奪うスタミナ"
+      }
+     ]
+    },
+    {
+     "id": 2278225876,
+     "cls": "upgrade_snow_boots",
+     "name": "Snow Boots",
+     "name_en": "Snow Boots",
+     "slot": "vitality",
+     "tier": 1,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（パッシブ）",
+       "before": "These cozy boots also help resist enemy knockbacks, knock-ups, and pulls.",
+       "after": "この暖かいブーツは、敵によるノックバック、打ち上げ、引き寄せにも耐性を与える",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Ice Traction",
+       "after": "氷上グリップ"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Displacement Resistance",
+       "after": "移動妨害耐性"
+      }
+     ]
+    },
+    {
+     "id": 2506409938,
+     "cls": "upgrade_snow_day",
+     "name": "Snow Day",
+     "name_en": "Snow Day",
+     "slot": "spirit",
+     "tier": 1,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（アクティブ）",
+       "before": "Every structure is frozen solid: it cannot act and its resistances are modified.\n\nPatrons are not affected.",
+       "after": "すべての建造物がカチコチに凍る。建造物は行動できなくなり、耐性が変化する。\n\nパトロンは影響を受けない。",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Bullet Resist",
+       "after": "弾薬耐性"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Bullet Resist",
+       "after": "弾薬耐性"
+      }
+     ]
+    },
+    {
+     "id": 1941450526,
+     "cls": "upgrade_stocking_stuffer",
+     "name": "Stocking Stuffer",
+     "name_en": "Stocking Stuffer",
+     "slot": "weapon",
+     "tier": 1,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（パッシブ）",
+       "before": "Kills stuff extra rounds into your next reload. Hero kills and assists stuff even more ammo.\n\nStuffed rounds are fired first, deal bonus weapon damage and are lost when you reload.",
+       "after": "キルすると、次のリロードに追加の弾薬が詰め込まれる。ヒーローへのキルとアシストでは、さらに多くの弾薬が詰め込まれる。\n\n詰め込まれた弾薬は最初に発射され、追加武器ダメージを与える。リロードすると失われる",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Stuffed Round Weapon Damage",
+       "after": "詰め込み弾の武器ダメージ"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Max Stuffed Ammo",
+       "after": "最大詰め込み弾数"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Rounds per Trooper or Haunt",
+       "after": "トルーパー/ホーントごとの弾数"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Rounds per Hero Kill or Assist",
+       "after": "ヒーローのキル/アシストごとの弾数"
+      }
+     ]
+    },
+    {
+     "id": 1883017096,
+     "cls": "upgrade_sugar_cookie",
+     "name": "Sugar Cookie",
+     "name_en": "Sugar Cookie",
+     "slot": "spirit",
+     "tier": 1,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（アクティブ）",
+       "before": "Eat the cookie for a Sugar Rush, gaining regeneration, Spirit and Stamina Recovery. When the rush wears off you Sugar Crash and lose some of your Spirit for a short time.",
+       "after": "クッキーを食べてシュガーラッシュになり、リジェネ、スピリット、スタミナ回復を獲得する。ラッシュが切れるとシュガークラッシュになり、短時間スピリットの一部を失う",
+       "text": true
+      }
+     ]
+    },
+    {
+     "id": 4022609210,
+     "cls": "upgrade_white_elephant_gift",
+     "name": "White Elephant",
+     "name_en": "White Elephant",
+     "slot": "spirit",
+     "tier": 1,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（アクティブ）",
+       "before": "Your active item has been temporarily stolen by the enemy's White Elephant. Your item will be returned to you at the end of the White Elephant duration.\n\nActive: Gain a sliver of Spirit.",
+       "after": "あなたのアクティブアイテムは、敵のホワイトエレファントに一時的に奪われている。ホワイトエレファントの効果が終わると、アイテムは返却される。\n\nアクティブ：わずかなスピリットを獲得する",
+       "text": true
+      }
+     ]
+    },
+    {
+     "id": 2581589262,
+     "cls": "upgrade_wind_up_toy",
+     "name": "Wind-Up Toy",
+     "name_en": "Wind-Up Toy",
+     "slot": "spirit",
+     "tier": 1,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更",
+      "数値変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（パッシブ）",
+       "before": "The toy's spring winds itself tighter the longer you go without casting an ability. Once it is Wound Up, the next ability you cast has bonus Spirit, Ability Range and Ability Duration.",
+       "after": "アビリティを使わない時間が長いほど、おもちゃのぜんまいがきつく巻かれていく。巻き上がると、次に発動するアビリティが追加のスピリット、アビリティ範囲、アビリティ継続時間を得る",
+       "text": true
+      },
+      {
+       "kind": "数値変更",
+       "field": "巻き上げ時間",
+       "before": "10s",
+       "after": "10秒"
+      }
+     ]
+    },
+    {
+     "id": 3339604099,
+     "cls": "upgrade_advent_calendar",
+     "name": "Advent Calendar",
+     "name_en": "Advent Calendar",
+     "slot": "spirit",
+     "tier": 2,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（パッシブ）",
+       "before": "Imbue an ability. Each time it damages an enemy hero it opens a door on the calendar, granting that ability permanent Spirit. Once all 24 doors are open the ability gains permanent Cooldown Reduction.\n\nOpens one door per cooldown and up to 2 per ability cast.",
+       "after": "アビリティにエンチャントする。そのアビリティが敵ヒーローにダメージを与えるたびにカレンダーの扉が1つ開き、そのアビリティに永続的なスピリットを付与する。24個の扉がすべて開くと、そのアビリティは永続的なクールダウン短縮を獲得する。\n\n扉はクールダウン1回につき1つ、アビリティの発動1回につき最大2つまで開く。",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Imbued Ability Spirit Power per Door",
+       "after": "扉ごとのエンチャントアビリティのスピリットパワー"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Cooldown Reduction When Complete",
+       "after": "完成時のクールダウン短縮"
+      }
+     ]
+    },
+    {
+     "id": 3218191344,
+     "cls": "upgrade_boxing_day",
+     "name": "Boxing Day",
+     "name_en": "Boxing Day",
+     "slot": "weapon",
+     "tier": 2,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更",
+      "数値変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（パッシブ）",
+       "before": "Landing a Heavy Melee on an enemy hero knocks a present out of them and launches them away from you. Breaking open the present drops a pickup that gives the souls stolen from the enemy and a permanent melee damage buff.\n\nIf your Heavy Melee is parried, the present is knocked out of you instead.",
+       "after": "敵ヒーローに近接強攻撃を命中させると、対象からプレゼントを叩き出し、対象を自分から吹き飛ばす。プレゼントを開けると、敵から奪ったソウルと永続的な近接ダメージバフを得られるアイテムが落ちる。\n\n近接強攻撃をパリィされた場合は、逆に自分がプレゼントを叩き出される。",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Souls In Present",
+       "after": "プレゼント内のソウル"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Permanent Melee Damage",
+       "after": "永続近接ダメージ"
+      },
+      {
+       "kind": "数値変更",
+       "field": "プレゼントの持続時間",
+       "before": "30s",
+       "after": "30秒"
+      }
+     ]
+    },
+    {
+     "id": 2350313356,
+     "cls": "upgrade_christmas_morning",
+     "name": "Christmas Morning",
+     "name_en": "Christmas Morning",
+     "slot": "vitality",
+     "tier": 2,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（パッシブ）",
+       "before": "Crates and statues you break are more likely to have something inside. When one does, it heals you and you gain move speed for a short time.",
+       "after": "壊した木箱や像から、何かが出てくる確率が上がる。何かが出てくると、自身のHPを回復し、短時間移動速度が上昇する",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Drop Chance",
+       "after": "ドロップ確率"
+      }
+     ]
+    },
+    {
+     "id": 2414127321,
+     "cls": "upgrade_dash_away_all",
+     "name": "Dash Away All",
+     "name_en": "Dash Away All",
+     "slot": "vitality",
+     "tier": 2,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（アクティブ）",
+       "before": "Call on your team to dash away! For a short time, you and nearby allied heroes dash faster and spend no Stamina on all jumps and dashes.",
+       "after": "チームに号令をかけて駆け抜けろ！短時間、自分と付近にいる味方ヒーローのダッシュが速くなり、すべてのジャンプとダッシュでスタミナを消費しなくなる",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Dash Speed",
+       "after": "ダッシュ速度"
+      }
+     ]
+    },
+    {
+     "id": 2970038317,
+     "cls": "upgrade_gift_exchange",
+     "name": "Gift Exchange",
+     "name_en": "Gift Exchange",
+     "slot": "vitality",
+     "tier": 2,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（アクティブ）",
+       "before": "Swap places with an allied hero. You each receive a gift of barrier and a brief burst of move speed.",
+       "after": "味方ヒーローと位置を入れ替える。2人ともバリアの贈り物と、一瞬の移動速度上昇を受け取る",
+       "text": true
+      }
+     ]
+    },
+    {
+     "id": 3091091464,
+     "cls": "upgrade_gift_of_the_magi",
+     "name": "Gift of the Magi",
+     "name_en": "Gift of the Magi",
+     "slot": "weapon",
+     "tier": 2,
+     "event": true,
+     "kinds": [
+      "効果変更",
+      "名称・訳の変更",
+      "数値変更"
+     ],
+     "changes": [
+      {
+       "kind": "効果変更",
+       "field": "効果文（パッシブ）",
+       "before": "Light Melee an allied hero to give them a gift: a share of your fire rate, weapon damage and Max Ammo moves from you to them for a while. When the gift runs out, they give you a permanent bonus for every enemy hero they killed while they had it.\n\nAn enemy hero who dies within 3ss of the gifted ally damaging them counts as a kill.\nYou can have one gift out at a time.",
+       "after": "味方ヒーローに近接弱攻撃して贈り物を渡す。自分の発射速度、武器ダメージ、最大弾数の一部が、しばらくの間相手に移る。贈り物の効果が切れると、相手が効果中にキルした敵ヒーロー1人ごとに、自分は永続ボーナスを受け取る。\n\n贈り物を受けた味方がダメージを与えてから3秒以内に死亡した敵ヒーローも、キルとして数える。\n同時に渡せる贈り物は1つまで。",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Fire Rate Gifted",
+       "after": "譲る発射速度"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Weapon Damage Gifted",
+       "after": "譲る武器ダメージ"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Max Ammo Gifted",
+       "after": "譲る最大弾数"
+      },
+      {
+       "kind": "数値変更",
+       "field": "贈り物の継続時間",
+       "before": "120s",
+       "after": "120秒"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Fire Rate per Gifted Kill",
+       "after": "贈り物キルごとの発射速度"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Weapon Damage per Gifted Kill",
+       "after": "贈り物キルごとの武器ダメージ"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Max Ammo per Gifted Kill",
+       "after": "贈り物キルごとの最大弾数"
+      }
+     ]
+    },
+    {
+     "id": 528063619,
+     "cls": "upgrade_icicle_drop",
+     "name": "Icicle Drop",
+     "name_en": "Icicle Drop",
+     "slot": "spirit",
+     "tier": 2,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更",
+      "数値変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（アクティブ）",
+       "before": "After a short delay, an icicle falls on the target area, dealing spirit damage and Slowing enemies. Enemies in the center are also Immobilized. It leaves behind a sheet of ice that enemy heroes slip on.",
+       "after": "短いディレイの後、指定した範囲につららが落ち、敵にスピリットダメージを与えてスロウ状態にする。中心にいる敵は移動不能にもなる。落ちた後には、敵ヒーローが滑る氷の床が残る",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Center Radius",
+       "after": "中心の範囲"
+      },
+      {
+       "kind": "数値変更",
+       "field": "氷の継続時間",
+       "before": "10s",
+       "after": "10秒"
+      }
+     ]
+    },
+    {
+     "id": 3850116880,
+     "cls": "upgrade_return_to_sender",
+     "name": "Return To Sender",
+     "name_en": "Return To Sender",
+     "slot": "vitality",
+     "tier": 2,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更",
+      "数値変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（パッシブ）",
+       "before": "Enemy bullets are reflected back at the shooter while you are using a Heavy Melee or parrying.\nYour parry can be extended by holding the button, up to a limit.",
+       "after": "近接強攻撃中かパリィ中は、敵の弾薬を撃った相手に跳ね返す。\nパリィはボタンを押し続けることで延長できる（上限あり）",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Reflected Bullet Damage",
+       "after": "反射する弾薬ダメージ"
+      },
+      {
+       "kind": "数値変更",
+       "field": "最大パリィ延長",
+       "before": "1.75s",
+       "after": "1.75秒"
+      }
+     ]
+    },
+    {
+     "id": 4236831017,
+     "cls": "upgrade_santas_workshop",
+     "name": "Santa's Workshop",
+     "name_en": "Santa's Workshop",
+     "slot": "spirit",
+     "tier": 2,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（パッシブ）",
+       "before": "Using an active item puts the elves to work, granting you bonus Spirit for a short time. The bonus grows with the tier of the item used.",
+       "after": "アクティブアイテムを使うと妖精たちが働き出し、短時間ボーナススピリットを獲得する。ボーナスは使用したアイテムのティアが高いほど大きくなる",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Tier 1 Spirit Power",
+       "after": "ティア1のスピリットパワー"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Tier 4 Spirit Power",
+       "after": "ティア4のスピリットパワー"
+      }
+     ]
+    },
+    {
+     "id": 1708849286,
+     "cls": "upgrade_six_geese_a_laying",
+     "name": "Six Geese A-Laying",
+     "name_en": "Six Geese A-Laying",
+     "slot": "spirit",
+     "tier": 2,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（アクティブ）",
+       "before": "You carry a Golden Goose Egg for every hero on your team. Each egg fills with souls over time.\n\nHatch them all at once to give every teammate the souls in their egg and a permanent buff for every 80 souls it held.\n\nWhile you carry the eggs, your footsteps make a very loud goose sound every few seconds.",
+       "after": "チームのヒーローの人数分、金のガチョウの卵を持ち運ぶ。卵は時間経過でソウルが貯まっていく。\n\nすべての卵を一度に孵化させると、各味方に卵の中のソウルと、貯まっていた80ソウルごとに永続バフを1つ与える。\n\n卵を持っている間、数秒ごとに足音がとても大きなガチョウの鳴き声になる。",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Souls per Minute in Each Egg",
+       "after": "卵ごとの毎分ソウル"
+      }
+     ]
+    },
+    {
+     "id": 3644184391,
+     "cls": "upgrade_six_geese_a_laying_hatched",
+     "name": "Six Geese A-Laying (Hatched)",
+     "name_en": "Six Geese A-Laying (Hatched)",
+     "slot": "spirit",
+     "tier": 2,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（パッシブ）",
+       "before": "These eggs have already been hatched. Nothing is left inside.",
+       "after": "卵はすでに孵化している。中には何も残っていない",
+       "text": true
+      }
+     ]
+    },
+    {
+     "id": 2579383466,
+     "cls": "upgrade_sleigh_bell",
+     "name": "Sleigh Bell",
+     "name_en": "Sleigh Bell",
+     "slot": "weapon",
+     "tier": 2,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更",
+      "数値変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（パッシブ）",
+       "before": "Landing several headshots on an enemy hero in quick succession rings a sleigh bell over them. When the ringing stops they are Belled: revealed through walls to your team, and the bell deals spirit damage for every meter they move.",
+       "after": "敵ヒーローに立て続けに複数回ヘッドショットを命中させると、その頭上でそりの鈴が鳴り始める。鈴が鳴り止むと対象は鈴付き状態になり、壁越しに味方チームから視認されるようになる。また、鈴は対象が1m移動するごとにスピリットダメージを与える",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Damage Per Meter Moved",
+       "after": "1m移動ごとのダメージ"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Headshots to Ring",
+       "after": "鈴が鳴るまでのヘッドショット数"
+      },
+      {
+       "kind": "数値変更",
+       "field": "ヘッドショット猶予",
+       "before": "8s",
+       "after": "8秒"
+      },
+      {
+       "kind": "数値変更",
+       "field": "鈴が鳴る時間",
+       "before": "3s",
+       "after": "3秒"
+      }
+     ]
+    },
+    {
+     "id": 2868007498,
+     "cls": "upgrade_snow_shovel",
+     "name": "Snow Shovel",
+     "name_en": "Snow Shovel",
+     "slot": "weapon",
+     "tier": 2,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（パッシブ）",
+       "before": "Your Heavy Melee also throws a shovel of snow in a cone in front of you. Enemies hit by the snow take a portion of your Heavy Melee damage and are Slowed for a short time. Enemies struck by the Heavy Melee itself take no damage from the snow, but are still Slowed.\n\nThe snow counts as a Heavy Melee hit. It can be parried, but a parried snow hit does not stun you.",
+       "after": "近接強攻撃が、目の前の円錐範囲に雪もすくい投げるようになる。雪が命中した敵は近接強攻撃のダメージの一部を受け、短時間スロウ状態になる。近接強攻撃そのものが命中した敵は雪のダメージを受けないが、スロウ状態にはなる。\n\n雪は近接強攻撃のヒットとして扱われる。パリィされることがあるが、雪をパリィされても自分はスタンしない。",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Heavy Melee Damage",
+       "after": "近接強攻撃ダメージ"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Snow Range",
+       "after": "雪の範囲"
+      }
+     ]
+    },
+    {
+     "id": 1621939436,
+     "cls": "upgrade_snowblind",
+     "name": "Snowblind",
+     "name_en": "Snowblind",
+     "slot": "weapon",
+     "tier": 2,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更",
+      "数値変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（パッシブ）",
+       "before": "Your headshots on enemy heroes deal bonus spirit damage and pack their eyes with snow, whiting out their screen and slowing their movement and dashes.\nMelee attacks wipe away some of the snow.\nA hero cannot be Snowblinded again for a short time.",
+       "after": "敵ヒーローへのヘッドショットが追加スピリットダメージを与え、対象の目を雪でふさぐ。対象は画面が真っ白になり、移動とダッシュがスロウ状態になる。\n近接攻撃で雪の一部を払い落とせる。\n同じヒーローは一定時間、再びスノーブラインド状態にならない。",
+       "text": true
+      },
+      {
+       "kind": "数値変更",
+       "field": "ホワイトアウト継続時間",
+       "before": "2s",
+       "after": "2秒"
+      }
+     ]
+    },
+    {
+     "id": 4278293532,
+     "cls": "upgrade_spiked_eggnog",
+     "name": "Spiked Eggnog",
+     "name_en": "Spiked Eggnog",
+     "slot": "vitality",
+     "tier": 2,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更",
+      "数値変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（アクティブ）",
+       "before": "Chug eggnog to gain bullet resist, spirit resist, regeneration and move speed, but your weapon accuracy suffers and you will stumble at a random moment before it wears off.",
+       "after": "エッグノッグを一気飲みして、弾薬耐性、スピリット耐性、リジェネ、移動速度を獲得する。ただし武器の精度が低下し、効果が切れる前のランダムなタイミングでよろめく",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Weapon Accuracy",
+       "after": "武器の精度"
+      },
+      {
+       "kind": "数値変更",
+       "field": "よろめき継続時間",
+       "before": "0.75s",
+       "after": "0.75秒"
+      }
+     ]
+    },
+    {
+     "id": 401807582,
+     "cls": "upgrade_wish_you_were_here",
+     "name": "Wish You Were Here",
+     "name_en": "Wish You Were Here",
+     "slot": "spirit",
+     "tier": 2,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（パッシブ）",
+       "before": "If an enemy is far away, you deal amplified spirit damage to them.\n\nYour amped damage also Frosts them, briefly slowing their movement and fire rate.",
+       "after": "遠くにいる敵に対しては、増幅されたスピリットダメージを与える。\n\n増幅されたダメージは対象を凍えさせ、移動と発射速度を短時間低下させる",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Spirit Damage",
+       "after": "スピリットダメージ"
+      }
+     ]
+    },
+    {
+     "id": 3083953864,
+     "cls": "upgrade_yule_log",
+     "name": "Yule Log",
+     "name_en": "Yule Log",
+     "slot": "weapon",
+     "tier": 2,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（アクティブ）",
+       "before": "Toss a Yule Log onto the ground in front of you. You and allied heroes near it are Warmed, gaining fire rate, Bullet Lifesteal and Slow Resistance while it burns.",
+       "after": "目の前の地面にユール・ログを投げる。燃えている間、その近くにいる自分と味方ヒーローは暖まり、発射速度、弾薬ライフスティール、スロウ耐性を獲得する",
+       "text": true
+      }
+     ]
+    },
+    {
+     "id": 3254119279,
+     "cls": "upgrade_christmas_miracle",
+     "name": "Christmas Miracle",
+     "name_en": "Christmas Miracle",
+     "slot": "vitality",
+     "tier": 3,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（パッシブ）",
+       "before": "When you would die, you instead witness a miracle that briefly prevents death, restores a portion of your max health, and resets one random ability that is on cooldown.",
+       "after": "死亡するはずだった時、代わりに奇跡が起こり、短時間死亡を防ぐ。さらに最大HPの一定割合を回復し、クールダウン中のランダムなアビリティ1つをリセットする",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Max Health Restored",
+       "after": "最大HP回復量"
+      }
+     ]
+    },
+    {
+     "id": 1897522810,
+     "cls": "upgrade_christmas_snare",
+     "name": "Christmas Snare",
+     "name_en": "Christmas Snare",
+     "slot": "spirit",
+     "tier": 3,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（アクティブ）",
+       "before": "Throw a tangle of Christmas lights in the direction you are aiming. The first enemy hero hit takes Spirit Damage, is tangled and cannot move far from where they were hit.\n\nIf another enemy hero is nearby, both take the damage, and the two are tangled together and cannot move far from each other.\n\nTangled heroes have increased gravity and their movement-based items and abilities are Silenced.",
+       "after": "狙った方向にクリスマスライトの束を投げる。最初に当たった敵ヒーローはスピリットダメージを受けて絡まり、命中した場所から遠くへ移動できなくなる。\n\n付近に別の敵ヒーローがいる場合は、その2人がダメージを受け、互いに絡まり、相手から遠く離れられなくなる。\n\n絡まったヒーローは重力が増加し、移動に関連するアイテムやアビリティがサイレンス状態になる",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Tether Radius",
+       "after": "拘束範囲"
+      }
+     ]
+    },
+    {
+     "id": 463867210,
+     "cls": "upgrade_home_for_christmas",
+     "name": "Home for Christmas",
+     "name_en": "Home for Christmas",
+     "slot": "vitality",
+     "tier": 3,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（アクティブ）",
+       "before": "There's no place like home for the holidays. Channel to teleport back to your base.\nYou cannot move while channeling. Damage from enemy heroes restarts the channel.\n\nCanceling the channel refunds the cooldown.",
+       "after": "休日はやっぱり我が家が一番。詠唱して自陣の拠点へテレポートする。\n詠唱中は移動できない。敵ヒーローからダメージを受けると詠唱がやり直しになる。\n\n詠唱をキャンセルするとクールダウンが戻る。",
+       "text": true
+      }
+     ]
+    },
+    {
+     "id": 743563447,
+     "cls": "upgrade_jolly_old_elf",
+     "name": "Jolly Old Elf",
+     "name_en": "Jolly Old Elf",
+     "slot": "vitality",
+     "tier": 3,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（パッシブ）",
+       "before": "Every few seconds, the most injured ally hero nearby receives a heal for a portion of your max health.",
+       "after": "数秒ごとに、付近で最もHPが減っている味方ヒーローが、自身の最大HPの一定割合分回復する",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Ally Heal (Your Max Health)",
+       "after": "味方の回復量（自身の最大HP）"
+      }
+     ]
+    },
+    {
+     "id": 323884032,
+     "cls": "upgrade_naughty_list",
+     "name": "Naughty List",
+     "name_en": "Naughty List",
+     "slot": "weapon",
+     "tier": 3,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更",
+      "数値変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（パッシブ）",
+       "before": "Enemy heroes who kill you, or kill an ally near you, go on your Naughty List.\nYou deal bonus weapon damage to naughty heroes, gain Bullet Lifesteal against them and can see them through walls while they are nearby. When a hero on the list dies, you collect bonus Souls.\n\nThe list timer is paused while you are dead.",
+       "after": "自分をキルした敵ヒーロー、または自分の近くで味方をキルした敵ヒーローは、悪い子リストに載る。\n悪い子のヒーローには追加武器ダメージを与え、弾薬ライフスティールを獲得する。また、近くにいる間は壁越しに視認できる。リストに載ったヒーローが死亡すると、追加ソウルを獲得する。\n\n自分が死亡している間、リストのタイマーは停止する。",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Weapon Damage vs Naughty List",
+       "after": "悪い子リストへの武器ダメージ"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Bullet Lifesteal vs Naughty List",
+       "after": "悪い子リストへの弾薬ライフスティール"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Bonus Souls",
+       "after": "追加ソウル"
+      },
+      {
+       "kind": "数値変更",
+       "field": "悪い子リスト継続時間",
+       "before": "180s",
+       "after": "180秒"
+      }
+     ]
+    },
+    {
+     "id": 1248317188,
+     "cls": "upgrade_new_years_countdown",
+     "name": "New Year's Countdown",
+     "name_en": "New Year's Countdown",
+     "slot": "weapon",
+     "tier": 3,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更",
+      "数値変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（パッシブ）",
+       "before": "Your headshots on an enemy hero start a countdown above their head. Shots you or your allies land anywhere on that hero count it down. Each count deals a portion of their max health as spirit damage and applies a brief slow.\n\nWhen it reaches zero, fireworks go off, applying a stun to the target and dealing a portion of their max health as spirit damage to all enemies nearby.\n\nThe countdown is lost if the target isn't shot for awhile.",
+       "after": "敵ヒーローにヘッドショットを命中させると、その頭上でカウントダウンが始まる。自分か味方がそのヒーローのどこかに弾薬を命中させるたびにカウントが進む。カウントのたびに最大HPの一定割合のスピリットダメージを与え、短いスロウを付与する。\n\nカウントがゼロになると花火が上がり、対象をスタンさせ、付近にいるすべての敵に最大HPの一定割合のスピリットダメージを与える。\n\nしばらく対象に弾薬を命中させないと、カウントダウンは消える。",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Max Health Damage per Hit",
+       "after": "ヒットごとの最大HPダメージ"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Fireworks Max Health Damage",
+       "after": "花火の最大HPダメージ"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Hits to Fireworks",
+       "after": "花火までのヒット数"
+      },
+      {
+       "kind": "数値変更",
+       "field": "カウントダウン継続時間",
+       "before": "10s",
+       "after": "10秒"
+      }
+     ]
+    },
+    {
+     "id": 984486224,
+     "cls": "upgrade_north_wind",
+     "name": "North Wind",
+     "name_en": "North Wind",
+     "slot": "spirit",
+     "tier": 3,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（アクティブ）",
+       "before": "Blow a steady stream of freezing wind in a cone in front of you. Everyone, friend or foe, is Slower while moving into the wind and Faster while moving along with it.\n\nEnemy bullets caught in the wind have a chance to be blown away.",
+       "after": "目の前の円錐範囲に、凍える風を吹き続ける。敵味方を問わず、風に向かって進む時は遅く、風に乗って進む時は速くなる。\n\n風に巻き込まれた敵の弾薬は、一定確率で吹き飛ばされる",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Velocity Into the Wind",
+       "after": "向かい風での速度"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Velocity With the Wind",
+       "after": "追い風での速度"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Chance to Blow Bullets Away",
+       "after": "弾薬を吹き飛ばす確率"
+      }
+     ]
+    },
+    {
+     "id": 71008798,
+     "cls": "upgrade_not_a_snowman",
+     "name": "Not A Snowman",
+     "name_en": "Not A Snowman",
+     "slot": "spirit",
+     "tier": 3,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（アクティブ）",
+       "before": "Build three snowmen and hide inside one at random. Snowmen can only be broken by Melee. Any action pops you out.\nGain Spirit and spirit resist for each second spent inside, and keep them for a short time after you come out.",
+       "after": "雪だるまを3体作り、そのうちランダムな1体の中に隠れる。雪だるまは近接攻撃でしか壊せない。何か行動すると外に飛び出す。\n中にいる1秒ごとにスピリットとスピリット耐性を獲得し、外に出た後も短時間維持する",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Spirit Power per Second Inside",
+       "after": "中にいる1秒ごとのスピリットパワー"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Spirit Resist per Second Inside",
+       "after": "中にいる1秒ごとのスピリット耐性"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Heavy Melees to Break",
+       "after": "破壊に必要な近接強攻撃回数"
+      }
+     ]
+    },
+    {
+     "id": 4163013390,
+     "cls": "upgrade_nutcracker",
+     "name": "Nutcracker",
+     "name_en": "Nutcracker",
+     "slot": "weapon",
+     "tier": 3,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（パッシブ）",
+       "before": "Imbue an ability. It scales with your weapon damage instead of Spirit.\n\nEach 1% Weapon Damage counts as 1 Spirit Power.\n\nEach enemy hit by the ability is also hit by a shot from your weapon, once per cast. That shot always triggers your bullet procs fully filling buildups.",
+       "after": "アビリティにエンチャントする。そのアビリティはスピリットの代わりに武器ダメージで強化されるようになる。\n\n武器ダメージ1%ごとにスピリットパワー1として扱われる。\n\nアビリティが命中した敵それぞれに、発動ごとに1回、武器による射撃も命中する。この射撃は常に弾薬ヒット時効果を発生させ、蓄積を最大まで満たす",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Weapon Hit Damage",
+       "after": "武器ヒットダメージ"
+      }
+     ]
+    },
+    {
+     "id": 2731697713,
+     "cls": "upgrade_rolling_snowball",
+     "name": "Rolling Snowball",
+     "name_en": "Rolling Snowball",
+     "slot": "spirit",
+     "tier": 3,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（アクティブ）",
+       "before": "Roll a snowball along the ground in the direction you are aiming. It grows as it rolls and grows faster if it hits targets. Each enemy it rolls over is Slowed, takes spirit damage, and is knocked away.",
+       "after": "狙った方向へ地面に沿って雪玉を転がす。雪玉は転がるほど大きくなり、対象に当たるとさらに速く大きくなる。雪玉に轢かれた敵はそれぞれスロウ状態になり、スピリットダメージを受け、吹き飛ばされる",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Max Width",
+       "after": "最大幅"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Distance to Full Strength",
+       "after": "最大威力までの距離"
+      }
+     ]
+    },
+    {
+     "id": 732324797,
+     "cls": "upgrade_santas_sleigh",
+     "name": "Santa's Sleigh",
+     "name_en": "Santa's Sleigh",
+     "slot": "vitality",
+     "tier": 3,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（アクティブ）",
+       "before": "A team of reindeer pulling a sleigh sets off from behind you and runs along the ground in the direction you are aiming. You and any allied heroes touched by the reindeer or the sleigh are picked up and carried along until the sleigh stops, and gain a barrier. Riders can dash to hop off early.",
+       "after": "そりを引くトナカイの群れが自分の後方から出発し、狙った方向へ地面を走る。トナカイやそりに触れた自分と味方ヒーローは、そりが止まるまで乗せられて運ばれ、バリアを獲得する。乗っている間にダッシュすると途中で降りられる",
+       "text": true
+      }
+     ]
+    },
+    {
+     "id": 4279740251,
+     "cls": "upgrade_scrooges_ledger",
+     "name": "Scrooge's Ledger",
+     "name_en": "Scrooge's Ledger",
+     "slot": "weapon",
+     "tier": 3,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更",
+      "数値変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（パッシブ）",
+       "before": "Your bullets very slowly build up a Debt on enemy heroes. When it fills, their name goes on your Ledger and their bullet resist is reduced and you take a share of every Soul they earn.\n\nA name stays on your Ledger even if you or the enemy dies.",
+       "after": "弾薬が敵ヒーローにごくゆっくりと借金を蓄積する。満たされると、その名前が帳簿に載り、弾薬耐性が低下する。さらに、対象が獲得するソウルの一部を自分が受け取る。\n\n自分や対象が死亡しても、名前は帳簿に残り続ける。",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Enemy Income Stolen",
+       "after": "奪う敵の収入"
+      },
+      {
+       "kind": "数値変更",
+       "field": "帳簿の継続時間",
+       "before": "240s",
+       "after": "240秒"
+      }
+     ]
+    },
+    {
+     "id": 471745408,
+     "cls": "upgrade_secret_santa",
+     "name": "Secret Santa",
+     "name_en": "Secret Santa",
+     "slot": "weapon",
+     "tier": 3,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（パッシブ）",
+       "before": "The enemy hero with the highest net worth becomes your Secret Santa. Choose a Tier 3 item for them to buy. They are never told who it is for. Until they buy it, you deal bonus weapon damage to them and they cannot buy any other item.\n\nWhen their gift arrives it replaces this item and they are given a random Tier 3 item in return at no cost to you. Until then you cannot buy that item or its upgrades yourself.\n\nAn enemy can only be the Secret Santa of one player at a time.",
+       "after": "ネットワースが最も高い敵ヒーローが、あなたのシークレットサンタになる。対象に買わせるティア3アイテムを1つ選ぶ。対象には誰からの指定かは知らされない。対象がそのアイテムを買うまで、自分は対象に追加武器ダメージを与え、対象はほかのアイテムを一切購入できない。\n\n贈り物が届くとこのアイテムと置き換わり、お返しとしてランダムなティア3アイテムを無料で受け取る。それまでは、自分はそのアイテムとその上位アイテムを購入できない。\n\n1人の敵は、同時に1人のプレイヤーのシークレットサンタにしかなれない。",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Weapon Damage vs Secret Santa",
+       "after": "シークレットサンタへの武器ダメージ"
+      }
+     ]
+    },
+    {
+     "id": 2397995982,
+     "cls": "upgrade_snow_angel",
+     "name": "Snow Angel",
+     "name_en": "Snow Angel",
+     "slot": "vitality",
+     "tier": 3,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（パッシブ）",
+       "before": "When you die, you leave a snow angel where you fell. Allied heroes near it gain regeneration.",
+       "after": "死亡すると、倒れた場所にスノーエンジェルを残す。その近くにいる味方ヒーローはリジェネを獲得する",
+       "text": true
+      }
+     ]
+    },
+    {
+     "id": 350509971,
+     "cls": "upgrade_static_sweater",
+     "name": "Static Sweater",
+     "name_en": "Static Sweater",
+     "slot": "vitality",
+     "tier": 3,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（パッシブ）",
+       "before": "Taking heavy bullet damage from enemy heroes in a short time frame zaps the shooter, dealing spirit damage and disarming them.",
+       "after": "短時間に敵ヒーローから大量の弾薬ダメージを受けると、撃った相手に電撃を放ち、スピリットダメージを与えてディスアーム状態にする",
+       "text": true
+      }
+     ]
+    },
+    {
+     "id": 143512191,
+     "cls": "upgrade_stroke_of_midnight",
+     "name": "Stroke of Midnight",
+     "name_en": "Stroke of Midnight",
+     "slot": "spirit",
+     "tier": 3,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（パッシブ）",
+       "before": "The clock chimes at a set interval on the match clock. On every chime, each ability and item cooldown you have is reset and you heal for a portion of your max health.\n\nYou hear the clock ticking shortly before each chime.",
+       "after": "試合時間の決まった間隔で時計が鐘を鳴らす。鐘が鳴るたびに、自分のアビリティとアイテムのクールダウンがすべてリセットされ、最大HPの一定割合を回復する。\n\n鐘が鳴る少し前に、時計が時を刻む音が聞こえる。",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Chime Interval",
+       "after": "鐘の間隔"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Max Health Healed",
+       "after": "最大HP回復量"
+      }
+     ]
+    },
+    {
+     "id": 1395618134,
+     "cls": "upgrade_two_turtle_doves",
+     "name": "Two Turtle Doves",
+     "name_en": "Two Turtle Doves",
+     "slot": "weapon",
+     "tier": 3,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（パッシブ）",
+       "before": "Replaces your zoom and alt-fire. Your alt-fire shoots your gun at a slower rate for more damage and releases two doves that seek out enemies near your crosshair, prioritizing enemies other than the one you shot.\n\nThey peck the first enemy they reach, dealing a portion of your weapon damage and Slowing them.\n\nEach use costs additional ammo.",
+       "after": "ズームとオルトファイアを置き換える。オルトファイアは低い連射速度で高いダメージの射撃を行い、さらに照準付近の敵を追尾する2羽のハトを放つ。ハトは撃った相手以外の敵を優先して狙う。\n\nハトは最初に到達した敵をつつき、武器ダメージの一部を与えてスロウ状態にする。\n\n使用するたびに追加の弾数を消費する。",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Dove Weapon Damage",
+       "after": "ハトの武器ダメージ"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Dove Seek Angle",
+       "after": "ハトの追尾角度"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Alt-Fire Rate",
+       "after": "オルトファイア発射速度"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Alt-Fire Shot Damage",
+       "after": "オルトファイアのダメージ"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Ammo Cost",
+       "after": "弾数消費"
+      }
+     ]
+    },
+    {
+     "id": 1162400897,
+     "cls": "upgrade_warm_mittens",
+     "name": "Warm Mittens",
+     "name_en": "Warm Mittens",
+     "slot": "vitality",
+     "tier": 3,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更",
+      "数値変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（パッシブ）",
+       "before": "Meleeing an allied hero warms them up, granting them a barrier and bonus fire rate. A Heavy Melee grants more of both and shoves them forward. Warming an ally also thaws them, removing immobilize and slow effects.",
+       "after": "味方ヒーローに近接攻撃すると相手を暖め、バリアと追加発射速度を付与する。近接強攻撃なら両方の効果がより大きくなり、相手を前方に押し出す。暖めた味方は解凍され、移動不能とスロウの効果が解除される",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Heavy Melee Bonus",
+       "after": "近接強攻撃ボーナス"
+      },
+      {
+       "kind": "数値変更",
+       "field": "味方ごとのクールダウン",
+       "before": "15s",
+       "after": "15秒"
+      }
+     ]
+    },
+    {
+     "id": 155791679,
+     "cls": "upgrade_white_elephant",
+     "name": "White Elephant",
+     "name_en": "White Elephant",
+     "slot": "spirit",
+     "tier": 3,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更",
+      "数値変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（アクティブ）",
+       "before": "Swap gifts with an enemy hero. You take their most expensive active item, ready to use, and hold it in place of this one. They are left holding a White Elephant of their own, good for a sliver of Spirit. Both items are handed back when the swap ends, or as soon as you die.\n\nChristmas items cannot be taken.",
+       "after": "敵ヒーローと贈り物を交換する。対象の最も高価なアクティブアイテムをすぐ使える状態で奪い、このアイテムの代わりに持つ。対象には、わずかなスピリットを得られるホワイトエレファントが残される。交換が終わるか、自分が死亡するとすぐに、両方のアイテムが返される。\n\nクリスマスアイテムは奪えない。",
+       "text": true
+      },
+      {
+       "kind": "数値変更",
+       "field": "交換の継続時間",
+       "before": "35s",
+       "after": "35秒"
+      }
+     ]
+    },
+    {
+     "id": 2096857420,
+     "cls": "upgrade_candy_cane_hook",
+     "name": "Candy Cane Hook",
+     "name_en": "Candy Cane Hook",
+     "slot": "weapon",
+     "tier": 4,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（アクティブ）",
+       "before": "Throw a hooked candy cane in the direction you are aiming. If it latches onto terrain or an enemy hero, you are pulled to it, dealing Heavy Melee Damage to every enemy you pass through. An enemy hero it latches onto is Immobilized until the pull ends.\n\nPress Jump during the pull to let go of the cane and keep your speed.",
+       "after": "狙った方向にフック付きのキャンディケインを投げる。地形か敵ヒーローに引っかかると、自分がそこへ引き寄せられ、通過したすべての敵に近接強攻撃ダメージを与える。引っかかった敵ヒーローは、引き寄せが終わるまで移動不能になる。\n\n引き寄せ中にジャンプを押すと、ケインを離して勢いを保ったまま移動できる",
+       "text": true
+      }
+     ]
+    },
+    {
+     "id": 4134140617,
+     "cls": "upgrade_christmas_truce",
+     "name": "Christmas Truce",
+     "name_en": "Christmas Truce",
+     "slot": "vitality",
+     "tier": 4,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（アクティブ）",
+       "before": "Ring in a truce. For a short time, every hero in the match, friend and foe, cannot deal or take damage and is Unstoppable.\n\nUntil the truce ends, everyone's gun fires harmless snowballs instead of bullets.",
+       "after": "休戦の鐘を鳴らす。短時間、試合中のすべてのヒーローが敵味方を問わずダメージを与えることも受けることもできなくなり、アンストッパブル状態になる。\n\n休戦が終わるまで、全員の銃は弾薬の代わりに無害な雪玉を撃つ",
+       "text": true
+      }
+     ]
+    },
+    {
+     "id": 3387869212,
+     "cls": "upgrade_deep_freeze_rounds",
+     "name": "Deep Freeze Rounds",
+     "name_en": "Deep Freeze Rounds",
+     "slot": "weapon",
+     "tier": 4,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（パッシブ）",
+       "before": "Your bullets build up Frost on enemy heroes. When it fills they are Frozen, then Slowed as they thaw.\nEnemies under a cold effect build up Frost faster.",
+       "after": "弾薬が敵ヒーローに霜を蓄積するようになる。満たされると対象は凍結し、解けていく間はスロウ状態になる。\n寒冷効果を受けている敵には、霜がより速く蓄積する",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Buildup on Cold Enemies",
+       "after": "寒冷状態の敵への蓄積"
+      }
+     ]
+    },
+    {
+     "id": 1084122747,
+     "cls": "upgrade_eight_maids_a_milking",
+     "name": "Eight Maids a-Milking",
+     "name_en": "Eight Maids a-Milking",
+     "slot": "vitality",
+     "tier": 4,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（パッシブ）",
+       "before": "Healing that would take you above full health becomes a barrier instead, up to a portion of your max health. The barrier's duration restarts each time you overheal.\n\nPassive health regen does not count.",
+       "after": "HPが最大を超えるはずの回復は、代わりにバリアになる（最大HPの一定割合まで）。過剰回復するたびにバリアの継続時間がリセットされる。\n\n自然なHPリジェネは対象外。",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Max Barrier (Max Health)",
+       "after": "最大バリア（最大HP）"
+      }
+     ]
+    },
+    {
+     "id": 4100490041,
+     "cls": "upgrade_ghost_of_christmas_past",
+     "name": "Ghost of Christmas Past",
+     "name_en": "Ghost of Christmas Past",
+     "slot": "vitality",
+     "tier": 4,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更",
+      "数値変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（アクティブ）",
+       "before": "Return to where you were a few seconds ago and restore the health and stamina you had then. Debuffs you gained since that moment are removed.",
+       "after": "数秒前にいた場所に戻り、その時点のHPとスタミナを回復する。その時点以降に受けたデバフは解除される",
+       "text": true
+      },
+      {
+       "kind": "数値変更",
+       "field": "巻き戻し",
+       "before": "4s",
+       "after": "4秒"
+      }
+     ]
+    },
+    {
+     "id": 2547577593,
+     "cls": "upgrade_ghost_of_christmas_present",
+     "name": "Ghost of Christmas Present",
+     "name_en": "Ghost of Christmas Present",
+     "slot": "spirit",
+     "tier": 4,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更",
+      "数値変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（パッシブ）",
+       "before": "Imbue a non-ultimate ability. When you cast it, a ghost of you appears beside you. Shortly after, the ghost casts it again at a different target, or at a spot beside where you are aiming at that moment.\n\nThe ghost's cast has 40% bigger range and radius and does not use the ability's cooldown or charges.",
+       "after": "アルティメット以外のアビリティにエンチャントする。そのアビリティを発動すると、自分の横に自分の幽霊が現れる。少し後、幽霊が別の対象に、またはその時点で自分が狙っている場所の横にそのアビリティをもう一度発動する。\n\n幽霊の発動は距離と範囲が40%大きく、アビリティのクールダウンやチャージを消費しない。",
+       "text": true
+      },
+      {
+       "kind": "数値変更",
+       "field": "幽霊のディレイ",
+       "before": "1.5s",
+       "after": "1.5秒"
+      }
+     ]
+    },
+    {
+     "id": 3842681306,
+     "cls": "upgrade_ghost_of_christmas_yet_to_come",
+     "name": "Ghost of Christmas Yet To Come",
+     "name_en": "Ghost of Christmas Yet To Come",
+     "slot": "weapon",
+     "tier": 4,
+     "event": true,
+     "kinds": [
+      "効果変更",
+      "数値変更"
+     ],
+     "changes": [
+      {
+       "kind": "効果変更",
+       "field": "効果文（アクティブ）",
+       "before": "Show an enemy hero a vision of their own death. Three of the four quarters of the map are marked. If they are standing in a marked quarter when the time runs out, they die. Until then they have reduced bullet resist and cannot heal while in a marked quarter.\n\nThe marked quarters pulse on the minimap every 2秒s: red for them, green for you.",
+       "after": "敵ヒーローに、自身の死の幻を見せる。マップを4分割した区画のうち3つに印が付く。時間切れの時点で対象が印の付いた区画にいると、死亡する。それまでの間、印の付いた区画にいる対象は弾薬耐性が低下し、回復できない。\n\n印の付いた区画は2秒ごとにミニマップ上で点滅する（対象には赤、自分には緑で表示）",
+       "text": true
+      },
+      {
+       "kind": "数値変更",
+       "field": "死亡までの時間",
+       "before": "120s",
+       "after": "120秒"
+      }
+     ]
+    },
+    {
+     "id": 4054195768,
+     "cls": "upgrade_krampusnacht",
+     "name": "Krampusnacht",
+     "name_en": "Krampusnacht",
+     "slot": "spirit",
+     "tier": 4,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（アクティブ）",
+       "before": "Rattle the chains. Nearby enemies are Feared, running away from you, and have reduced bullet resist and spirit resist for a while after. While their resistances are reduced, you steal a portion of the healing they receive.",
+       "after": "鎖を鳴らす。付近の敵は恐慌状態になって自分から逃げ出し、その後しばらく弾薬耐性とスピリット耐性が低下する。耐性が低下している間、対象が受ける回復の一部を奪う",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Healing Stolen",
+       "after": "奪う回復量"
+      }
+     ]
+    },
+    {
+     "id": 2873104323,
+     "cls": "upgrade_letter_to_santa",
+     "name": "Letter to Santa",
+     "name_en": "Letter to Santa",
+     "slot": "spirit",
+     "tier": 4,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更",
+      "数値変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（パッシブ）",
+       "before": "Write a wish to Santa for any Legendary item. Some time after your letter is sent, it is replaced by the item you wished for.",
+       "after": "サンタに手紙を書いて、好きなレジェンダリーアイテムをお願いする。手紙を送ってからしばらくすると、このアイテムがお願いしたアイテムに置き換わる",
+       "text": true
+      },
+      {
+       "kind": "数値変更",
+       "field": "配達時間",
+       "before": "360s",
+       "after": "360秒"
+      }
+     ]
+    },
+    {
+     "id": 380694629,
+     "cls": "upgrade_long_winters_nap",
+     "name": "Long Winter's Nap",
+     "name_en": "Long Winter's Nap",
+     "slot": "vitality",
+     "tier": 4,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更",
+      "数値変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（アクティブ）",
+       "before": "Fall asleep, taking reduced damage while you rest. When you wake up, heal a portion of your max health and replenish your Stamina fully. If an enemy hero is nearby when you wake, all of your other cooldowns are reduced.\n\nPress the item again while asleep to snooze: you sleep longer and heal more when you wake up. You can snooze once per nap.",
+       "after": "眠りにつき、休んでいる間は受けるダメージが軽減される。目覚めると最大HPの一定割合を回復し、スタミナが全回復する。目覚めた時に敵ヒーローが付近にいると、ほかのすべてのクールダウンが短縮される。\n\n眠っている間にもう一度アイテムを使うと二度寝する。より長く眠り、目覚めた時の回復量が増える。二度寝は1回の睡眠につき1回まで",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Anti-Heal Resist",
+       "after": "回復阻害耐性"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Max Health Healed",
+       "after": "最大HP回復量"
+      },
+      {
+       "kind": "数値変更",
+       "field": "クールダウン短縮",
+       "before": "12s",
+       "after": "12秒"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Enemy Range",
+       "after": "敵の検知範囲"
+      },
+      {
+       "kind": "数値変更",
+       "field": "二度寝継続時間",
+       "before": "2s",
+       "after": "2秒"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Snooze Max Health Healed",
+       "after": "二度寝の最大HP回復量"
+      }
+     ]
+    },
+    {
+     "id": 1234648014,
+     "cls": "upgrade_mistletoe",
+     "name": "Mistletoe",
+     "name_en": "Mistletoe",
+     "slot": "vitality",
+     "tier": 4,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更",
+      "数値変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（アクティブ）",
+       "before": "Bind yourself to an allied hero. While the two of you stay close, each of you is healed whenever the other gains health.\n\nWhile bound, each of you moves faster toward the other.",
+       "after": "味方ヒーロー1人と自分を結びつける。2人が近くにいる間、片方がHPを回復するたびに、もう片方も回復する。\n\n結びついている間、互いに相手の方向へ移動する時は速く動ける。",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Shared Healing",
+       "after": "共有する回復量"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Link Radius",
+       "after": "リンク範囲"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Health After Rescue",
+       "after": "救出後のHP"
+      },
+      {
+       "kind": "数値変更",
+       "field": "救出後のダメージ無効",
+       "before": "1.5s",
+       "after": "1.5秒"
+      }
+     ]
+    },
+    {
+     "id": 1941842657,
+     "cls": "upgrade_popgun",
+     "name": "Popgun",
+     "name_en": "Popgun",
+     "slot": "weapon",
+     "tier": 4,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更",
+      "数値変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（アクティブ）",
+       "before": "Fire a cork blast in a cone. Enemies hit by the blast take weapon damage and are knocked back.\nFire it at your feet to launch yourself into the air. Fire it while airborne to kick yourself back.",
+       "after": "円錐範囲にコルクの爆風を放つ。爆風を受けた敵は武器ダメージを受け、ノックバックする。\n足元に撃つと自分が空中に打ち上がる。空中で撃つと後方に飛ぶ。",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Blast Weapon Damage",
+       "after": "爆風の武器ダメージ"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Blast Range",
+       "after": "爆風の範囲"
+      },
+      {
+       "kind": "数値変更",
+       "field": "空中制御継続時間",
+       "before": "4s",
+       "after": "4秒"
+      }
+     ]
+    },
+    {
+     "id": 2606535388,
+     "cls": "upgrade_santas_suit",
+     "name": "Santa's Suit",
+     "name_en": "Santa's Suit",
+     "slot": "vitality",
+     "tier": 4,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更",
+      "数値変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（アクティブ）",
+       "before": "Become Chimney-proof: you are immune to spirit damage and resist enemy knockbacks, knock-ups, and pulls, but the heavy suit increases your gravity.",
+       "after": "煙突対応になる。スピリットダメージを無効化し、敵によるノックバック、打ち上げ、引き寄せに耐性を得る。ただし、重いスーツのせいで重力が増加する",
+       "text": true
+      },
+      {
+       "kind": "数値変更",
+       "field": "継続時間",
+       "before": "4s",
+       "after": "4秒"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Displacement Resistance",
+       "after": "移動妨害耐性"
+      }
+     ]
+    },
+    {
+     "id": 829663967,
+     "cls": "upgrade_second_helpings",
+     "name": "Second Helpings",
+     "name_en": "Second Helpings",
+     "slot": "spirit",
+     "tier": 4,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更",
+      "数値変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（パッシブ）",
+       "before": "Killing an enemy hero, or damaging one moments before they die, seats you At the Table for a short time.\n\nDo it again while you are At the Table and you get a second helping: your ultimate's cooldown is cut, you gain permanent Spirit and you are healed for a portion of your max health. You then leave the table and Second Helpings goes on cooldown.",
+       "after": "敵ヒーローをキルするか、死亡直前の敵ヒーローにダメージを与えると、短時間食卓につく。\n\n食卓についている間にもう一度達成するとおかわりが手に入る。アルティメットのクールダウンが短縮され、永続的なスピリットを獲得し、最大HPの一定割合を回復する。その後、食卓を離れ、このアイテムはクールダウンに入る",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Ultimate Cooldown Cut",
+       "after": "アルティメットのクールダウン短縮"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Spirit Power per Second Helping",
+       "after": "おかわりごとのスピリットパワー"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Max Health Healed",
+       "after": "最大HP回復量"
+      },
+      {
+       "kind": "数値変更",
+       "field": "キル判定猶予",
+       "before": "3s",
+       "after": "3秒"
+      },
+      {
+       "kind": "数値変更",
+       "field": "食卓の継続時間",
+       "before": "20s",
+       "after": "20秒"
+      }
+     ]
+    },
+    {
+     "id": 2090559952,
+     "cls": "upgrade_shake_the_globe",
+     "name": "Shake The Globe",
+     "name_en": "Shake The Globe",
+     "slot": "spirit",
+     "tier": 4,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更",
+      "数値変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（アクティブ）",
+       "before": "Shake the snow globe. Every hero on the map, friend and foe and you included, is tossed into the air and comes down somewhere nearby.\n\nEnemies take spirit damage when they land and have their move speed and dashes Slowed.",
+       "after": "スノードームを振る。敵味方と自分を含め、マップ上のすべてのヒーローが空中に放り上げられ、近くのどこかに落ちてくる。\n\n敵は着地時にスピリットダメージを受け、移動速度とダッシュがスロウ状態になる",
+       "text": true
+      },
+      {
+       "kind": "数値変更",
+       "field": "滞空時間",
+       "before": "1.5s",
+       "after": "1.5秒"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Max Health Healed",
+       "after": "最大HP回復量"
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Dash Speed",
+       "after": "ダッシュ速度"
+      }
+     ]
+    },
+    {
+     "id": 3923763717,
+     "cls": "upgrade_star_of_wonder",
+     "name": "Star of Wonder",
+     "name_en": "Star of Wonder",
+     "slot": "spirit",
+     "tier": 4,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（アクティブ）",
+       "before": "Call down a pillar of starlight on an enemy hero. It follows them, dealing spirit damage to enemies inside it and Revealing them.\n\nIf they die, the star moves on to the nearest enemy hero.",
+       "after": "敵ヒーローに星の光の柱を降らせる。光の柱は対象を追いかけ、内側にいる敵にスピリットダメージを与えて可視化する。\n\n対象が死亡すると、星は最も近い敵ヒーローへ移動する",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Follow Speed",
+       "after": "追尾速度"
+      }
+     ]
+    },
+    {
+     "id": 40510815,
+     "cls": "upgrade_to_all_a_good_night",
+     "name": "To All A Good Night",
+     "name_en": "To All A Good Night",
+     "slot": "weapon",
+     "tier": 4,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（アクティブ）",
+       "before": "Fill yourself and every nearby hero, friend or foe, with Holiday Cheer: they gain fire rate and move speed, and each of their abilities has part of its cooldown refunded.",
+       "after": "自分と付近にいるすべてのヒーローを、敵味方を問わずホリデー気分で満たす。対象は発射速度と移動速度を獲得し、それぞれのアビリティのクールダウンが一部回復する",
+       "text": true
+      },
+      {
+       "kind": "名称・訳の変更",
+       "field": "数値の項目名",
+       "before": "Ability Cooldowns",
+       "after": "アビリティクールダウン"
+      }
+     ]
+    },
+    {
+     "id": 4064595550,
+     "cls": "upgrade_ugly_sweater",
+     "name": "Ugly Sweater",
+     "name_en": "Ugly Sweater",
+     "slot": "vitality",
+     "tier": 4,
+     "event": true,
+     "kinds": [
+      "名称・訳の変更"
+     ],
+     "changes": [
+      {
+       "kind": "名称・訳の変更",
+       "field": "効果文（アクティブ）",
+       "before": "Flaunt the worst sweater in the Cursed Apple. Enemy heroes in range cannot look away from you and are forced to shoot. While it lasts you can only walk slowly and gain bullet resist and spirit resist.",
+       "after": "カースド・アップル一ダサいセーターを見せびらかす。範囲内の敵ヒーローはあなたから目をそらせなくなり、撃つことを強制される。効果中、自分はゆっくり歩くことしかできないが、弾薬耐性とスピリット耐性を獲得する",
+       "text": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }
