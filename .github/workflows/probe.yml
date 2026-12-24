@@ -8,23 +8,14 @@ jobs:
     steps:
       - run: |
           A=https://api.deadlock-api.com
-          curl -sS "$A/v1/assets/items/by-type/upgrade?language=japanese" -o ja.json
-          curl -sS "$A/v1/assets/items/by-type/upgrade?language=english" -o en.json
+          curl -sS "$A/v1/assets/items?language=japanese" -o all.json
+          curl -sS "$A/v1/assets/items/upgrade_scrooges_ledger?language=japanese" -o s.json
+          curl -sS "$A/v1/assets/client-versions" -o cv.json
           python3 - <<'PY'
-          import json,re
-          ja={i['id']:i for i in json.load(open('ja.json'))}; en={i['id']:i for i in json.load(open('en.json'))}
-          print('counts', len(en), sum(1 for i in en.values() if i.get('shopable')))
-          for name in ["Scrooge's Ledger","Siphon Bullets"]:
-            e=[i for i in en.values() if i['name']==name]
-            if not e: print('NOT FOUND', name); continue
-            e=e[0]; j=ja[e['id']]
-            print('=====',name,'| ja name:',j['name'],'| shopable',e.get('shopable'),'| tier',e.get('item_tier'),'| keys',sorted(e.keys()))
-            print('ja description:', json.dumps(j.get('description'),ensure_ascii=False)[:900])
-            for s in (j.get('tooltip_sections') or [])[:4]:
-              print('ja section:', json.dumps(s,ensure_ascii=False)[:900])
-            props={k:(v.get('value'),v.get('label'),v.get('postfix'),v.get('css_class')) for k,v in (j.get('properties') or {}).items() if isinstance(v,dict) and v.get('label')}
-            print('ja props:', json.dumps(props,ensure_ascii=False)[:1200])
-          # non-shop / event items with names
-          ev=[(i['name'],i.get('item_tier')) for i in en.values() if not i.get('shopable') and not re.match(r'^[a-z0-9_]+$',i['name'])]
-          print('non-shopable named items:', len(ev), ev[:40])
+          import json
+          a=json.load(open('all.json')); print('all items', len(a))
+          hit=[i for i in a if 'scrooge' in (i.get('class_name') or '').lower() or 'ledger' in (i.get('class_name') or '').lower()]
+          print('in all:', [(i['class_name'],i['name'],i.get('type'),i.get('shopable')) for i in hit])
+          s=open('s.json').read(); print('direct:', s[:900])
+          cv=json.load(open('cv.json')); print('client versions (latest 3):', json.dumps(cv[:3] if isinstance(cv,list) else cv)[:400])
           PY
