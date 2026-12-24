@@ -2,20 +2,20 @@ name: probe
 on:
   push:
     branches: [probe-api]
+permissions:
+  contents: write
 jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
       - run: |
           A=https://api.deadlock-api.com
-          curl -sS "$A/v1/assets/items?language=japanese" -o all.json
-          curl -sS "$A/v1/assets/items/upgrade_scrooges_ledger?language=japanese" -o s.json
-          curl -sS "$A/v1/assets/client-versions" -o cv.json
-          python3 - <<'PY'
-          import json
-          a=json.load(open('all.json')); print('all items', len(a))
-          hit=[i for i in a if 'scrooge' in (i.get('class_name') or '').lower() or 'ledger' in (i.get('class_name') or '').lower()]
-          print('in all:', [(i['class_name'],i['name'],i.get('type'),i.get('shopable')) for i in hit])
-          s=open('s.json').read(); print('direct:', s[:900])
-          cv=json.load(open('cv.json')); print('client versions (latest 3):', json.dumps(cv[:3] if isinstance(cv,list) else cv)[:400])
-          PY
+          mkdir -p dump
+          curl -sS "$A/v1/assets/items/by-type/upgrade?language=japanese" -o dump/ja.json
+          curl -sS "$A/v1/assets/items/by-type/upgrade?language=english" -o dump/en.json
+          curl -sS "$A/v1/assets/client-versions" -o dump/cv.json
+          curl -sS -I "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/scrooges_ledger.webp" | head -3 > dump/icon_head.txt
+          ls -la dump
+          git config user.name pmansd; git config user.email pmansd@users.noreply.github.com
+          git add dump && git commit -qm "dump" && git push -q
