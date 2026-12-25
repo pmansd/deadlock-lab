@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T20:27:39.952Z",
+  "generatedAt": "2026-12-25T21:51:27.358Z",
   "week": {
     "start": "2026-12-19",
     "end": "2026-12-25",
@@ -11,8 +11,8 @@
     "ja": "オラクル 5",
     "share": 10.4
   },
-  "matches": 26125,
-  "players": 313500,
+  "matches": 26138,
+  "players": 313656,
   "csv": "data/items/2026/12/week-3.csv",
   "items": [
     {
@@ -21,8 +21,8 @@
       "name_ja": "エクストラスピリット",
       "slot": "spirit",
       "tier": 1,
-      "purchases": 123371,
-      "usage_rate": 39.35,
+      "purchases": 123446,
+      "usage_rate": 39.36,
       "has_icon": true
     },
     {
@@ -31,8 +31,8 @@
       "name_ja": "グレータースピリット",
       "slot": "spirit",
       "tier": 2,
-      "purchases": 109548,
-      "usage_rate": 34.94,
+      "purchases": 109615,
+      "usage_rate": 34.95,
       "has_icon": true
     },
     {
@@ -41,7 +41,7 @@
       "name_ja": "ミスティックバースト",
       "slot": "spirit",
       "tier": 1,
-      "purchases": 106516,
+      "purchases": 106579,
       "usage_rate": 33.98,
       "has_icon": true
     },
@@ -51,7 +51,7 @@
       "name_ja": "エクストラチャージ",
       "slot": "spirit",
       "tier": 1,
-      "purchases": 102207,
+      "purchases": 102267,
       "usage_rate": 32.6,
       "has_icon": true
     },
@@ -61,8 +61,8 @@
       "name_ja": "ミスティックエクスパンダー",
       "slot": "spirit",
       "tier": 1,
-      "purchases": 102080,
-      "usage_rate": 32.56,
+      "purchases": 102144,
+      "usage_rate": 32.57,
       "has_icon": true
     },
     {
@@ -71,7 +71,7 @@
       "name_ja": "タンクバスター",
       "slot": "spirit",
       "tier": 3,
-      "purchases": 92563,
+      "purchases": 92626,
       "usage_rate": 29.53,
       "has_icon": true
     },
@@ -81,8 +81,8 @@
       "name_ja": "クールダウンブースト",
       "slot": "spirit",
       "tier": 3,
-      "purchases": 83306,
-      "usage_rate": 26.57,
+      "purchases": 83367,
+      "usage_rate": 26.58,
       "has_icon": true
     },
     {
@@ -91,8 +91,8 @@
       "name_ja": "コンプレッサー",
       "slot": "spirit",
       "tier": 2,
-      "purchases": 79326,
-      "usage_rate": 25.3,
+      "purchases": 79386,
+      "usage_rate": 25.31,
       "has_icon": true
     },
     {
@@ -101,7 +101,7 @@
       "name_ja": "ラピッドリチャージ",
       "slot": "spirit",
       "tier": 3,
-      "purchases": 76649,
+      "purchases": 76693,
       "usage_rate": 24.45,
       "has_icon": true
     },
@@ -111,8 +111,8 @@
       "name_ja": "グレーターエクスパンダー",
       "slot": "spirit",
       "tier": 3,
-      "purchases": 74117,
-      "usage_rate": 23.64,
+      "purchases": 74166,
+      "usage_rate": 23.65,
       "has_icon": true
     },
     {
@@ -121,7 +121,7 @@
       "name_ja": "レジストシュレッダー",
       "slot": "spirit",
       "tier": 2,
-      "purchases": 64831,
+      "purchases": 64875,
       "usage_rate": 20.68,
       "has_icon": true
     },
@@ -131,7 +131,7 @@
       "name_ja": "ヴァルネラビリティ",
       "slot": "spirit",
       "tier": 2,
-      "purchases": 63532,
+      "purchases": 63572,
       "usage_rate": 20.27,
       "has_icon": true
     },
@@ -141,7 +141,7 @@
       "name_ja": "バウンドレススピリット",
       "slot": "spirit",
       "tier": 4,
-      "purchases": 62954,
+      "purchases": 62988,
       "usage_rate": 20.08,
       "has_icon": true
     },
@@ -151,7 +151,7 @@
       "name_ja": "スーパーエクステンダー",
       "slot": "spirit",
       "tier": 3,
-      "purchases": 61567,
+      "purchases": 61603,
       "usage_rate": 19.64,
       "has_icon": true
     },
@@ -161,7 +161,7 @@
       "name_ja": "クイックシルバーリロード",
       "slot": "spirit",
       "tier": 2,
-      "purchases": 60620,
+      "purchases": 60657,
       "usage_rate": 19.34,
       "has_icon": true
     },
@@ -171,7 +171,7 @@
       "name_ja": "スロウヘックス",
       "slot": "spirit",
       "tier": 2,
-      "purchases": 50233,
+      "purchases": 50260,
       "usage_rate": 16.02,
       "has_icon": true
     },
@@ -181,7 +181,7 @@
       "name_ja": "エクステンダー",
       "slot": "spirit",
       "tier": 2,
-      "purchases": 48696,
+      "purchases": 48718,
       "usage_rate": 15.53,
       "has_icon": true
     },
@@ -191,8 +191,8 @@
       "name_ja": "スピリットストライク",
       "slot": "spirit",
       "tier": 1,
-      "purchases": 48287,
-      "usage_rate": 15.4,
+      "purchases": 48323,
+      "usage_rate": 15.41,
       "has_icon": true
     },
     {
@@ -201,7 +201,7 @@
       "name_ja": "スピリットスナッチ",
       "slot": "spirit",
       "tier": 3,
-      "purchases": 47903,
+      "purchases": 47936,
       "usage_rate": 15.28,
       "has_icon": true
     },
@@ -211,7 +211,7 @@
       "name_ja": "エクスポージャー",
       "slot": "spirit",
       "tier": 4,
-      "purchases": 46093,
+      "purchases": 46120,
       "usage_rate": 14.7,
       "has_icon": true
     },
@@ -221,7 +221,7 @@
       "name_ja": "スピリットバーン",
       "slot": "spirit",
       "tier": 4,
-      "purchases": 44065,
+      "purchases": 44092,
       "usage_rate": 14.06,
       "has_icon": true
     },
@@ -231,7 +231,7 @@
       "name_ja": "コールドフロント",
       "slot": "spirit",
       "tier": 2,
-      "purchases": 39861,
+      "purchases": 39881,
       "usage_rate": 12.71,
       "has_icon": true
     },
@@ -241,7 +241,7 @@
       "name_ja": "アーケインサージ",
       "slot": "spirit",
       "tier": 2,
-      "purchases": 33045,
+      "purchases": 33068,
       "usage_rate": 10.54,
       "has_icon": true
     },
@@ -251,7 +251,7 @@
       "name_ja": "トーメントパルス",
       "slot": "spirit",
       "tier": 3,
-      "purchases": 27592,
+      "purchases": 27609,
       "usage_rate": 8.8,
       "has_icon": true
     },
@@ -261,7 +261,7 @@
       "name_ja": "パワーサージ",
       "slot": "spirit",
       "tier": 3,
-      "purchases": 26354,
+      "purchases": 26368,
       "usage_rate": 8.41,
       "has_icon": true
     },
@@ -271,7 +271,7 @@
       "name_ja": "トランセンデント",
       "slot": "spirit",
       "tier": 4,
-      "purchases": 26357,
+      "purchases": 26389,
       "usage_rate": 8.41,
       "has_icon": true
     },
@@ -281,8 +281,8 @@
       "name_ja": "アークティックブラスト",
       "slot": "spirit",
       "tier": 4,
-      "purchases": 25816,
-      "usage_rate": 8.23,
+      "purchases": 25831,
+      "usage_rate": 8.24,
       "has_icon": true
     },
     {
@@ -291,7 +291,7 @@
       "name_ja": "マーキュリーマグナム",
       "slot": "spirit",
       "tier": 4,
-      "purchases": 22877,
+      "purchases": 22897,
       "usage_rate": 7.3,
       "has_icon": true
     },
@@ -301,7 +301,7 @@
       "name_ja": "ミスティックリバーブ",
       "slot": "spirit",
       "tier": 4,
-      "purchases": 22344,
+      "purchases": 22365,
       "usage_rate": 7.13,
       "has_icon": true
     },
@@ -311,7 +311,7 @@
       "name_ja": "サプレッサー",
       "slot": "spirit",
       "tier": 2,
-      "purchases": 18119,
+      "purchases": 18126,
       "usage_rate": 5.78,
       "has_icon": true
     },
@@ -321,7 +321,7 @@
       "name_ja": "リフレッシャー",
       "slot": "spirit",
       "tier": 4,
-      "purchases": 17752,
+      "purchases": 17759,
       "usage_rate": 5.66,
       "has_icon": true
     },
@@ -331,7 +331,7 @@
       "name_ja": "ディケイ",
       "slot": "spirit",
       "tier": 3,
-      "purchases": 13030,
+      "purchases": 13036,
       "usage_rate": 4.16,
       "has_icon": true
     },
@@ -341,7 +341,7 @@
       "name_ja": "呪いの遺物",
       "slot": "spirit",
       "tier": 4,
-      "purchases": 12517,
+      "purchases": 12520,
       "usage_rate": 3.99,
       "has_icon": true
     },
@@ -351,7 +351,7 @@
       "name_ja": "コロッシブバレル",
       "slot": "spirit",
       "tier": 1,
-      "purchases": 12392,
+      "purchases": 12400,
       "usage_rate": 3.95,
       "has_icon": true
     },
@@ -361,7 +361,7 @@
       "name_ja": "ノックダウン",
       "slot": "spirit",
       "tier": 3,
-      "purchases": 11651,
+      "purchases": 11654,
       "usage_rate": 3.72,
       "has_icon": true
     },
@@ -371,8 +371,8 @@
       "name_ja": "ミスティックリジェネ",
       "slot": "spirit",
       "tier": 1,
-      "purchases": 10579,
-      "usage_rate": 3.37,
+      "purchases": 10590,
+      "usage_rate": 3.38,
       "has_icon": true
     },
     {
@@ -381,7 +381,7 @@
       "name_ja": "ミスティックスロウ",
       "slot": "spirit",
       "tier": 2,
-      "purchases": 8327,
+      "purchases": 8334,
       "usage_rate": 2.66,
       "has_icon": true
     },
@@ -391,7 +391,7 @@
       "name_ja": "ボルテックスウェブ",
       "slot": "spirit",
       "tier": 4,
-      "purchases": 8327,
+      "purchases": 8331,
       "usage_rate": 2.66,
       "has_icon": true
     },
@@ -401,7 +401,7 @@
       "name_ja": "エーテリアルシフト",
       "slot": "spirit",
       "tier": 4,
-      "purchases": 7987,
+      "purchases": 7991,
       "usage_rate": 2.55,
       "has_icon": true
     },
@@ -411,7 +411,7 @@
       "name_ja": "ディスアームヘックス",
       "slot": "spirit",
       "tier": 3,
-      "purchases": 7010,
+      "purchases": 7017,
       "usage_rate": 2.24,
       "has_icon": true
     },
@@ -421,7 +421,7 @@
       "name_ja": "レディアントリジェネ",
       "slot": "spirit",
       "tier": 3,
-      "purchases": 6794,
+      "purchases": 6802,
       "usage_rate": 2.17,
       "has_icon": true
     },
@@ -431,7 +431,7 @@
       "name_ja": "エコーシャード",
       "slot": "spirit",
       "tier": 4,
-      "purchases": 6114,
+      "purchases": 6119,
       "usage_rate": 1.95,
       "has_icon": true
     },
@@ -441,7 +441,7 @@
       "name_ja": "スカージ",
       "slot": "spirit",
       "tier": 4,
-      "purchases": 4785,
+      "purchases": 4787,
       "usage_rate": 1.53,
       "has_icon": true
     },
@@ -451,8 +451,8 @@
       "name_ja": "ライトニングスクロール",
       "slot": "spirit",
       "tier": 4,
-      "purchases": 4310,
-      "usage_rate": 1.37,
+      "purchases": 4313,
+      "usage_rate": 1.38,
       "has_icon": true
     },
     {
@@ -461,7 +461,7 @@
       "name_ja": "マジックカーペット",
       "slot": "spirit",
       "tier": 4,
-      "purchases": 3812,
+      "purchases": 3815,
       "usage_rate": 1.22,
       "has_icon": true
     },
@@ -481,7 +481,7 @@
       "name_ja": "ガチョウの黄金の卵",
       "slot": "spirit",
       "tier": 1,
-      "purchases": 3144,
+      "purchases": 3146,
       "usage_rate": 1,
       "has_icon": true
     },
@@ -491,7 +491,7 @@
       "name_ja": "スピリットドレイン",
       "slot": "spirit",
       "tier": 2,
-      "purchases": 2578,
+      "purchases": 2581,
       "usage_rate": 0.82,
       "has_icon": true
     },
@@ -521,7 +521,7 @@
       "name_ja": "凍傷のチャーム",
       "slot": "spirit",
       "tier": 5,
-      "purchases": 400,
+      "purchases": 401,
       "usage_rate": 0.13,
       "has_icon": true
     },
@@ -541,7 +541,7 @@
       "name_ja": "ミスティックコンジット",
       "slot": "spirit",
       "tier": 5,
-      "purchases": 164,
+      "purchases": 165,
       "usage_rate": 0.05,
       "has_icon": true
     },
@@ -581,7 +581,7 @@
       "name_ja": "バトルベスト",
       "slot": "vitality",
       "tier": 2,
-      "purchases": 136736,
+      "purchases": 136804,
       "usage_rate": 43.62,
       "has_icon": true
     },
@@ -591,8 +591,8 @@
       "name_ja": "ヒールベイン",
       "slot": "vitality",
       "tier": 2,
-      "purchases": 93704,
-      "usage_rate": 29.89,
+      "purchases": 93768,
+      "usage_rate": 29.9,
       "has_icon": true
     },
     {
@@ -601,8 +601,8 @@
       "name_ja": "スピリットレジリエンス",
       "slot": "vitality",
       "tier": 3,
-      "purchases": 79143,
-      "usage_rate": 25.24,
+      "purchases": 79191,
+      "usage_rate": 25.25,
       "has_icon": true
     },
     {
@@ -611,7 +611,7 @@
       "name_ja": "スプリントブーツ",
       "slot": "vitality",
       "tier": 1,
-      "purchases": 78682,
+      "purchases": 78733,
       "usage_rate": 25.1,
       "has_icon": true
     },
@@ -621,8 +621,8 @@
       "name_ja": "エクストラスタミナ",
       "slot": "vitality",
       "tier": 1,
-      "purchases": 75411,
-      "usage_rate": 24.05,
+      "purchases": 75457,
+      "usage_rate": 24.06,
       "has_icon": true
     },
     {
@@ -631,7 +631,7 @@
       "name_ja": "ディスペルマジック",
       "slot": "vitality",
       "tier": 3,
-      "purchases": 72520,
+      "purchases": 72555,
       "usage_rate": 23.13,
       "has_icon": true
     },
@@ -641,7 +641,7 @@
       "name_ja": "妖術師の紋章",
       "slot": "vitality",
       "tier": 2,
-      "purchases": 67661,
+      "purchases": 67699,
       "usage_rate": 21.58,
       "has_icon": true
     },
@@ -651,7 +651,7 @@
       "name_ja": "スピリットライフスティール",
       "slot": "vitality",
       "tier": 2,
-      "purchases": 64128,
+      "purchases": 64169,
       "usage_rate": 20.46,
       "has_icon": true
     },
@@ -661,8 +661,8 @@
       "name_ja": "ウィングブーツ",
       "slot": "vitality",
       "tier": 2,
-      "purchases": 62827,
-      "usage_rate": 20.04,
+      "purchases": 62883,
+      "usage_rate": 20.05,
       "has_icon": true
     },
     {
@@ -671,7 +671,7 @@
       "name_ja": "ワープストーン",
       "slot": "vitality",
       "tier": 3,
-      "purchases": 58543,
+      "purchases": 58570,
       "usage_rate": 18.67,
       "has_icon": true
     },
@@ -681,7 +681,7 @@
       "name_ja": "不屈の心",
       "slot": "vitality",
       "tier": 1,
-      "purchases": 55303,
+      "purchases": 55334,
       "usage_rate": 17.64,
       "has_icon": true
     },
@@ -691,8 +691,8 @@
       "name_ja": "エクストラヘルス",
       "slot": "vitality",
       "tier": 1,
-      "purchases": 51925,
-      "usage_rate": 16.56,
+      "purchases": 51961,
+      "usage_rate": 16.57,
       "has_icon": true
     },
     {
@@ -701,7 +701,7 @@
       "name_ja": "デバフリデューサー",
       "slot": "vitality",
       "tier": 2,
-      "purchases": 47114,
+      "purchases": 47135,
       "usage_rate": 15.03,
       "has_icon": true
     },
@@ -711,8 +711,8 @@
       "name_ja": "メレーライフスティール",
       "slot": "vitality",
       "tier": 1,
-      "purchases": 47098,
-      "usage_rate": 15.02,
+      "purchases": 47131,
+      "usage_rate": 15.03,
       "has_icon": true
     },
     {
@@ -721,7 +721,7 @@
       "name_ja": "スタミナマスタリー",
       "slot": "vitality",
       "tier": 3,
-      "purchases": 44173,
+      "purchases": 44203,
       "usage_rate": 14.09,
       "has_icon": true
     },
@@ -731,7 +731,7 @@
       "name_ja": "フォルティチュード",
       "slot": "vitality",
       "tier": 3,
-      "purchases": 43034,
+      "purchases": 43062,
       "usage_rate": 13.73,
       "has_icon": true
     },
@@ -741,7 +741,7 @@
       "name_ja": "トロフィーコレクター",
       "slot": "vitality",
       "tier": 2,
-      "purchases": 39867,
+      "purchases": 39885,
       "usage_rate": 12.72,
       "has_icon": true
     },
@@ -751,8 +751,8 @@
       "name_ja": "エクストラリジェネ",
       "slot": "vitality",
       "tier": 1,
-      "purchases": 35341,
-      "usage_rate": 11.27,
+      "purchases": 35367,
+      "usage_rate": 11.28,
       "has_icon": true
     },
     {
@@ -761,7 +761,7 @@
       "name_ja": "カウンタースペル",
       "slot": "vitality",
       "tier": 3,
-      "purchases": 32512,
+      "purchases": 32530,
       "usage_rate": 10.37,
       "has_icon": true
     },
@@ -771,7 +771,7 @@
       "name_ja": "アンストッパブル",
       "slot": "vitality",
       "tier": 4,
-      "purchases": 30768,
+      "purchases": 30781,
       "usage_rate": 9.81,
       "has_icon": true
     },
@@ -781,7 +781,7 @@
       "name_ja": "リアクティブバリア",
       "slot": "vitality",
       "tier": 2,
-      "purchases": 30590,
+      "purchases": 30610,
       "usage_rate": 9.76,
       "has_icon": true
     },
@@ -791,7 +791,7 @@
       "name_ja": "スピリットシールド",
       "slot": "vitality",
       "tier": 2,
-      "purchases": 29570,
+      "purchases": 29592,
       "usage_rate": 9.43,
       "has_icon": true
     },
@@ -801,7 +801,7 @@
       "name_ja": "バレットライフスティール",
       "slot": "vitality",
       "tier": 2,
-      "purchases": 28534,
+      "purchases": 28550,
       "usage_rate": 9.1,
       "has_icon": true
     },
@@ -811,7 +811,7 @@
       "name_ja": "ヒーリングブースター",
       "slot": "vitality",
       "tier": 2,
-      "purchases": 22926,
+      "purchases": 22938,
       "usage_rate": 7.31,
       "has_icon": true
     },
@@ -821,7 +821,7 @@
       "name_ja": "ライフストライク",
       "slot": "vitality",
       "tier": 3,
-      "purchases": 20952,
+      "purchases": 20967,
       "usage_rate": 6.68,
       "has_icon": true
     },
@@ -831,7 +831,7 @@
       "name_ja": "サイフォンバレット",
       "slot": "vitality",
       "tier": 4,
-      "purchases": 20889,
+      "purchases": 20901,
       "usage_rate": 6.66,
       "has_icon": true
     },
@@ -841,7 +841,7 @@
       "name_ja": "プレートアーマー",
       "slot": "vitality",
       "tier": 4,
-      "purchases": 20501,
+      "purchases": 20511,
       "usage_rate": 6.54,
       "has_icon": true
     },
@@ -851,7 +851,7 @@
       "name_ja": "ジャガーノート",
       "slot": "vitality",
       "tier": 4,
-      "purchases": 19005,
+      "purchases": 19013,
       "usage_rate": 6.06,
       "has_icon": true
     },
@@ -861,7 +861,7 @@
       "name_ja": "スペルブレイカー",
       "slot": "vitality",
       "tier": 4,
-      "purchases": 17966,
+      "purchases": 17980,
       "usage_rate": 5.73,
       "has_icon": true
     },
@@ -871,7 +871,7 @@
       "name_ja": "インドミタブル",
       "slot": "vitality",
       "tier": 4,
-      "purchases": 16181,
+      "purchases": 16191,
       "usage_rate": 5.16,
       "has_icon": true
     },
@@ -881,7 +881,7 @@
       "name_ja": "ガーディアンワード",
       "slot": "vitality",
       "tier": 2,
-      "purchases": 14480,
+      "purchases": 14485,
       "usage_rate": 4.62,
       "has_icon": true
     },
@@ -891,7 +891,7 @@
       "name_ja": "ウェポンシールド",
       "slot": "vitality",
       "tier": 2,
-      "purchases": 14039,
+      "purchases": 14049,
       "usage_rate": 4.48,
       "has_icon": true
     },
@@ -901,7 +901,7 @@
       "name_ja": "ヴァンパイアバースト",
       "slot": "vitality",
       "tier": 4,
-      "purchases": 11376,
+      "purchases": 11382,
       "usage_rate": 3.63,
       "has_icon": true
     },
@@ -911,7 +911,7 @@
       "name_ja": "バレットレジリエンス",
       "slot": "vitality",
       "tier": 3,
-      "purchases": 10724,
+      "purchases": 10737,
       "usage_rate": 3.42,
       "has_icon": true
     },
@@ -921,8 +921,8 @@
       "name_ja": "ファントムストライク",
       "slot": "vitality",
       "tier": 4,
-      "purchases": 10390,
-      "usage_rate": 3.31,
+      "purchases": 10398,
+      "usage_rate": 3.32,
       "has_icon": true
     },
     {
@@ -931,7 +931,7 @@
       "name_ja": "メタルスキン",
       "slot": "vitality",
       "tier": 3,
-      "purchases": 9926,
+      "purchases": 9933,
       "usage_rate": 3.17,
       "has_icon": true
     },
@@ -941,7 +941,7 @@
       "name_ja": "ベールウォーカー",
       "slot": "vitality",
       "tier": 3,
-      "purchases": 9944,
+      "purchases": 9952,
       "usage_rate": 3.17,
       "has_icon": true
     },
@@ -951,7 +951,7 @@
       "name_ja": "デスチーター",
       "slot": "vitality",
       "tier": 4,
-      "purchases": 9532,
+      "purchases": 9538,
       "usage_rate": 3.04,
       "has_icon": true
     },
@@ -961,8 +961,8 @@
       "name_ja": "プロテスト",
       "slot": "vitality",
       "tier": 1,
-      "purchases": 9451,
-      "usage_rate": 3.01,
+      "purchases": 9457,
+      "usage_rate": 3.02,
       "has_icon": true
     },
     {
@@ -971,7 +971,7 @@
       "name_ja": "ウィッチメイル",
       "slot": "vitality",
       "tier": 4,
-      "purchases": 9179,
+      "purchases": 9182,
       "usage_rate": 2.93,
       "has_icon": true
     },
@@ -981,7 +981,7 @@
       "name_ja": "インフューザー",
       "slot": "vitality",
       "tier": 4,
-      "purchases": 9125,
+      "purchases": 9127,
       "usage_rate": 2.91,
       "has_icon": true
     },
@@ -991,7 +991,7 @@
       "name_ja": "ライフドレイン",
       "slot": "vitality",
       "tier": 4,
-      "purchases": 9057,
+      "purchases": 9059,
       "usage_rate": 2.89,
       "has_icon": true
     },
@@ -1001,7 +1001,7 @@
       "name_ja": "ヒーリングリチュアル",
       "slot": "vitality",
       "tier": 1,
-      "purchases": 9030,
+      "purchases": 9034,
       "usage_rate": 2.88,
       "has_icon": true
     },
@@ -1011,7 +1011,7 @@
       "name_ja": "ディバインバリア",
       "slot": "vitality",
       "tier": 4,
-      "purchases": 8766,
+      "purchases": 8769,
       "usage_rate": 2.8,
       "has_icon": true
     },
@@ -1021,7 +1021,7 @@
       "name_ja": "マジェスティックリープ",
       "slot": "vitality",
       "tier": 3,
-      "purchases": 8189,
+      "purchases": 8195,
       "usage_rate": 2.61,
       "has_icon": true
     },
@@ -1031,7 +1031,7 @@
       "name_ja": "インヒビター",
       "slot": "vitality",
       "tier": 4,
-      "purchases": 6244,
+      "purchases": 6246,
       "usage_rate": 1.99,
       "has_icon": true
     },
@@ -1041,7 +1041,7 @@
       "name_ja": "ディバイナーズケブラー",
       "slot": "vitality",
       "tier": 4,
-      "purchases": 5784,
+      "purchases": 5786,
       "usage_rate": 1.84,
       "has_icon": true
     },
@@ -1051,7 +1051,7 @@
       "name_ja": "レスキュービーム",
       "slot": "vitality",
       "tier": 3,
-      "purchases": 5297,
+      "purchases": 5301,
       "usage_rate": 1.69,
       "has_icon": true
     },
@@ -1061,7 +1061,7 @@
       "name_ja": "フューリートランス",
       "slot": "vitality",
       "tier": 3,
-      "purchases": 5196,
+      "purchases": 5203,
       "usage_rate": 1.66,
       "has_icon": true
     },
@@ -1071,7 +1071,7 @@
       "name_ja": "ヒーリングテンポ",
       "slot": "vitality",
       "tier": 4,
-      "purchases": 4980,
+      "purchases": 4982,
       "usage_rate": 1.59,
       "has_icon": true
     },
@@ -1081,7 +1081,7 @@
       "name_ja": "リターンファイア",
       "slot": "vitality",
       "tier": 2,
-      "purchases": 4077,
+      "purchases": 4081,
       "usage_rate": 1.3,
       "has_icon": true
     },
@@ -1091,7 +1091,7 @@
       "name_ja": "コロッサス",
       "slot": "vitality",
       "tier": 4,
-      "purchases": 2888,
+      "purchases": 2891,
       "usage_rate": 0.92,
       "has_icon": true
     },
@@ -1101,7 +1101,7 @@
       "name_ja": "ヒーリングノヴァ",
       "slot": "vitality",
       "tier": 3,
-      "purchases": 2343,
+      "purchases": 2344,
       "usage_rate": 0.75,
       "has_icon": true
     },
@@ -1121,7 +1121,7 @@
       "name_ja": "エターナルギフト",
       "slot": "vitality",
       "tier": 5,
-      "purchases": 763,
+      "purchases": 764,
       "usage_rate": 0.24,
       "has_icon": true
     },
@@ -1131,7 +1131,7 @@
       "name_ja": "セラフィムウィング",
       "slot": "vitality",
       "tier": 5,
-      "purchases": 129,
+      "purchases": 130,
       "usage_rate": 0.04,
       "has_icon": true
     },
@@ -1191,8 +1191,8 @@
       "name_ja": "ヒーリングショット",
       "slot": "weapon",
       "tier": 1,
-      "purchases": 96542,
-      "usage_rate": 30.79,
+      "purchases": 96593,
+      "usage_rate": 30.8,
       "has_icon": true
     },
     {
@@ -1201,8 +1201,8 @@
       "name_ja": "ハイスピードラウンド",
       "slot": "weapon",
       "tier": 1,
-      "purchases": 76569,
-      "usage_rate": 24.42,
+      "purchases": 76625,
+      "usage_rate": 24.43,
       "has_icon": true
     },
     {
@@ -1211,7 +1211,7 @@
       "name_ja": "スイフトストライカー",
       "slot": "weapon",
       "tier": 2,
-      "purchases": 73882,
+      "purchases": 73930,
       "usage_rate": 23.57,
       "has_icon": true
     },
@@ -1221,7 +1221,7 @@
       "name_ja": "ラピッドラウンド",
       "slot": "weapon",
       "tier": 1,
-      "purchases": 71746,
+      "purchases": 71787,
       "usage_rate": 22.89,
       "has_icon": true
     },
@@ -1231,8 +1231,8 @@
       "name_ja": "クローズクォーター",
       "slot": "weapon",
       "tier": 1,
-      "purchases": 68764,
-      "usage_rate": 21.93,
+      "purchases": 68803,
+      "usage_rate": 21.94,
       "has_icon": true
     },
     {
@@ -1241,7 +1241,7 @@
       "name_ja": "モンスターラウンド",
       "slot": "weapon",
       "tier": 1,
-      "purchases": 60807,
+      "purchases": 60847,
       "usage_rate": 19.4,
       "has_icon": true
     },
@@ -1251,7 +1251,7 @@
       "name_ja": "ストーカー",
       "slot": "weapon",
       "tier": 2,
-      "purchases": 54902,
+      "purchases": 54934,
       "usage_rate": 17.51,
       "has_icon": true
     },
@@ -1261,8 +1261,8 @@
       "name_ja": "巨大拡張マガジン",
       "slot": "weapon",
       "tier": 2,
-      "purchases": 54627,
-      "usage_rate": 17.42,
+      "purchases": 54658,
+      "usage_rate": 17.43,
       "has_icon": true
     },
     {
@@ -1271,7 +1271,7 @@
       "name_ja": "オープニングラウンド",
       "slot": "weapon",
       "tier": 2,
-      "purchases": 50907,
+      "purchases": 50942,
       "usage_rate": 16.24,
       "has_icon": true
     },
@@ -1281,7 +1281,7 @@
       "name_ja": "基礎拡張マガジン",
       "slot": "weapon",
       "tier": 1,
-      "purchases": 50394,
+      "purchases": 50418,
       "usage_rate": 16.07,
       "has_icon": true
     },
@@ -1291,7 +1291,7 @@
       "name_ja": "ハンターオーラ",
       "slot": "weapon",
       "tier": 3,
-      "purchases": 41416,
+      "purchases": 41446,
       "usage_rate": 13.21,
       "has_icon": true
     },
@@ -1301,7 +1301,7 @@
       "name_ja": "トキシックバレット",
       "slot": "weapon",
       "tier": 3,
-      "purchases": 40918,
+      "purchases": 40941,
       "usage_rate": 13.05,
       "has_icon": true
     },
@@ -1311,7 +1311,7 @@
       "name_ja": "サクリファイス",
       "slot": "weapon",
       "tier": 3,
-      "purchases": 38128,
+      "purchases": 38150,
       "usage_rate": 12.16,
       "has_icon": true
     },
@@ -1321,7 +1321,7 @@
       "name_ja": "ヘッドショットブースター",
       "slot": "weapon",
       "tier": 1,
-      "purchases": 35737,
+      "purchases": 35755,
       "usage_rate": 11.4,
       "has_icon": true
     },
@@ -1331,8 +1331,8 @@
       "name_ja": "バーストファイア",
       "slot": "weapon",
       "tier": 3,
-      "purchases": 35030,
-      "usage_rate": 11.17,
+      "purchases": 35053,
+      "usage_rate": 11.18,
       "has_icon": true
     },
     {
@@ -1341,8 +1341,8 @@
       "name_ja": "フリートフット",
       "slot": "weapon",
       "tier": 2,
-      "purchases": 34055,
-      "usage_rate": 10.86,
+      "purchases": 34080,
+      "usage_rate": 10.87,
       "has_icon": true
     },
     {
@@ -1351,7 +1351,7 @@
       "name_ja": "シャープシューター",
       "slot": "weapon",
       "tier": 3,
-      "purchases": 32142,
+      "purchases": 32165,
       "usage_rate": 10.25,
       "has_icon": true
     },
@@ -1361,8 +1361,8 @@
       "name_ja": "メレーチャージ",
       "slot": "weapon",
       "tier": 2,
-      "purchases": 31265,
-      "usage_rate": 9.97,
+      "purchases": 31289,
+      "usage_rate": 9.98,
       "has_icon": true
     },
     {
@@ -1371,7 +1371,7 @@
       "name_ja": "ヘッドハンター",
       "slot": "weapon",
       "tier": 3,
-      "purchases": 28300,
+      "purchases": 28316,
       "usage_rate": 9.03,
       "has_icon": true
     },
@@ -1381,7 +1381,7 @@
       "name_ja": "ロングレンジ",
       "slot": "weapon",
       "tier": 2,
-      "purchases": 27826,
+      "purchases": 27849,
       "usage_rate": 8.88,
       "has_icon": true
     },
@@ -1391,7 +1391,7 @@
       "name_ja": "テスラバレット",
       "slot": "weapon",
       "tier": 3,
-      "purchases": 27822,
+      "purchases": 27835,
       "usage_rate": 8.87,
       "has_icon": true
     },
@@ -1401,7 +1401,7 @@
       "name_ja": "リチャージラッシュ",
       "slot": "weapon",
       "tier": 2,
-      "purchases": 27399,
+      "purchases": 27416,
       "usage_rate": 8.74,
       "has_icon": true
     },
@@ -1411,7 +1411,7 @@
       "name_ja": "ミスティックショット",
       "slot": "weapon",
       "tier": 2,
-      "purchases": 25033,
+      "purchases": 25053,
       "usage_rate": 7.99,
       "has_icon": true
     },
@@ -1421,7 +1421,7 @@
       "name_ja": "バーサーカー",
       "slot": "weapon",
       "tier": 3,
-      "purchases": 21658,
+      "purchases": 21668,
       "usage_rate": 6.91,
       "has_icon": true
     },
@@ -1431,8 +1431,8 @@
       "name_ja": "スピリットオーバーフロー",
       "slot": "weapon",
       "tier": 4,
-      "purchases": 20297,
-      "usage_rate": 6.47,
+      "purchases": 20313,
+      "usage_rate": 6.48,
       "has_icon": true
     },
     {
@@ -1441,8 +1441,8 @@
       "name_ja": "エクスプレスショット",
       "slot": "weapon",
       "tier": 3,
-      "purchases": 20111,
-      "usage_rate": 6.41,
+      "purchases": 20128,
+      "usage_rate": 6.42,
       "has_icon": true
     },
     {
@@ -1451,7 +1451,7 @@
       "name_ja": "ポイントブランク",
       "slot": "weapon",
       "tier": 3,
-      "purchases": 19439,
+      "purchases": 19452,
       "usage_rate": 6.2,
       "has_icon": true
     },
@@ -1461,7 +1461,7 @@
       "name_ja": "リコシェ",
       "slot": "weapon",
       "tier": 4,
-      "purchases": 19272,
+      "purchases": 19288,
       "usage_rate": 6.15,
       "has_icon": true
     },
@@ -1471,7 +1471,7 @@
       "name_ja": "イグゾーストヘッドショット",
       "slot": "weapon",
       "tier": 2,
-      "purchases": 19281,
+      "purchases": 19289,
       "usage_rate": 6.15,
       "has_icon": true
     },
@@ -1481,7 +1481,7 @@
       "name_ja": "スピリットシュレッダー",
       "slot": "weapon",
       "tier": 2,
-      "purchases": 19144,
+      "purchases": 19153,
       "usage_rate": 6.11,
       "has_icon": true
     },
@@ -1491,7 +1491,7 @@
       "name_ja": "ヘヴィショット",
       "slot": "weapon",
       "tier": 3,
-      "purchases": 18626,
+      "purchases": 18635,
       "usage_rate": 5.94,
       "has_icon": true
     },
@@ -1501,7 +1501,7 @@
       "name_ja": "コンデンサー",
       "slot": "weapon",
       "tier": 4,
-      "purchases": 18514,
+      "purchases": 18526,
       "usage_rate": 5.91,
       "has_icon": true
     },
@@ -1511,7 +1511,7 @@
       "name_ja": "サイレンサー",
       "slot": "weapon",
       "tier": 4,
-      "purchases": 16936,
+      "purchases": 16948,
       "usage_rate": 5.4,
       "has_icon": true
     },
@@ -1521,7 +1521,7 @@
       "name_ja": "ホロウポイント",
       "slot": "weapon",
       "tier": 3,
-      "purchases": 15821,
+      "purchases": 15832,
       "usage_rate": 5.05,
       "has_icon": true
     },
@@ -1531,7 +1531,7 @@
       "name_ja": "アクティブリロード",
       "slot": "weapon",
       "tier": 2,
-      "purchases": 15687,
+      "purchases": 15696,
       "usage_rate": 5,
       "has_icon": true
     },
@@ -1541,7 +1541,7 @@
       "name_ja": "スロウバレット",
       "slot": "weapon",
       "tier": 2,
-      "purchases": 14174,
+      "purchases": 14179,
       "usage_rate": 4.52,
       "has_icon": true
     },
@@ -1551,7 +1551,7 @@
       "name_ja": "キネティックダッシュ",
       "slot": "weapon",
       "tier": 2,
-      "purchases": 13928,
+      "purchases": 13935,
       "usage_rate": 4.44,
       "has_icon": true
     },
@@ -1561,7 +1561,7 @@
       "name_ja": "ラッキーショット",
       "slot": "weapon",
       "tier": 4,
-      "purchases": 13229,
+      "purchases": 13236,
       "usage_rate": 4.22,
       "has_icon": true
     },
@@ -1571,8 +1571,8 @@
       "name_ja": "クラッシュフィスト",
       "slot": "weapon",
       "tier": 4,
-      "purchases": 12085,
-      "usage_rate": 3.85,
+      "purchases": 12096,
+      "usage_rate": 3.86,
       "has_icon": true
     },
     {
@@ -1581,7 +1581,7 @@
       "name_ja": "スペルスリンガー",
       "slot": "weapon",
       "tier": 4,
-      "purchases": 11333,
+      "purchases": 11337,
       "usage_rate": 3.61,
       "has_icon": true
     },
@@ -1591,7 +1591,7 @@
       "name_ja": "スピリットキラー",
       "slot": "weapon",
       "tier": 3,
-      "purchases": 11261,
+      "purchases": 11268,
       "usage_rate": 3.59,
       "has_icon": true
     },
@@ -1601,7 +1601,7 @@
       "name_ja": "ヒロイックオーラ",
       "slot": "weapon",
       "tier": 3,
-      "purchases": 11070,
+      "purchases": 11078,
       "usage_rate": 3.53,
       "has_icon": true
     },
@@ -1611,7 +1611,7 @@
       "name_ja": "クリップリングショット",
       "slot": "weapon",
       "tier": 4,
-      "purchases": 10673,
+      "purchases": 10676,
       "usage_rate": 3.4,
       "has_icon": true
     },
@@ -1621,7 +1621,7 @@
       "name_ja": "スプリットショット",
       "slot": "weapon",
       "tier": 2,
-      "purchases": 10234,
+      "purchases": 10239,
       "usage_rate": 3.26,
       "has_icon": true
     },
@@ -1631,8 +1631,8 @@
       "name_ja": "シャドウウィーブ",
       "slot": "weapon",
       "tier": 3,
-      "purchases": 8695,
-      "usage_rate": 2.77,
+      "purchases": 8705,
+      "usage_rate": 2.78,
       "has_icon": true
     },
     {
@@ -1641,7 +1641,7 @@
       "name_ja": "アーマーピアサー",
       "slot": "weapon",
       "tier": 4,
-      "purchases": 7702,
+      "purchases": 7709,
       "usage_rate": 2.46,
       "has_icon": true
     },
@@ -1651,7 +1651,7 @@
       "name_ja": "アルケミカルファイア",
       "slot": "weapon",
       "tier": 3,
-      "purchases": 6934,
+      "purchases": 6939,
       "usage_rate": 2.21,
       "has_icon": true
     },
@@ -1661,7 +1661,7 @@
       "name_ja": "バリスティックエンチャント",
       "slot": "weapon",
       "tier": 3,
-      "purchases": 6305,
+      "purchases": 6309,
       "usage_rate": 2.01,
       "has_icon": true
     },
@@ -1671,7 +1671,7 @@
       "name_ja": "連射強化マガジン",
       "slot": "weapon",
       "tier": 2,
-      "purchases": 6287,
+      "purchases": 6289,
       "usage_rate": 2.01,
       "has_icon": true
     },
@@ -1681,7 +1681,7 @@
       "name_ja": "グラスキャノン",
       "slot": "weapon",
       "tier": 4,
-      "purchases": 5568,
+      "purchases": 5572,
       "usage_rate": 1.78,
       "has_icon": true
     },
@@ -1721,7 +1721,7 @@
       "name_ja": "インフィニットラウンド",
       "slot": "weapon",
       "tier": 5,
-      "purchases": 605,
+      "purchases": 608,
       "usage_rate": 0.19,
       "has_icon": true
     },
