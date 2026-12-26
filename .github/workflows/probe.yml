@@ -15,10 +15,11 @@ jobs:
           python3 - <<'PY'
           import json
           it=json.load(open('it.json')); hs=json.load(open('hs.json')); H={h['id']:h['name'] for h in json.load(open('h.json'))}
-          print('sample', json.dumps(it[:1]), json.dumps(hs[:1])[:300])
+          pass
           HS={r['hero_id']:r for r in hs}
           rows=[]
           for r in it:
+            if r.get('item_id')!=1282141666: continue
             h=r.get('bucket'); s=HS.get(h)
             if not s: continue
             n=s['matches']; buy=r['matches']; bw=r['wins']/max(1,buy); hw=s['wins']/max(1,n)
