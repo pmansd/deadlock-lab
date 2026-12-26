@@ -2,22 +2,27 @@ name: probe
 on:
   push:
     branches: [probe-api]
-permissions:
-  contents: write
 jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
       - run: |
-          mkdir -p dump
-          R=SteamTracking/GameTracking-Deadlock
-          curl -sS "https://api.github.com/repos/$R" | grep -E '"(full_name|pushed_at|default_branch)"' > dump/info.txt
-          curl -sS "https://api.github.com/repos/$R/git/trees/HEAD?recursive=1" -o tree.json
-          python3 -c "
-          import json;t=json.load(open('tree.json'));p=[x['path'] for x in t.get('tree',[]) if 'localization' in x['path'] and ('english' in x['path'] or 'japanese' in x['path'])];open('dump/loc_paths.txt','w').write('\n'.join(p)); print(len(p), t.get('truncated'))"
-          for f in $(grep -E "citadel_(christmas_items|seasonal|attributes)_english.txt$" dump/loc_paths.txt) game/citadel/steam.inf; do curl -sS "https://raw.githubusercontent.com/$R/HEAD/$f" -o "dump/$(basename $f)"; done
-          curl -sS "https://api.github.com/repos/$R/commits?per_page=5" | grep -E '"(date|message)"' | head -10 > dump/commits.txt
-          ls -la dump
-          git config user.name pmansd; git config user.email pmansd@users.noreply.github.com
-          git add dump && git commit -qm "dump" && git push -q
+          A=https://api.deadlock-api.com
+          S=$(( $(date +%s) - 14*86400 ))
+          curl -sS "$A/v1/analytics/item-stats?bucket=hero&include_item_ids=1282141666&min_unix_timestamp=$S&min_average_badge=80&min_matches=1" -o it.json
+          curl -sS "$A/v1/analytics/hero-stats?min_unix_timestamp=$S&min_average_badge=80" -o hs.json
+          curl -sS "$A/v1/assets/heroes?language=english&only_active=true" -o h.json
+          python3 - <<'PY'
+          import json
+          it=json.load(open('it.json')); hs=json.load(open('hs.json')); H={h['id']:h['name'] for h in json.load(open('h.json'))}
+          print('sample', json.dumps(it[:1]), json.dumps(hs[:1])[:300])
+          HS={r['hero_id']:r for r in hs}
+          rows=[]
+          for r in it:
+            h=r.get('bucket'); s=HS.get(h)
+            if not s: continue
+            n=s['matches']; buy=r['matches']; bw=r['wins']/max(1,buy); hw=s['wins']/max(1,n)
+            rows.append((buy/n, H.get(h,h), buy, n, bw, hw))
+          rows.sort(reverse=True)
+          for x in rows: print(f"{x[1]:<16} buy {x[0]*100:5.1f}%  ({x[2]}/{x[3]})  win_buyers {x[4]*100:5.1f}%  hero_win {x[5]*100:5.1f}%")
+          PY
